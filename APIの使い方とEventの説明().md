@@ -1,5 +1,3 @@
-#APIの使い方とEventの説明()
-
 APIのメソッドの使い方は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)に書いてあるのでそちらを参照してください。
 <br>
 呼び出しかたは↓こちら↓ Blockにはスクリプトが設定されているブロックを、scriptTypeはINTERACT、WALKのどちらかを選択してください。
