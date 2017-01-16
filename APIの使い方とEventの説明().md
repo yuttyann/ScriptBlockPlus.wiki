@@ -2,7 +2,7 @@ APIのメソッドの使い方は[ScriptBlockAPI.java](https://github.com/yuttya
 <br>
 呼び出しかたは↓こちら↓ Blockにはスクリプトが設定されているブロックを、scriptTypeはINTERACT、WALKのどちらかを選択してください。
 <br>
-![](http://gyazo.ingen084.net/data/19fba5fbbf0f0b5beb4b96d144356763.png)
+![](http://gyazo.ingen084.net/data/22ecd3a38a9034f9c9a3ce4fea8a64cb.png)
 <br>
 <br>
 **Eventの使用方法、発動タイミング**
