@@ -1,6 +1,5 @@
 # **開発者向け API、Eventの使用方法**
 
-
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
