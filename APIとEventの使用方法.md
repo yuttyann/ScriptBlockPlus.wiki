@@ -19,8 +19,7 @@ scriptExec(Player player);
 
 **スクリプトの作者を取得する。**
 <pre>
-List<String> authorNames = sbapi.getAuthors(boolean true);
-List<String> authorUuids = sbapi.getAuthors(boolean false);
+List<String> authors = sbapi.getAuthors(boolean isName);
 </pre>
 
 **スクリプトを作成、追加する**
