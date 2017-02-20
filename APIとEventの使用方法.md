@@ -3,7 +3,7 @@
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
-ScriptBlockAPI sbapi = ScriptBlock.instance.getAPI(Block block, ScriptType scriptType);
+ScriptBlockAPI sbapi = ScriptBlock.instance.getAPI(Location location, ScriptType scriptType);
 </pre>
 
 ## APIの使用(サンプル)
@@ -26,12 +26,12 @@ List&lt;String&gt; authors = sbapi.getAuthors(boolean isName);
 <pre>
 sbapi.setAuthor(Player player);
 sbapi.setLastEdit();
-sbapi.setCreateScripts(String script);
+sbapi.setCreateScript(String script);
 sbapi.save();
 
 sbapi.addAuthor(Player player);
 sbapi.setLastEdit();
-sbapi.addScripts(String script);
+sbapi.addScript(String script);
 sbapi.save();
 </pre>
 
@@ -54,4 +54,4 @@ sbapi.save();
 特殊な機能などは無く、ブロックや座標を取得したり。イベントをキャンセルするとスクリプトの実行がキャンセルされるぐらいです。
 
 ## おまけ
-**[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/collplugin/CollPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
+**[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
