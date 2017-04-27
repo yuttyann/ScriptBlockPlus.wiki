@@ -26,7 +26,7 @@ List&lt;String&gt; authors = sbapi.getAuthors(boolean isName);
 <pre>
 sbapi.setAuthor(Player player);
 sbapi.setLastEdit();
-sbapi.createScript(String script);
+sbapi.setScripts(Arrays.asList(String script));
 sbapi.save();
 
 sbapi.addAuthor(Player player);
