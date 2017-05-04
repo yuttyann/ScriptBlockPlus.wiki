@@ -3,7 +3,7 @@
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
-ScriptBlockAPI sbapi = ScriptBlock.instance.getAPI(Location location, ScriptType scriptType);
+ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI(Location location, ScriptType scriptType);
 </pre>
 
 ## APIの使用(サンプル)
