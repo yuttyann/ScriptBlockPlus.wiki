@@ -12,11 +12,6 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI(Location location, Scrip
 boolean check = sbapi.checkPath();
 </pre>
 
-**変更を保存する。**
-<pre>
-sbapi.save();
-</pre>
-
 **スクリプトを実行する。**
 <pre>
 sbapi.scriptRead(Player player);
@@ -43,6 +38,11 @@ sbapi.save();
 **スクリプトを削除する**
 <pre>
 sbapi.remove();
+sbapi.save();
+</pre>
+
+**変更を保存する。**
+<pre>
 sbapi.save();
 </pre>
 
