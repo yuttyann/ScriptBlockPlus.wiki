@@ -14,7 +14,7 @@ boolean check = sbapi.checkPath();
 
 **スクリプトを実行する。**
 <pre>
-scriptExec(Player player);
+scriptRead(Player player);
 </pre>
 
 **スクリプトの作者を取得する。**
@@ -54,4 +54,4 @@ sbapi.save();
 特殊な機能などは無く、ブロックや座標を取得したり。イベントをキャンセルするとスクリプトの実行がキャンセルされるぐらいです。
 
 ## おまけ
-**[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/option/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
+**[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
