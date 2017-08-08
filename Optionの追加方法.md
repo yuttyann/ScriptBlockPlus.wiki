@@ -24,6 +24,6 @@ public class Sample extends BaseOption {
 Optionを追加するメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
 <pre>
-sbapi.addOption(new Sample(null));
-sbapi.addOption(int 順番, new Sample(null));
+sbapi.addOption(Sample.class);
+sbapi.addOption(int 順番, Sample.class);
 </pre>
