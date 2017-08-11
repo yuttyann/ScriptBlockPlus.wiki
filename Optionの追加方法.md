@@ -1,4 +1,4 @@
-# **開発者向け Optionの追加方法**
+# **開発者向け Optionの追加、削除方法**
 APIの取得方法はこちら([APIとEventの使用方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/APIとEventの使用方法))
 
 ## Optionクラスの作成
@@ -26,4 +26,11 @@ Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java
 <pre>
 sbapi.addOption(Sample.class);
 sbapi.addOption(int 順番, Sample.class);
+</pre>
+
+## Optionの削除
+Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+<pre>
+sbapi.removeOption(int 順番);
+//予定 sbapi.removeOption(Sample.class);
 </pre>
