@@ -13,11 +13,30 @@ public class Sample extends BaseOption {
 	@Override
         public boolean isValid() {
                 //ここにOptionの処理を書いてください。
-                //基本的にはoptionData("@sample 1"だったとしたら"1"を取得)を使います。
-                //他の変数はBaseOption.javaを見てね。
+                //BaseOptionの変数が使用できます。
                 return true = 処理続行、false = 処理停止;
         }
 }
+</pre>
+
+## BaseOptionの変数と「役割」
+全てprotectedです。
+※動作がおかしくなる可能性が高いため、変数に値を代入しないことを推奨します。
+<pre>
+Plugin plugin; プラグインのインタフェース
+Player player; 実行プレイヤー
+UUID uuid; 実行プレイヤーのUUID
+String optionData; オプションの値(例: "@sample あいうえお"⇒"あいうえお")
+List<String> scripts; スクリプトの一覧(ソート済み)
+ScriptType scriptType;　スクリプトの種類
+ScriptRead scriptRead; スクリプトのロードclass
+YamlConfig scriptFile; スクリプトの保存ファイル(YamlConfigrationを拡張したクラスなので扱いは殆んど同じです)
+ScriptData scriptData; スクリプトの情報class
+MapManager mapManager; マップの管理class
+BlockCoords blockCoords; 座標(Locationを継承しています。)
+VaultEconomy vaultEconomy; VaultのAPI(経済)
+VaultPermission vaultPermission;　VaultのAPI(権限)
+int scriptIndex;　スクリプトを何処まで読み込んだか、または実行したか
 </pre>
 
 ## Optionの追加
