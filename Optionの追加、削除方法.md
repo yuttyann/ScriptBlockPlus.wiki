@@ -21,6 +21,7 @@ public class Sample extends BaseOption {
 
 ## BaseOptionの変数と「役割」
 全てprotectedです。
+<br />
 ※動作がおかしくなる可能性が高いため、変数に値を代入しないことを推奨します。
 <pre>
 Plugin plugin; プラグインのインタフェース
@@ -41,6 +42,7 @@ int scriptIndex;　スクリプトを何処まで読み込んだか、または�
 
 ## Optionの追加
 Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+<br />
 また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
 <pre>
 sbapi.addOption(Sample.class);
