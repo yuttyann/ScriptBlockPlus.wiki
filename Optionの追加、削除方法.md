@@ -13,13 +13,13 @@ public class Sample extends BaseOption {
 	@Override
         public boolean isValid() {
                 //ここにOptionの処理を書いてください。
-                //BaseOptionの変数が使用できます。
+                //BaseOptionの変数、メソッドが使用できます。
                 return true = 処理続行、false = 処理停止;
         }
 }
 </pre>
 
-## BaseOptionの変数と「役割」
+## BaseOptionの変数&メソッドと「役割」
 全てprotectedです。
 <br />
 ※動作がおかしくなる可能性が高いため、変数に値を代入しないことを推奨します。
@@ -38,6 +38,9 @@ BlockCoords blockCoords; 座標(Locationを継承しています。)
 VaultEconomy vaultEconomy; VaultのAPI(経済)
 VaultPermission vaultPermission;　VaultのAPI(権限)
 int scriptIndex;　スクリプトを何処まで読み込んだか、または実行したか
+
+public boolean callOption(ScriptRead scriptRead); 使わないでください。
+protected void commandExec(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。(コマブロの引数が使用可能になります。)
 </pre>
 
 ## Optionの追加
