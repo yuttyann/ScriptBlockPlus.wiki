@@ -19,7 +19,7 @@ public class Sample extends BaseOption {
 }
 </pre>
 
-## BaseOptionの変数&メソッドと「役割」
+## BaseOption 変数&メソッドの「役割」
 全てprotectedです。
 <br />
 ※動作がおかしくなる可能性が高いため、変数に値を代入しないことを推奨します。
