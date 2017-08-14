@@ -55,6 +55,6 @@ sbapi.addOption(int 順番, Sample.class);
 ## Optionの削除
 Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <pre>
+sbapi.removeOption(Sample.class);
 sbapi.removeOption(int 順番);
-//予定 sbapi.removeOption(Sample.class);
 </pre>
