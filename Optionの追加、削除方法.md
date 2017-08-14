@@ -39,8 +39,8 @@ VaultEconomy vaultEconomy; VaultのAPI(経済)
 VaultPermission vaultPermission;　VaultのAPI(権限)
 int scriptIndex;　スクリプトを何処まで読み込んだか、または実行したか
 
-public boolean callOption(ScriptRead scriptRead); 使わないでください。
-protected void commandExec(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。(コマブロの引数が使用可能になります。)
+boolean callOption(ScriptRead scriptRead); 使わないでください。
+void commandExec(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。(コマブロの引数が使用可能になります。)
 </pre>
 
 ## Optionの追加
