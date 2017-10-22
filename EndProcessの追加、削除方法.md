@@ -23,8 +23,8 @@ public class Sample implements EndProcess {
 <pre>
 Plugin getPlugin(); プラグイン
 SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
-BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 String getOptionValue(); オプションの値
+BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 List<String> getScripts(); スクリプト一覧 編集不可
 ScriptType getScriptType(); スクリプトの種類
 ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可 
