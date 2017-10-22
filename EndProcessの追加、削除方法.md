@@ -21,11 +21,13 @@ public class Sample implements EndProcess {
 ## SBRead メソッドの「役割」
 全てpublicです。
 <pre>
-SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
+Plugin getPlugin(); プレイヤーの管理クラス(Player を実装しているわけではない)
+SBPlayer getSBPlayer(); オプションの値
+BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 String getOptionValue(); オプションの値
 List<String> getScripts(); スクリプト一覧 編集不可
-ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
-BlockCoords getBlockCoords(); 座標(Locationを継承しています)
+ScriptType getScriptType(); スクリプトの種類
+ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可 
 int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
 </pre>
 
