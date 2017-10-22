@@ -21,8 +21,8 @@ public class Sample implements EndProcess {
 ## SBRead メソッドの「役割」
 全てpublicです。
 <pre>
-Plugin getPlugin(); プレイヤーの管理クラス(Player を実装しているわけではない)
-SBPlayer getSBPlayer(); オプションの値
+Plugin getPlugin(); プラグイン
+SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
 BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 String getOptionValue(); オプションの値
 List<String> getScripts(); スクリプト一覧 編集不可
@@ -31,18 +31,19 @@ ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更
 int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
 </pre>
 
-## Optionの追加
-Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+## EndProcessの追加
+addEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <br />
-また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
+注意点はOptionと同じです。
+追加する位置に注意してください。
 <pre>
-sbapi.addOption(Sample.class);
-sbapi.addOption(int 順番, Sample.class);
+sbapi.addEndProcess(Sample.class);
+sbapi.addEndProcess(int 順番, Sample.class);
 </pre>
 
-## Optionの削除
-Option関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+## EndProcessの削除
+removeEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <pre>
-sbapi.removeOption(Sample.class);
-sbapi.removeOption(int 順番);
+sbapi.removeEndProcess(Sample.class);
+sbapi.removeEndProcess(int 順番);
 </pre>
