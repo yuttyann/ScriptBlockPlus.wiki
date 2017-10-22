@@ -43,7 +43,6 @@ int getScriptIndex() スクリプトを何処まで読み込んだか、また�
 
 boolean callOption(ScriptRead scriptRead); 使用しないでね。
 void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。
-void dispatchCommand(CommandSender 実行者, String コマンド, Location 座標); コマンドを実行します。
 </pre>
 
 ## Optionの追加
