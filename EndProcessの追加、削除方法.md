@@ -18,27 +18,17 @@ public class Sample implements EndProcess {
 }
 </pre>
 
-## BaseOption メソッドの「役割」
+## ScriptRead メソッドの「役割」
+全てpublicです。
 <pre>
-Plugin getPlugin() プラグイン
-Player getPlayer() プレイヤー
-SBPlayer getSBPlayer() プレイヤーの管理クラス(Player を実装しているわけではない
-UUID getUniqueId() UUID
-String getCoords() 座標の文字列 ワールド無し
-String getFullCoords()  座標の文字列 ワールド有り
-String getOptionValue() オプションの値
-List<String> getScripts() スクリプト一覧 編集不可
-ScriptType getScriptType() スクリプトの種類
-ScriptRead getScriptRead() スクリプトの実行クラス
-ScriptData getScriptData() スクリプトの情報管理クラス
-MapManager getMapManager() マップの管理クラス
-BlockCoords getBlockCoords() 座標(Locationを継承しています。)
-VaultEconomy getVaultEconomy() VaultのAPI(経済)
-VaultPermission getVaultPermission() VaultのAPI(権限)
-int getScriptIndex() スクリプトを何処まで読み込んだか、または実行したか
+SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
+String getOptionValue(); オプションの値
+List<String> getScripts(); スクリプト一覧 編集不可
+ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
+BlockCoords getBlockCoords(); 座標(Locationを継承しています)
+int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
 
-boolean callOption(ScriptRead scriptRead); 使用しないでね。
-void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。
+boolean read(int index); 使用しないでね。
 </pre>
 
 ## Optionの追加
