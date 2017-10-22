@@ -32,7 +32,7 @@ String getCoords(); 座標の文字列 ワールド無し
 String getFullCoords();  座標の文字列 ワールド有り
 BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 MapManager getMapManager(); マップの管理クラス
-List<String> getScripts(); スクリプト一覧 編集不可
+List&lt;String&gt; getScripts(); スクリプト一覧 編集不可
 ScriptType getScriptType(); スクリプトの種類
 ScriptRead getScriptRead(); スクリプトの実行クラス
 ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
