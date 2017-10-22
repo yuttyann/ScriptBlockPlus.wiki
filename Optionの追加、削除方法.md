@@ -14,8 +14,7 @@ public class Sample extends BaseOption {
 
 	@Override
         public boolean isValid() {
-                //ここにOptionの処理を書いてください。
-                //BaseOptionのメソッドが使用できます。
+                //実行処理
                 return true = 処理続行、false = 処理停止;
         }
 }
