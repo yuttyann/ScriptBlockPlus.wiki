@@ -7,18 +7,18 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 public class Sample implements EndProcess {
 
 	@Override
-	public void success(ScriptRead scriptRead) {
+	public void success(SBRead sbRead) {
 		// 成功処理
 	}
 
 	@Override
-	public void failed(ScriptRead scriptRead) {
+	public void failed(SBRead sbRead) {
                 // 失敗処理 
 	}
 }
 </pre>
 
-## ScriptRead メソッドの「役割」
+## SBRead メソッドの「役割」
 全てpublicです。
 <pre>
 SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
@@ -27,8 +27,6 @@ List<String> getScripts(); スクリプト一覧 編集不可
 ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
 BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
-
-boolean read(int index); 使用しないでね。
 </pre>
 
 ## Optionの追加
