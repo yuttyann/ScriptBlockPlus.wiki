@@ -1,28 +1,24 @@
-# **開発者向け Optionの追加、削除方法**
+# **開発者向け EndProcessの追加、削除方法**
 APIの取得方法はこちら([APIとEventの使用方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/APIとEventの使用方法))
 
-## Optionクラスの作成
-**[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
+## EndProcessクラスの作成
+**[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
 <pre>
-public class Sample extends BaseOption {
+public class Sample implements EndProcess {
 
-	public Sample() {
-		super("名称(例: sample)", "構文(例: @sample:、@sample )");
-　　　　　　　　　or
-                super("名称(例: sample)", "構文(例: @sample:、@sample )", 表示する順番);
+	@Override
+	public void success(ScriptRead scriptRead) {
+		// 成功処理
 	}
 
 	@Override
-        public boolean isValid() {
-                //ここにOptionの処理を書いてください。
-                //BaseOptionのメソッドが使用できます。
-                return true = 処理続行、false = 処理停止;
-        }
+	public void failed(ScriptRead scriptRead) {
+                // 失敗処理 
+	}
 }
 </pre>
 
 ## BaseOption メソッドの「役割」
-全てprotectedです。
 <pre>
 Plugin getPlugin() プラグイン
 Player getPlayer() プレイヤー
