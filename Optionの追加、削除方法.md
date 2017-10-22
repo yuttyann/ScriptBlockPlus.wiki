@@ -6,41 +6,44 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 <pre>
 public class Sample extends BaseOption {
 
-	public Sample(ScriptManager scriptManager) {
-		super(scriptManager, "被らなければ適当でいいです(クラスの名称など)", "(@sample:、@sample )などにしてください");
+	public Sample() {
+		super("名称(例: sample)", "構文(例: @sample:、@sample )");
+　　　　　　　　　or
+                super("名称(例: sample)", "構文(例: @sample:、@sample )", 表示する順番);
 	}
 
 	@Override
         public boolean isValid() {
                 //ここにOptionの処理を書いてください。
-                //BaseOptionの変数、メソッドが使用できます。
+                //BaseOptionのメソッドが使用できます。
                 return true = 処理続行、false = 処理停止;
         }
 }
 </pre>
 
-## BaseOption 変数&メソッドの「役割」
+## BaseOption メソッドの「役割」
 全てprotectedです。
-<br />
-※動作がおかしくなる可能性が高いため、変数に値を代入しないことを推奨します。
 <pre>
-Plugin plugin; プラグインのインタフェース
-Player player; 実行プレイヤー
-UUID uuid; 実行プレイヤーのUUID
-String optionData; オプションの値(例: "@sample あいうえお"⇒"あいうえお")
-List<String> scripts; スクリプトの一覧(ソート済み)
-ScriptType scriptType;　スクリプトの種類
-ScriptRead scriptRead; スクリプトのロードclass
-YamlConfig scriptFile; スクリプトの保存ファイル(YamlConfigrationを拡張したクラスなので扱いは殆んど同じです)
-ScriptData scriptData; スクリプトの情報class
-MapManager mapManager; マップの管理class
-BlockCoords blockCoords; 座標(Locationを継承しています。)
-VaultEconomy vaultEconomy; VaultのAPI(経済)
-VaultPermission vaultPermission;　VaultのAPI(権限)
-int scriptIndex;　スクリプトを何処まで読み込んだか、または実行したか
+Plugin getPlugin() プラグイン
+Player getPlayer() プレイヤー
+SBPlayer getSBPlayer() プレイヤーの管理クラス(Player を実装しているわけではない
+UUID getUniqueId() UUID
+String getCoords() 座標の文字列 ワールド無し
+String getFullCoords()  座標の文字列 ワールド有り
+String getOptionValue() オプションの値
+List<String> getScripts() スクリプト一覧 編集不可
+ScriptType getScriptType() スクリプトの種類
+ScriptRead getScriptRead() スクリプトの実行クラス
+ScriptData getScriptData() スクリプトの情報管理クラス
+MapManager getMapManager() マップの管理クラス
+BlockCoords getBlockCoords() 座標(Locationを継承しています。)
+VaultEconomy getVaultEconomy() VaultのAPI(経済)
+VaultPermission getVaultPermission() VaultのAPI(権限)
+int getScriptIndex() スクリプトを何処まで読み込んだか、または実行したか
 
-boolean callOption(ScriptRead scriptRead); 使わないでください。
-void commandExec(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。(コマブロの引数が使用可能になります。)
+boolean callOption(ScriptRead scriptRead); 使用しないでね。
+void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します。
+void dispatchCommand(CommandSender 実行者, String コマンド, Location 座標); コマンドを実行します。
 </pre>
 
 ## Optionの追加
