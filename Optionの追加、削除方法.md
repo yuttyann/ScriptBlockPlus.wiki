@@ -9,7 +9,7 @@ public class Sample extends BaseOption {
 	public Sample() {
 		super("名称(例: sample)", "構文(例: @sample:、@sample )");
 　　　　　　　　　または
-                super("名称(例: sample)", "構文(例: @sample:、@sample )", 表示する順番);
+                super("名称(例: sample)", "構文(例: @sample:、@sample )");
 	}
 
 	@Override
@@ -21,7 +21,7 @@ public class Sample extends BaseOption {
 </pre>
 
 ## BaseOption メソッドの「役割」
-全てprotectedです。
+getScriptReadを除いてた全てのメソッドがpublicです。
 <pre>
 Plugin getPlugin(); プラグイン
 Player getPlayer(); プレイヤー
@@ -46,8 +46,8 @@ addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.j
 <br />
 また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
 <pre>
-sbapi.addOption(Sample.class);
-sbapi.addOption(int 順番, Sample.class);
+sbapi.addOption(int 表示する順番, Sample.class);
+sbapi.addOption(int 順番, int 表示する順番, Sample.class);
 </pre>
 
 ## Optionの削除
