@@ -19,8 +19,6 @@ Optionの追加、削除方法を見てください([Optionの追加、削除方
 ## Calculation変数の追加
 addCalcVariable関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <br />
-注意点はOptionと同じです。
-追加する位置に注意してください。
 <pre>
 sbapi.addCalcVariable(String variableName, Sample.class);
 </pre>
