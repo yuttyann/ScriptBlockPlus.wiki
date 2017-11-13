@@ -21,7 +21,7 @@ public class Sample extends BaseOption {
 </pre>
 
 ## BaseOption メソッドの「役割」
-getScriptReadを除いてた全てのメソッドがpublicです。
+殆んどのメソッドがpublicです。
 <pre>
 Plugin getPlugin(); プラグイン
 Player getPlayer(); プレイヤー
@@ -34,11 +34,11 @@ BlockCoords getBlockCoords(); 座標(Locationを継承しています)
 MapManager getMapManager(); マップの管理クラス
 List&lt;String&gt; getScripts(); スクリプト一覧 編集不可
 ScriptType getScriptType(); スクリプトの種類
-ScriptRead getScriptRead(); スクリプトの実行クラス
+protected ScriptRead getScriptRead(); スクリプトの実行クラス
 ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
 int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
 
-void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します
+protected void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します
 </pre>
 
 ## Optionの追加
