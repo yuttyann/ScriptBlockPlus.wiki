@@ -22,11 +22,11 @@ addCalcVariable関係のメソッドを詳しく知りたい場合は[ScriptBloc
 注意点はOptionと同じです。
 追加する位置に注意してください。
 <pre>
-sbapi.addCalcVariable(String varName, Sample.class);
+sbapi.addCalcVariable(String variableName, Sample.class);
 </pre>
 
 ## Calculation変数の削除
 removeCalcVariable関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <pre>
-sbapi.removeCalcVariable(String varName);
+sbapi.removeCalcVariable(String variableName);
 </pre>
