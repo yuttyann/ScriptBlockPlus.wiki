@@ -1,7 +1,7 @@
 # **開発者向け EndProcessの追加、削除方法**
 APIの取得方法はこちら([APIとEventの使用方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/APIとEventの使用方法))
 
-## EndProcessクラスの作成
+## EndProcess実装クラスの作成
 **[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
 <pre>
 public class Sample implements EndProcess {
