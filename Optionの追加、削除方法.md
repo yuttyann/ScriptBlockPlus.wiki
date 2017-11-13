@@ -13,7 +13,7 @@ public class Sample extends BaseOption {
 	}
 
 	@Override
-        public boolean isValid() {
+        public boolean isValid() throws Exception {
                 // 実行処理
                 return true = 処理続行、false = 処理停止;
         }
