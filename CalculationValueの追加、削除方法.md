@@ -7,7 +7,7 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 public class Sample implements CalculationValue {
 
 	@Override
-	public double getValue(BaseOption baseOption, String name /* 変数名 */) {
+	public double getValue(BaseOption baseOption, String name /* 変数名 */) throws Exception {
                 return 0.0D /* 値 */;
 	}
 }
@@ -16,15 +16,13 @@ public class Sample implements CalculationValue {
 ## BaseOption メソッドの「役割」
 Optionの追加、削除方法を見てください([Optionの追加、削除方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/Optionの追加、削除方法))
 
-## CalculationValueの追加
-addCalcVariable関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+## CalculationValueの追加、削除
+getValues関係のメソッドを詳しく知りたい場合は[Calculation.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/other/Calculation.java)を見てください。
 <br />
 <pre>
-sbapi.addCalcVariable(new Sample());
-</pre>
+// 追加
+Calculation.getValues().add(new Sample());
 
-## CalculationValueの削除
-removeCalcVariable関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
-<pre>
-sbapi.removeCalcVariable(1);
+// 削除
+sbapi.removeCalcVariable(0);
 </pre>
