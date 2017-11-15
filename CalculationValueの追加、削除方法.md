@@ -7,7 +7,7 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 public class Sample implements CalculationValue {
 
 	@Override
-	public double getValue(BaseOption baseOption, String name /* 変数名 */) throws Exception {
+	public double getValue(BaseOption baseOption, String variable /* 変数名 */) throws Exception {
                 return 0.0D /* 値 */;
 	}
 }
