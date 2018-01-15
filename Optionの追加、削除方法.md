@@ -21,25 +21,7 @@ public class Sample extends BaseOption {
 </pre>
 
 ## BaseOption メソッドの「役割」
-殆んどのメソッドがprotectedです。
-<pre>
-Plugin getPlugin(); プラグイン
-Player getPlayer(); プレイヤー
-SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない
-UUID getUniqueId(); UUID
-String getOptionValue(); オプションの値
-String getCoords(); 座標の文字列 ワールド無し
-String getFullCoords();  座標の文字列 ワールド有り
-BlockCoords getBlockCoords(); 座標(Locationを継承しています)
-MapManager getMapManager(); マップの管理クラス
-List&lt;String&gt; getScripts(); スクリプト一覧 編集不可
-ScriptType getScriptType(); スクリプトの種類
-ScriptRead getScriptRead(); スクリプトの実行クラス
-ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可
-int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
-
-void commandExecute(Player プレイヤー, String コマンド, boolean OPを無視するかどうか); コマンドを実行します
-</pre>
+コメントを追加しました。
 
 ## Optionの追加
 addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
