@@ -25,14 +25,14 @@ sbapi.scriptRead(Player player);
 List&lt;String&gt; authors = sbapi.getAuthors(boolean isName);
 </pre>
 
-**スクリプトを作成、追加する。**
+**スクリプトを作成(create)、追加する。(add)**
 <pre>
-sbapi.setAuthor(Player player);
+sbapi.setAuthor(OfflinePlayer player or UUID uuid);
 sbapi.setLastEdit();
 sbapi.setScripts(Arrays.asList(String script));
 sbapi.save();
 
-sbapi.addAuthor(Player player);
+sbapi.addAuthor(OfflinePlayer player or UUID uuid);
 sbapi.setLastEdit();
 sbapi.addScript(String script);
 sbapi.save();
