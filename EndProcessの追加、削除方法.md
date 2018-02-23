@@ -19,17 +19,7 @@ public class Sample implements EndProcess {
 </pre>
 
 ## SBRead メソッドの「役割」
-全てpublicです。
-<pre>
-Plugin getPlugin(); プラグイン
-SBPlayer getSBPlayer(); プレイヤーの管理クラス(Player を実装しているわけではない)
-String getOptionValue(); オプションの値
-BlockCoords getBlockCoords(); 座標(Locationを継承しています 変更不可)
-List&lt;String&gt; getScripts(); スクリプト一覧 変更不可
-ScriptType getScriptType(); スクリプトの種類
-ScriptData getScriptData(); スクリプトの情報管理クラス 座標変更不可 
-int getScriptIndex(); スクリプトを何処まで読み込んだか、または実行したか
-</pre>
+[コメントを追加しました。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/SBRead.java)
 
 ## EndProcessの追加
 addEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
