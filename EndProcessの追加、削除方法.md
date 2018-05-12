@@ -1,3 +1,7 @@
+## EndProcessの概要
+オプション実行後にオプションでプレイヤーに設定されたデータを初期化したり
+失敗した場合に消費したアイテムの返却などをすることができます。
+
 # **開発者向け EndProcessの追加、削除方法**
 APIの取得方法はこちら([APIとEventの使用方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/APIとEventの使用方法))
 
