@@ -50,11 +50,13 @@ sbapi.save();
 </pre>
 
 ## Eventの発生タイミング
-[ScriptBlockInteractEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockInteractEvent.java) **(発生タイミング Interactスクリプトが実行されたとき。)**
+[ScriptBlockInteractEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockInteractEvent.java) **(発生タイミング Interactスクリプトが実行された時)**
 <br>
-[ScriptBlockBreakEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockBreakEvent.java) **(発生タイミング Breakスクリプトが実行されたとき。)**
+[ScriptBlockBreakEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockBreakEvent.java) **(発生タイミング Breakスクリプトが実行された時)**
 <br>
-[ScriptBlockWalkEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockWalkEvent.java) **(発生タイミング Walkスクリプトが実行されたとき。)**
+[ScriptBlockWalkEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockWalkEvent.java) **(発生タイミング Walkスクリプトが実行された時)**
+<br>
+[ScriptBlockEditEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockEditEvent.java) **(発生タイミング スクリプトが編集された時。ただし、ツールで編集した場合は発生しない。)**
 
 ## Eventの使用方法
 説明は特になしです。
