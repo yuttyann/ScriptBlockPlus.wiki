@@ -9,7 +9,7 @@ APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yutty
 ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI(Location location, ScriptType scriptType);
 </pre>
 
-## APIの使用(サンプル)
+## APIの使用(簡単な例)
 **スクリプトが存在するかチェックする。**
 <pre>
 boolean check = sbapi.checkPath();
