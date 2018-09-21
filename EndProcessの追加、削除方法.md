@@ -11,11 +11,17 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 <pre>
 public class Sample implements EndProcess {
 
+	/**
+	 * スクリプト実行成功時の処理
+	 */
 	@Override
 	public void success(SBRead sbRead) {
 		// 成功処理
 	}
 
+	/**
+	 * スクリプト実行失敗時の処理
+	 */
 	@Override
 	public void failed(SBRead sbRead) {
                 // 失敗処理 
@@ -30,7 +36,7 @@ public class Sample implements EndProcess {
 addEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <br />
 注意点はOptionと同じです。
-追加する位置に注意してください。
+特殊な終了処理を追加する場合は、追加位置に注意してください。
 <pre>
 sbapi.addEndProcess(Sample.class);
 sbapi.addEndProcess(int 順番, Sample.class);
