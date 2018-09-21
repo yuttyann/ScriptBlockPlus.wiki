@@ -45,6 +45,7 @@ public class Sample extends BaseOption {
 addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <br />
 また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
+※config.yml内の「SortScripts」を無効にした場合は、追加順から読み込み順にすることが可能。
 <pre>
 sbapi.addOption(Sample.class);
 sbapi.addOption(int 順番, Sample.class);
