@@ -7,16 +7,31 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 public class Sample extends BaseOption {
 
 	public Sample() {
-		super("名称(例: sample)", "構文(例: @sample:、@sample )");
+		super("名前(例: sample)", "構文(例: @sample:、@sample )");
 　　　　　　　　　または
-                super("名称(例: sample)", "構文(例: @sample:、@sample )");
+                super("名前(例: sample)", "構文(例: @sample:、@sample )");
+		名前はパーミッションノードに使用するため、分かりやすい名前で作成してください。
 	}
 
+	/**
+	 * オプションの処理を実行する
+	 * @return 実行が成功したかどうか
+	 */
 	@Override
         protected boolean isValid() throws Exception {
                 // 実行処理
                 return true = 処理続行、false = 処理停止;
         }
+
+	/**
+	 * 失敗時に終了処理を無視するかどうか</br>
+	 * 戻り値が true の場合は無視します
+	 * @return 無視するかどうか
+	 */
+	@Override
+	public boolean isFailedIgnore() {
+		return true = 終了処理を無視、false = 終了処理を実行;
+	}
 }
 </pre>
 
@@ -31,8 +46,8 @@ addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.j
 <br />
 また、追加された順にロードしていくため、一番上に登録するとクールダウン、ディレイなど動作制御処理を無視してしまいます。
 <pre>
-sbapi.addOption(int 表示する順番, Sample.class);
-sbapi.addOption(int 順番, int 表示する順番, Sample.class);
+sbapi.addOption(Sample.class);
+sbapi.addOption(int 順番, Sample.class);
 </pre>
 
 ## Optionの削除
