@@ -1,4 +1,3 @@
-書きかけ
 # **別の記事**
 APIの取得方法はこちら([APIとEventの使用方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/APIの取得方法))
 <br />
