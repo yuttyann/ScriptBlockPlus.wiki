@@ -13,7 +13,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 
 ## ObjectMapの取得（SBPlayerの場合）
 <pre>
-SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player);、SBPlayer.fromUUID(UUID uuid);
+SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
 </pre>
 
