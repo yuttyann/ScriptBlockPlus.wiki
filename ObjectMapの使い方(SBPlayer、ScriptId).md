@@ -8,7 +8,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
-## 開発者向け ObjectMapの使用方法
+## ObjectMapの概要
 メソッド等の詳しい情報は[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)をご覧ください。
 
 ## ObjectMapの取得(SBPlayerの場合)
