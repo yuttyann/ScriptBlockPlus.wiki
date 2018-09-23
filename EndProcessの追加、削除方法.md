@@ -8,9 +8,10 @@ Optionの追加、削除方法はこちら([Optionの追加、削除方法](http
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
 ## EndProcessの概要
-オプション実行後にオプションでプレイヤーに設定されたデータを初期化したり
-<br>
+オプション実行後にオプションでプレイヤーに設定されたObjectMapを初期化したり
+<br />
 失敗した場合に消費したアイテムの返却などをすることができます。
+<br />
 
 ## EndProcess実装クラスの作成
 **[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
