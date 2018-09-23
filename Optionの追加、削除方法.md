@@ -7,6 +7,13 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
+## Optionの概要
+このプラグインの醍醐味、メインの要素です。
+<br />
+この機能を使用することであらゆる事ができるようになります。
+<br />
+オプションの追加も簡単なので、ぜひ使って下さい。
+
 ## BaseOption継承クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 <pre>
