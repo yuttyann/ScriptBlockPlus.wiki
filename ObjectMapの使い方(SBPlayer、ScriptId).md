@@ -11,21 +11,26 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## ObjectMapの概要
 [ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/SBPlayer.java)と[ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)から取得できる。
 <br />
-ObjectMapはMapの役割を果たしており、プレイヤー個別にデータを保持させることができます。
-<br />
-また、ScriptReadに継承されているObjectMapはScriptIdを内包しておりスクリプトの実行をするたびに生成され、
-<br />
-データが重複しない、実行終了後保存したデータを初期化等一時的なデータの使用において極めて優秀な利点が存在します。
-<br />
+ObjectMapはMapの役割を果たしており、Mapのようにデータを保持させることができます。
 <br />
 メソッド等の詳しい情報は[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)をご覧ください。
 
 ## ObjectMapの取得(SBPlayerの場合)
+プレイヤー個別でデータを扱います。
+<br />
+ObjectMapを使用することで、機能を作るたびにMapを生成する手間が減ります。
 <pre>
 SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
 </pre>
 
 ## ObjectMapの取得(ScriptIdの場合)
+一時的なデータを扱います。(スクリプト実行後自動的に初期化)
+<br />
+ScriptReadに継承されているObjectMapはScriptIdを内包しておりスクリプトの実行をするたびに生成され、
+<br />
+別のスクリプトとデータが重複しない、実行終了後保存したデータを初期化等の一時的なデータの保持において極めて優秀な利点が存在します。
+<br />
+<br />
 [ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)に継承されているため、
 BaseOption内のgetScriptRead()から取得可能です。
