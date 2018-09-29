@@ -1,4 +1,6 @@
 # **別の記事**
+ScriptTypeの追加はこちら([ScriptTypeの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/ScriptTypeの追加方法))
+<br />
 ObjectMapの使い方はこちら([ObjectMapの使い方(SBPlayer、ScriptId)](ObjectMapの使い方(SBPlayer、ScriptId)))
 <br />
 Optionの追加、削除方法はこちら([Optionの追加、削除方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/Optionの追加、削除方法))
