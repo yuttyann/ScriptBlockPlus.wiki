@@ -20,10 +20,12 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 
 ## ScriptTypeの追加
 実は「ScriptBlock v1.6.0」から、ScriptTypeの追加が可能です。
+<br />
 メソッドが用意されているわけでもなく、インスタンスを生成した時点で追加されます。
 <pre>
 // 追加 例
 public static final ScriptType TEST = new ScriptType("test");
 </pre>
 追加した時点で、パーミッション、コマンド、Tab保管に自動で反映されます。
+<br />
 イベントの作成、初期パーミッションの権限振り分け(plugin.yml)の設定などは各自のプラグインで行ってください。
