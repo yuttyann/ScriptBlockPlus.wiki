@@ -21,7 +21,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## ScriptTypeの追加
 実は「ScriptBlock v1.6.0」から、ScriptTypeの追加が可能です。
 <br />
-メソッドが用意されているわけでもなく、インスタンスを生成した時点で追加されます。
+メソッドが用意されているわけではなく、インスタンスを生成した時点で追加されます。
 <pre>
 // 追加 例
 public static final ScriptType TEST = new ScriptType("test");
