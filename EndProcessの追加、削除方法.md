@@ -24,6 +24,15 @@ failedメソッドはスクリプトの実行が失敗した時
 public class Sample implements EndProcess {
 
 	/**
+	 * インスタンスを生成する
+	 * @return EndProcess
+	 */
+	@Override
+        public boolean newInstance() {
+                return new Sample(); //リフレクションを使わず生成することで安定&高速化
+        }
+
+	/**
 	 * スクリプト実行成功時の処理
 	 */
 	@Override
