@@ -29,6 +29,15 @@ public class Sample extends BaseOption {
 	}
 
 	/**
+	 * インスタンスを生成する
+	 * @return Option
+	 */
+	@Override
+        public boolean newInstance() {
+                return new Sample(); //リフレクションを使わず生成することで安定&高速化
+        }
+
+	/**
 	 * オプションの処理を実行する
 	 * @return 実行が成功したかどうか
 	 */
