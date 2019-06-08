@@ -12,7 +12,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
-ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI(Location location, ScriptType scriptType);
+ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 </pre>
 
 ## APIの使用(簡単な例)
