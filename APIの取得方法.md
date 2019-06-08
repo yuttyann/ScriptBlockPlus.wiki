@@ -9,6 +9,10 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
+## APIの記述ミス v1.7.0
+現在の最新v1.7.0において、SBEdit.javaの記述方法に若干のミスがあります。<br>
+次のバージョンで修正する予定ですが、これ関連で不具合などの問題はありません。 
+
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
@@ -18,41 +22,55 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ## APIの使用(簡単な例)
 **スクリプトが存在するかチェックする。**
 <pre>
-boolean check = sbapi.checkPath();
+【SBEdit】
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+boolean checkPath = se.checkPath();
+
+【SBFile】
+SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+boolean checkPath = sf.checkPath();
 </pre>
 
 **スクリプトを実行する。**
 <pre>
-sbapi.scriptRead(Player player);
+sbapi.scriptRead(Player player, ScriptType scriptType, Location location, int index);
 </pre>
 
 **スクリプトの作者を取得する。**
 <pre>
-List&lt;String&gt; authors = sbapi.getAuthors(boolean isName);
+SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+List&lt;String&gt; authors = sf.getAuthors(boolean isName);
 </pre>
 
 **スクリプトを作成(create)、追加する。(add)**
 <pre>
-sbapi.setAuthor(OfflinePlayer player or UUID uuid);
-sbapi.setLastEdit();
-sbapi.setScripts(Arrays.asList(String script));
-sbapi.save();
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+se.create(Player player, Location location, String script);
 
-sbapi.addAuthor(OfflinePlayer player or UUID uuid);
-sbapi.setLastEdit();
-sbapi.addScript(String script);
-sbapi.save();
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+se.add(Player player, Location location, String script);
 </pre>
 
 **スクリプトを削除する。**
 <pre>
-sbapi.remove();
-sbapi.save();
+【SBEdit】
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+se.remove(Player player, Location location);
+
+【SBFile】
+SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+sf.remove();
 </pre>
 
 **変更を保存する。**
 <pre>
-sbapi.save();
+【SBEdit】
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+se.save();
+
+【SBFile】
+SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+sf.save();
 </pre>
 
 ## Eventの発生タイミング
