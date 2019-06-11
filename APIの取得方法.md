@@ -9,10 +9,6 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
-## APIの記述ミス v1.7.0
-現在の最新v1.7.0において、SBEdit.javaの記述方法に若干のミスがあります。<br>
-次のバージョンで修正する予定ですが、これ関連で不具合などの問題はありません。 
-
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
