@@ -45,17 +45,17 @@ List&lt;String&gt; authors = sf.getAuthors(boolean isName);
 **スクリプトを作成(create)、追加する。(add)**
 <pre>
 SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
-se.create(Player player, Location location, String script);
+se.create(Player player, String script);
 
 SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
-se.add(Player player, Location location, String script);
+se.add(Player player, String script);
 </pre>
 
 **スクリプトを削除する。**
 <pre>
 【SBEdit】
 SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
-se.remove(Player player, Location location);
+se.remove(Player player);
 
 【SBFile】
 SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
