@@ -27,7 +27,7 @@ SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID
 ObjectMap objectMap = sbPlayer.getObjectMap();
 </pre>
 
-## ObjectMapの取得(ScriptIdの場合)
+## ObjectMapの取得(ScriptReadの場合)
 一時的なデータを扱います。(スクリプト実行終了後、自動的に初期化)
 <br />
 ScriptReadに継承されているObjectMapはUUIDを内包しておりスクリプトの実行をするたびに生成され、
