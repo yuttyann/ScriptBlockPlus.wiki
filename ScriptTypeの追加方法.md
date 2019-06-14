@@ -14,6 +14,9 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 発動条件...叩く、壊す、踏む等のアクションが追加できるのもScriptTypeのお陰です。
 <br />
+判別用のキー的な存在であり、Mapのキーにももちろん使うことができます。
+<br />
+<br />
 メソッドや仕組みなどは、Enumを元に作成しています。
 <br />
 メソッド等の詳しい情報は[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)をご覧ください。
