@@ -83,7 +83,7 @@ sbapi.addOption(int 順番, Sample.class);
 [@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal]
 
 【SortScripts: false】
-[@delay:100][@actionbar:メッセージ][@command /heal] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal]
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@command /heal][@actionbar:メッセージ][@delay:100]
 
 つまりテンプレート内の最適な順で、オプションをソートしてくれる機能です。
 ただ、柔軟性がないため無効化したい場面も見かけます。
