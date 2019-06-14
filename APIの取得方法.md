@@ -79,7 +79,45 @@ sf.save();
 [ScriptBlockEditEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockEditEvent.java) **(発生タイミング スクリプトが編集された時。但し、ツールで編集した場合は発生しない。)**
 
 ## Eventの追加
-後日
+<pre>
+//実装例なので、適当な命名 「Hoge」
+//物がブロックに当たった場合にスクリプトを実行するという処理
+//IAssist.java を継承することが基本的な前提
+public class HogeListener extends IAssist implements Listener {
+
+	public static final ScriptType HOGE = new ScriptType("hoge"); // ScriptType を生成
+
+	public HogeListener(Plugin plugin) {
+		super(plugin, HOGE);
+	}
+
+	@EventHandler // ブロックに物が当たった時のイベント
+	public void onProjectileHitEvent(ProjectileHitEvent event) {
+		Entity entity = event.getEntity();
+		if (entity instanceof Player) {
+			Block block = event.getHitBlock();
+			Location location = block.getLocation();
+			if (mapManager.containsCoords(scriptType, location)) { // 指定座標にスクリプトが存在しているのかチェック
+				Player player = (Player) entity;
+				HogeEvent hogeEvent = new HogeEvent(player, block);
+				Bukkit.getServer().getPluginManager().callEvent(hogeEvent); //HogeEvent を呼ぶ
+				if (hogeEvent.isCancelled()) {
+					return;
+				}
+				new ScriptRead(this, player, location).read(0); // スクリプトを実行する
+			}
+		}
+	}
+}
+
+// トリガーの実行イベントを作る場合は TriggerEvent.java を継承するとスムーズに作ることが可能
+public class HogeEvent extends TriggerEvent {
+
+	public HogeEvent(Player player, Block block) {
+		super(player, block);
+	}
+}
+</pre>
 
 ## おまけ
 **[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
