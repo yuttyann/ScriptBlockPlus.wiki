@@ -19,18 +19,20 @@ ObjectMapはMapの役割を果たしており、Mapのようにデータを保�
 ## ObjectMapの取得(SBPlayerの場合)
 プレイヤー個別でデータを扱います。
 <br />
-ObjectMapを使用することで、機能を作るたびにMapを生成する手間が減ります。
+ObjectMapを使用することで、Map<UUID, xxx>等を書く必要が無くなります。
+<br />
+プレイヤー個別にデータを管理することができます。
 <pre>
 SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
 </pre>
 
 ## ObjectMapの取得(ScriptIdの場合)
-一時的なデータを扱います。(スクリプト実行後自動的に初期化)
+一時的なデータを扱います。(スクリプト実行終了後、自動的に初期化)
 <br />
-ScriptReadに継承されているObjectMapはScriptIdを内包しておりスクリプトの実行をするたびに生成され、
+ScriptReadに継承されているObjectMapはUUIDを内包しておりスクリプトの実行をするたびに生成され、
 <br />
-別のスクリプトとデータが重複しない、実行終了後保存したデータを初期化等の一時的なデータの保持において極めて優秀な利点が存在します。
+同時にスクリプトを実行しても、内部データを重複させずに保持されることができます。
 <br />
 <br />
 [ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)に継承されているため、
