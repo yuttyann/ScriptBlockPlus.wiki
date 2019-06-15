@@ -29,7 +29,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 メソッドが用意されているわけではなく、インスタンスを生成した時点で追加されます。
 <pre>
 // 追加 例
-public static final ScriptType TEST = new ScriptType("test");
+public static final ScriptType HOGE = new ScriptType("hoge");
 </pre>
 追加した時点で、パーミッション、コマンド、Tab保管に自動で反映されます。
 <br />
