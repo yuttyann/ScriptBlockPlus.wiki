@@ -21,53 +21,53 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 **スクリプトが存在するかチェックする。**
 <pre>
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 boolean checkPath = se.checkPath();
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 boolean checkPath = sf.checkPath();
 </pre>
 
 **スクリプトを実行する。**
 <pre>
-sbapi.scriptRead(Player player, ScriptType scriptType, Location location, int index);
+sbapi.scriptRead(Player player, Location location, ScriptType scriptType, int index);
 </pre>
 
 **スクリプトの作者を取得する。**
 <pre>
-SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 List&lt;String&gt; authors = sf.getAuthors(boolean isName);
 </pre>
 
 **スクリプトを作成(create)、追加する。(add)**
 <pre>
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.create(Player player, String script);
 
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.add(Player player, String script);
 </pre>
 
 **スクリプトを削除する。**
 <pre>
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.remove(Player player);
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.remove();
 </pre>
 
 **変更を保存する。**
 <pre>
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType, Location location);
+SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.save();
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(ScriptType scriptType, Location location);
+SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
 </pre>
 
