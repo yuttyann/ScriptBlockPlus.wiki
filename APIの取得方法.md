@@ -84,8 +84,8 @@ sf.save();
 <pre>
 //実装例なので、適当な命名 「Hoge」
 //物がブロックに当たった場合にスクリプトを実行するという処理
-//IAssist.java を継承することが基本的な前提
-public class HogeListener extends IAssist implements Listener {
+//ScriptListener.java を継承することが基本的な前提
+public class HogeListener extends ScriptListener {
 
 	public static final ScriptType HOGE = new ScriptType("hoge"); // ScriptType を生成
 
