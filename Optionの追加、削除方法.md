@@ -26,8 +26,6 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 public class Sample extends BaseOption {
 
 	public Sample() {
-		super("名前(例: sample)", "構文(例: @sample:、@sample )");
-　　　　　　　　　または
                 super("名前(例: sample)", "構文(例: @sample:、@sample )");
 		名前はパーミッションノードに使用するため、分かりやすい名前で作成してください。
 	}
