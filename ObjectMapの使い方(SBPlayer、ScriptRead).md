@@ -21,11 +21,9 @@ ObjectMapはMapの役割を果たしており、Mapのようにデータを保�
 メソッド等の詳しい情報は[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)をご覧ください。
 
 ## ObjectMapの取得(SBPlayerの場合)
-プレイヤー個別でデータを扱います。
+プレイヤー個別にデータを管理することができます。
 <br />
 ObjectMapを使用することで、Map<UUID, xxx>等を書く必要が無くなります。
-<br />
-プレイヤー個別にデータを管理することができます。
 <pre>
 SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
