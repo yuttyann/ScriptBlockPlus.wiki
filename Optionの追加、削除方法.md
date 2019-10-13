@@ -76,14 +76,14 @@ addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.j
 sbapi.addOption(Sample.class);
 sbapi.addOption(int 順番, Sample.class);
 </pre>
-※config.yml内の「SortScripts」を無効にした場合は、追加順から「読み込み順」にすることが可能。
+※config.yml内の「SortScripts」を無効にした場合は、ソート順から「読み込み順」にすることが可能。
 <pre>
 ★実行例★
 【SortScripts: true】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal]
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal] 
 
 【SortScripts: false】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@command /heal][@actionbar:メッセージ][@delay:100]
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
 
 つまりテンプレート内の最適な順で、オプションをソートしてくれる機能です。
 ただ、柔軟性がないため無効化したい場面も見かけます。
