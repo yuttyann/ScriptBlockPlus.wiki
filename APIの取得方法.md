@@ -13,9 +13,35 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
-## プロジェクトへの追加（準備中）
-[![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
+## プロジェクトへの追加 [![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
+### Maven の場合
+```xml
+　<repositories>
+　　<repository>
+　　　<id>jitpack.io</id>
+　　　<url>https://jitpack.io</url>
+　　</repository>
+　</repositories>
 
+　<dependency>
+　　<groupId>com.github.yuttyann</groupId>
+　　<artifactId>ScriptBlockPlus</artifactId>
+　　<version>v1.8.1</version>
+　</dependency>
+```
+### Gradle の場合
+```gradle
+　allprojects {
+　　　repositories {
+　　　　　...
+　　　　　maven { url 'https://jitpack.io' }
+　　　}
+　}
+
+　dependencies {
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.8.1'
+　}
+```
 ## APIの取得
 APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
 <pre>
