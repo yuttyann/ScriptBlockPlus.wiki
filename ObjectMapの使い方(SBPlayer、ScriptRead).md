@@ -16,7 +16,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## ObjectMapの概要
 [SBPlayer.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/SBPlayer.java)と[ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)から取得できる。
 <br />
-ObjectMapはMapの役割を果たしており、Mapのようにデータを保持させることができます。
+ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.html)のようにデータを保持させることができます。
 <br />
 メソッド等の詳しい情報は[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)をご覧ください。
 
@@ -24,10 +24,10 @@ ObjectMapはMapの役割を果たしており、Mapのようにデータを保�
 プレイヤー個別にデータを管理することができます。
 <br />
 ObjectMapを使用することで、Map<UUID, xxx>等を書く必要が無くなります。
-<pre>
+```java
 SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
-</pre>
+```
 
 ## ObjectMapの取得(ScriptReadの場合)
 一時的なデータを扱います。(スクリプト実行終了後、自動的に初期化)
