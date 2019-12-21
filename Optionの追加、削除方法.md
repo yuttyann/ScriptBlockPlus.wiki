@@ -22,7 +22,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 
 ## BaseOption継承クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
-<pre>
+```java
 public class Sample extends BaseOption {
 
 	public Sample() {
@@ -59,7 +59,7 @@ public class Sample extends BaseOption {
 		return true = 終了処理を無視、false = 終了処理を実行;
 	}
 }
-</pre>
+```
 
 ## Option メソッドの「役割」
 [コメントを追加しました。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)
