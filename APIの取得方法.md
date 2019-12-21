@@ -50,7 +50,7 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 
 ## APIの使用(簡単な例)
 **スクリプトが存在するかチェックする。**
-<pre>
+```java
 【SBEdit】
 SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 boolean checkPath = se.checkPath();
@@ -58,30 +58,30 @@ boolean checkPath = se.checkPath();
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 boolean checkPath = sf.checkPath();
-</pre>
+```
 
 **スクリプトを実行する。**
-<pre>
+```java
 sbapi.scriptRead(Player player, Location location, ScriptType scriptType, int index);
-</pre>
+```
 
 **スクリプトの作者を取得する。**
-<pre>
+```java
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 List&lt;String&gt; authors = sf.getAuthors(boolean isName);
-</pre>
+```
 
 **スクリプトを作成(create)、追加する。(add)**
-<pre>
+```java
 SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.create(Player player, String script);
 
 SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.add(Player player, String script);
-</pre>
+```
 
 **スクリプトを削除する。**
-<pre>
+```java
 【SBEdit】
 SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.remove(Player player);
@@ -89,10 +89,10 @@ se.remove(Player player);
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.remove();
-</pre>
+```
 
 **変更を保存する。**
-<pre>
+```java
 【SBEdit】
 SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
 se.save();
@@ -100,7 +100,7 @@ se.save();
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
-</pre>
+```
 
 ## Eventの発生タイミング
 [ScriptBlockInteractEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockInteractEvent.java) **(発生タイミング Interactスクリプトが実行された時)**
@@ -112,7 +112,7 @@ sf.save();
 [ScriptBlockEditEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockEditEvent.java) **(発生タイミング スクリプトが編集された時。但し、ツールで編集した場合は発生しない。)**
 
 ## Eventの追加
-<pre>
+```java
 //実装例なので、適当な命名 「Hoge」
 //物がブロックに当たった場合にスクリプトを実行するという処理
 //ScriptListener.java を継承することが基本的な前提
@@ -150,7 +150,7 @@ public class HogeEvent extends TriggerEvent {
 		super(player, block);
 	}
 }
-</pre>
+```
 
 ## おまけ
 **[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
