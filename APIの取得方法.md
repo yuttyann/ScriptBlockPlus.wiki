@@ -68,7 +68,7 @@ sbapi.scriptRead(Player player, Location location, ScriptType scriptType, int in
 **スクリプトの作者を取得する。**
 ```java
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
-List&lt;String&gt; authors = sf.getAuthors(boolean isName);
+List<String> authors = sf.getAuthors(boolean isName);
 ```
 
 **スクリプトを作成(create)、追加する。(add)**
