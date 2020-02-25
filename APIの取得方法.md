@@ -14,7 +14,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
 ## プロジェクトへの追加 [![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
-### Maven の場合
+### Maven
 ```xml
 　<repositories>
 　　<repository>
@@ -29,7 +29,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 　　<version>v1.8.2</version>
 　</dependency>
 ```
-### Gradle の場合
+### Gradle
 ```gradle
 　allprojects {
 　　　repositories {
