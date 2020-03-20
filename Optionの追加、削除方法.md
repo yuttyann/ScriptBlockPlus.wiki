@@ -79,7 +79,7 @@ sbapi.addOption(Sample.class);
 sbapi.addOption(int 順番, Sample.class);
 </pre>
 
-<config.yml->SortScripts>を有効にしている場合は、
+config.yml->SortScripts を有効にしている場合は、<br />
 登録されているオプションの順にソートしていきます。
 <pre>
 ★実行例★
