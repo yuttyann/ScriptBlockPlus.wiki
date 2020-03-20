@@ -14,9 +14,9 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
 ## Optionの概要
-このプラグインの醍醐味、メインの要素です。
+このプラグインのメインの要素です。
 <br />
-この機能を使用することであらゆる事ができるようになります。
+この機能を使用することで様々な事ができるようになります。
 <br />
 オプションの追加も簡単なので、ぜひ使って下さい。
 
@@ -45,8 +45,8 @@ public class Sample extends BaseOption {
 	 */
 	@Override
         protected boolean isValid() throws Exception {
-                // 実行処理
-                return true = 処理続行、false = 処理停止;
+                // オプションの処理
+                return true = スクリプトの続行、false = スクリプトの停止;
         }
 
 	/**
@@ -56,7 +56,7 @@ public class Sample extends BaseOption {
 	 */
 	@Override
 	public boolean isFailedIgnore() {
-		return true = 終了処理を無視、false = 終了処理を実行;
+		return true = EndProcessを無視、false = EndProcessを実行;
 	}
 }
 ```
