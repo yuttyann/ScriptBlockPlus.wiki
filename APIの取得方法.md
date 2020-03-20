@@ -11,7 +11,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 コマンドとパーミッションはこちら([コマンドとパーミッション](https://github.com/yuttyann/ScriptBlockPlus/wiki/コマンドとパーミッション))
 <br />
-言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
+言語ファイルの追加方法はこちら([新しい言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/新しい言語ファイルの追加方法))
 
 ## プロジェクトへの追加 [![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
 ### Maven
