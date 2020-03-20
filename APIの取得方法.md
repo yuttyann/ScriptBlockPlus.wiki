@@ -16,18 +16,18 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## プロジェクトへの追加 [![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
 ### Maven
 ```xml
-　<repositories>
-　　<repository>
-　　　<id>jitpack.io</id>
-　　　<url>https://jitpack.io</url>
-　　</repository>
-　</repositories>
+  <repositories>
+    <repository>
+      <id>jitpack.io</id>
+      <url>https://jitpack.io</url>
+    </repository>
+  </repositories>
 
-　<dependency>
-　　<groupId>com.github.yuttyann</groupId>
-　　<artifactId>ScriptBlockPlus</artifactId>
-　　<version>v1.8.2</version>
-　</dependency>
+  <dependency>
+    <groupId>com.github.yuttyann</groupId>
+    <artifactId>ScriptBlockPlus</artifactId>
+    <version>v1.8.6</version>
+  </dependency>
 ```
 ### Gradle
 ```gradle
@@ -39,7 +39,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.8.2'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.8.6'
 　}
 ```
 ## APIの取得
