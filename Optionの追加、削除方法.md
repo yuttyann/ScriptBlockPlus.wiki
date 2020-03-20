@@ -89,7 +89,6 @@ config.yml->SortScripts を有効にしている場合は、<br />
 [@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
 
 つまりテンプレート内の最適な順で、オプションをソートしてくれる機能です。
-ただ、柔軟性がないため無効化したい場面も見かけます。
 </pre>
 
 ## Optionの削除
