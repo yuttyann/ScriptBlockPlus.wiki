@@ -18,12 +18,10 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 発動条件...叩く、壊す、踏む等のアクションの追加もScriptTypeを利用しています。
 <br />
-簡単に説明すると判別用のキーです。
+つまりスクリプトを判別する為に使用するキーです。
 <br />
 <br />
-メソッドや仕組みなどは、Enumを元に作成しています。
-<br />
-メソッド等の詳しい情報は[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)をご覧ください。
+詳細はこちら->[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)
 
 ## ScriptTypeの追加
 実は「ScriptBlock v1.6.0」から、ScriptTypeの追加が可能です。
