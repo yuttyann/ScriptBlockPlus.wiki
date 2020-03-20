@@ -16,7 +16,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## ScriptTypeの概要
 このプラグインの中核となる機能です。
 <br />
-発動条件...叩く、壊す、踏む等のアクションの追加もScriptTypeを利用しています。
+叩く、壊す、踏む等の発動条件の追加もScriptTypeを利用しています。
 <br />
 つまりスクリプトを判別する為に使用するキーです。
 <br />
@@ -26,7 +26,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 ## ScriptTypeの追加
 実は「ScriptBlock v1.6.0」から、ScriptTypeの追加が可能です。
 <br />
-メソッドが用意されているわけではなく、インスタンスを生成した時点で追加されます。
+インスタンスを生成した時点で追加されます。
 ```java
 // 追加 例
 public static final ScriptType HOGE = new ScriptType("hoge");
