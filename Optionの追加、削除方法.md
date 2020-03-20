@@ -46,7 +46,8 @@ public class Sample extends BaseOption {
 	@Override
         protected boolean isValid() throws Exception {
                 // オプションの処理
-                return true = スクリプトの続行、false = スクリプトの停止;
+                // 戻り値解説 <true = スクリプトの続行、false = スクリプトの停止>
+                return true;
         }
 
 	/**
@@ -54,9 +55,11 @@ public class Sample extends BaseOption {
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
+        // このメソッドは生成しなくても動作に問題はないよ！
 	@Override
 	public boolean isFailedIgnore() {
-		return true = EndProcessを無視、false = EndProcessを実行;
+                // 戻り値解説 <true = EndProcessを無視、false = EndProcessを実行(基本これ！)>
+		return false;
 	}
 }
 ```
