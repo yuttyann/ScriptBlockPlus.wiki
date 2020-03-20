@@ -73,7 +73,6 @@ public class Sample extends BaseOption {
 ## Optionの追加
 addOption関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
 <br />
-<br />
 <pre>
 sbapi.addOption(Sample.class);
 sbapi.addOption(int 順番, Sample.class);
