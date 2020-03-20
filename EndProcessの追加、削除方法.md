@@ -14,13 +14,12 @@ Optionの追加、削除方法はこちら([Optionの追加、削除方法](http
 言語ファイルの追加方法はこちら([言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/言語ファイルの追加方法))
 
 ## EndProcessの概要
-スクリプトの実行終了後に、実行される処理です。
+スクリプトの実行終了後、自動的に実行される処理です。
 <br />
-successメソッドはクリプトの実行が成功した時
+メソッド"success"はクリプトの実行が成功した時に実行
 <br />
-failedメソッドはスクリプトの実行が失敗した時
+メソッド"failed"はスクリプトの実行が失敗した時に実行
 <br />
-に自動的に実行されます。
 
 ## EndProcess実装クラスの作成
 **[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
@@ -54,11 +53,11 @@ public class Sample implements EndProcess {
 }
 ```
 
-## SBRead メソッドの「役割」
-[コメントを追加しました。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/SBRead.java)
+## SBRead メソッド
+詳細はこちら->[SBRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/SBRead.java)
 
 ## EndProcessの追加
-addEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 <br />
 ```java
 sbapi.addEndProcess(Sample.class);
@@ -66,7 +65,7 @@ sbapi.addEndProcess(int 順番, Sample.class);
 ```
 
 ## EndProcessの削除
-removeEndProcess関係のメソッドを詳しく知りたい場合は[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)を見てください。
+詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 ```java
 sbapi.removeEndProcess(Sample.class);
 sbapi.removeEndProcess(int 順番);
