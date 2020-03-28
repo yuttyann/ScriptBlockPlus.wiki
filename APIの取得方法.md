@@ -43,7 +43,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 　}
 ```
 ## APIの取得
-APIの詳しい情報はこちら([ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java))
+詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 ```java
 ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ```
