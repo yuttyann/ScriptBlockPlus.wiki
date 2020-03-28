@@ -39,3 +39,7 @@ ScriptReadに継承されているObjectMapはUUIDを内包しておりスクリ
 <br />
 [ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)に継承されているため、
 BaseOption内のgetScriptRead()から取得可能です。
+<br>
+使い方の例としてはオプション内で一時的なデータを保存し、
+<br>
+エンドプロセスで保存したデータを利用する等です。
