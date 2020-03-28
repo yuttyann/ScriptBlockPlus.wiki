@@ -53,20 +53,13 @@ public class Sample implements EndProcess {
 }
 ```
 
-## SBRead メソッド
+## SBRead
 詳細はこちら->[SBRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/SBRead.java)
 
 ## EndProcessの追加
 詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 <br />
 ```java
+// 〇〇〇.class - 追加するエンドプロセスのクラス
 sbapi.addEndProcess(Sample.class);
-sbapi.addEndProcess(int 順番, Sample.class);
-```
-
-## EndProcessの削除
-詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
-```java
-sbapi.removeEndProcess(Sample.class);
-sbapi.removeEndProcess(int 順番);
 ```
