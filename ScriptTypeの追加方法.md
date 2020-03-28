@@ -3,13 +3,13 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 <br />
 ObjectMapの使い方はこちら([ObjectMapの使い方(SBPlayer、ScriptRead)](ObjectMapの使い方(SBPlayer、ScriptRead)))
 <br />
-Optionの追加、削除方法はこちら([Optionの追加、削除方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/Optionの追加、削除方法))
+Optionの追加、削除方法はこちら([Optionの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/Optionの追加方法))
+<br />
+EndProcessの追加、削除方法はこちら([EndProcessの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/EndProcessの追加方法))
 <br />
 オプションの詳細はこちら([オプションの記述方法と詳細](https://github.com/yuttyann/ScriptBlockPlus/wiki/オプションの記述方法と詳細))
 <br />
 コマンドとパーミッションはこちら([コマンドとパーミッション](https://github.com/yuttyann/ScriptBlockPlus/wiki/コマンドとパーミッション))
-<br />
-EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/EndProcessの追加、削除方法))
 <br />
 言語ファイルの追加方法はこちら([新しい言語ファイルの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/新しい言語ファイルの追加方法))
 
