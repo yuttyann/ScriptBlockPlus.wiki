@@ -102,15 +102,6 @@ SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
 ```
 
-## Eventの発生タイミング
-[ScriptBlockInteractEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockInteractEvent.java) **(Interactスクリプトが実行された時)**
-<br>
-[ScriptBlockBreakEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockBreakEvent.java) **(Breakスクリプトが実行された時)**
-<br>
-[ScriptBlockWalkEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockWalkEvent.java) **(Walkスクリプトが実行された時)**
-<br>
-[ScriptBlockEditEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockEditEvent.java) **(スクリプトが編集された時。※ツールで編集した場合は発生しない。)**
-
 ## Eventの追加
 ```java
 //実装例なので、適当な命名 「Hoge」
@@ -151,3 +142,12 @@ public class HogeEvent extends TriggerEvent {
 	}
 }
 ```
+
+## Eventの発生タイミング
+[ScriptBlockInteractEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockInteractEvent.java) **(Interactスクリプトが実行された時)**
+<br>
+[ScriptBlockBreakEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockBreakEvent.java) **(Breakスクリプトが実行された時)**
+<br>
+[ScriptBlockWalkEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockWalkEvent.java) **(Walkスクリプトが実行された時)**
+<br>
+[ScriptBlockEditEvent.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/event/ScriptBlockEditEvent.java) **(スクリプトが編集された時。※ツールで編集した場合は発生しない。)**
