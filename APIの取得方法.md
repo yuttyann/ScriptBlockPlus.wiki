@@ -52,12 +52,12 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 **スクリプトが存在するかチェックする。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
-boolean checkPath = se.checkPath();
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+boolean hasPath = se.hasPath();
 
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
-boolean checkPath = sf.checkPath();
+boolean hasPath = sf.hasPath();
 ```
 
 **スクリプトを実行する。**
@@ -73,18 +73,18 @@ List<String> authors = sf.getAuthors(boolean isName);
 
 **スクリプトを作成(create)、追加する。(add)**
 ```java
-SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
-se.create(Player player, String script);
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+se.create(Player player, Location location, String script);
 
-SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
-se.add(Player player, String script);
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+se.add(Player player, Location location, String script);
 ```
 
 **スクリプトを削除する。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
-se.remove(Player player);
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+se.remove(Player player, Location location);
 
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
@@ -94,7 +94,7 @@ sf.remove();
 **変更を保存する。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(Location location, ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
 se.save();
 
 【SBFile】
@@ -151,6 +151,3 @@ public class HogeEvent extends TriggerEvent {
 	}
 }
 ```
-
-## おまけ
-**[連携プラグインのクラス](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/hook/HookPlugins.java)を作ってあるのでそこから連携プラグインの機能を使用することが出来ます。**
