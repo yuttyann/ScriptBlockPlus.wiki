@@ -18,7 +18,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 <br />
 この機能を使用することで様々な事ができるようになります。
 <br />
-オプションの追加も簡単なので、ぜひ使って下さい。
+オプションの追加も簡単です。  
 
 ## BaseOption継承クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
@@ -64,18 +64,19 @@ public class Sample extends BaseOption {
 }
 ```
 
-## Option メソッド
+## Option
 詳細はこちら->[Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)
 
-## BaseOption メソッド
+## BaseOption
 詳細はこちら->[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
 
 ## Optionの追加
 詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 <br />
 <pre>
-sbapi.addOption(Sample.class);
-sbapi.addOption(int 順番, Sample.class);
+// OptionPriority - 追加位置の指定
+// 〇〇〇.class - 追加するオプションのクラス 
+sbapi.registerOption(OptionPriority.NORMAL, Sample.class);
 </pre>
 
 config.yml->SortScripts を有効にしている場合は、<br />
@@ -90,10 +91,3 @@ config.yml->SortScripts を有効にしている場合は、<br />
 
 つまりテンプレート内の最適な順で、オプションをソートしてくれる機能です。
 </pre>
-
-## Optionの削除
-詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
-```java
-sbapi.removeOption(Sample.class);
-sbapi.removeOption(int 順番);
-```
