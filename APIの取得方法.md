@@ -26,7 +26,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v1.8.6</version>
+    <version>v1.8.7</version>
   </dependency>
 ```
 ### Gradle
