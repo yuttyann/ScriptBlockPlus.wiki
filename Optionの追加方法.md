@@ -17,8 +17,6 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加、削除方�
 このプラグインのメインの要素です。
 <br />
 この機能を使用することで様々な事ができるようになります。
-<br />
-オプションの追加も簡単です。  
 
 ## BaseOption継承クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
@@ -73,11 +71,11 @@ public class Sample extends BaseOption {
 ## Optionの追加
 詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
 <br />
-<pre>
+```java
 // OptionPriority - 追加位置の指定
 // 〇〇〇.class - 追加するオプションのクラス 
 sbapi.registerOption(OptionPriority.NORMAL, Sample.class);
-</pre>
+```
 
 config.yml->SortScripts を有効にしている場合は、<br />
 登録されているオプションの順にソートしていきます。
