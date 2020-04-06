@@ -26,7 +26,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加方法](https
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v1.8.7</version>
+    <version>v1.8.8</version>
   </dependency>
 ```
 ### Gradle
@@ -39,7 +39,7 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加方法](https
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.8.6'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.8.8'
 　}
 ```
 ## APIの取得
