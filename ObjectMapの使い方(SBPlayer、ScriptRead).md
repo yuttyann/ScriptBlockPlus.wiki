@@ -33,14 +33,12 @@ ObjectMap objectMap = sbPlayer.getObjectMap();
 ## ObjectMapの取得(ScriptReadの場合)
 一時的なデータを扱います。(スクリプト実行終了後、自動的に初期化)
 <br />
-ScriptReadに継承されているObjectMapはUUIDを内包しておりスクリプトの実行をするたびに生成され、
-<br />
-同時にスクリプトを実行しても、内部データを重複させずに保持されることができます。
+同時にスクリプトを実行しても内部データを重複させずに保持させることができます。
 <br />
 <br />
 [ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)に継承されているため、
 BaseOption内のgetScriptRead()から取得可能です。
 <br>
-使い方の例としてはオプション内で一時的なデータを保存し、
+使い方の例としてはオプション内で一時的なデータを保存して、
 <br>
-エンドプロセスで保存したデータを利用する等です。
+エンドプロセスや別のオプションで保存したデータを利用する等です。
