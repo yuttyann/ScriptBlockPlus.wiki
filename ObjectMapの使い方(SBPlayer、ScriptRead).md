@@ -18,7 +18,8 @@ EndProcessの追加、削除方法はこちら([EndProcessの追加方法](https
 <br />
 ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.html)のようにデータを保持させることができます。
 <br />
-メソッド等の詳しい情報は[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)をご覧ください。
+<br />
+詳細はこちら->[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)
 
 ## ObjectMapの取得(SBPlayerの場合)
 プレイヤー個別にデータを管理することができます。
