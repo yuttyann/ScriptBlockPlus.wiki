@@ -77,7 +77,7 @@ public class Sample extends BaseOption {
 sbapi.registerOption(OptionPriority.NORMAL, Sample.class);
 ```
 
-config.yml->SortScripts を有効にしている場合は、<br />
+[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)->[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、<br />
 登録されているオプションの順にソートしていきます。
 <pre>
 ★実行例★
