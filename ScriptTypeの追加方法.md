@@ -33,4 +33,4 @@ public static final ScriptType HOGE = new ScriptType("hoge");
 ```
 追加した時点で、パーミッション、コマンド、Tab保管に自動で反映されます。
 <br />
-イベントの作成、初期パーミッションの権限振り分け([`plugin.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/plugin.yml))の設定等は各自のプラグインで行ってください。
+イベントの作成、初期パーミッションの権限振り分け(`plugin.yml`)の設定等は各自のプラグインで行ってください。
