@@ -37,7 +37,7 @@
 |**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)<br />&lt;/ワールド,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
+|**execute** |@execute:[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)<br />&lt;/ワールド,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
 |**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
 
 ## Calculation 解説
