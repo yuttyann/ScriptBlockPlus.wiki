@@ -10,7 +10,7 @@
 コマンドの説明文は[言語ファイル](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/resources/lang)をご覧ください。
 <table>
 <tr><th>コマンド名</th><th>短縮形</th><th>説明</th><th>パーミッション</th></tr>
-<tr><th>scriptblockplus</th><th>sbp</th><td>ScriptBlockPlusのコマンド</td><td>無し、引数依存</td></tr>
+<tr><th>scriptblockplus</th><th>sbp</th><td>ScriptBlockPlusのコマンド</td><td>引数依存</td></tr>
 </table>
 <table>
 <tr><th>引数名</th><th>パーミッション</th><th>デフォルト</th></tr>
