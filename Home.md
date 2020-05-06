@@ -10,7 +10,7 @@ APIの取得方法はこちら([APIとEventの使用方法](https://github.com/y
 <br />
 ScriptTypeの追加はこちら([ScriptTypeの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/ScriptTypeの追加方法))
 <br />
-ObjectMapの使い方はこちら([ObjectMapの使い方(SBPlayer、ScriptRead)](ObjectMapの使い方(SBPlayer、ScriptRead)))
+ObjectMapの使い方はこちら([ObjectMapの使い方](ObjectMapの使い方))
 <br />
 Optionの追加、削除方法はこちら([Optionの追加方法](https://github.com/yuttyann/ScriptBlockPlus/wiki/Optionの追加方法))
 <br />
