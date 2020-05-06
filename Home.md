@@ -1,7 +1,7 @@
 ## General
-[オプションの詳細](https://github.com/yuttyann/ScriptBlockPlus/wiki/オプションの詳細)  
-[コマンドとパーミッション](https://github.com/yuttyann/ScriptBlockPlus/wiki/コマンドとパーミッション)  
-[新しい言語の追加](https://github.com/yuttyann/ScriptBlockPlus/wiki/新しい言語の追加)  
+[[JP] Option Description](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)  
+[[JP] Command and Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)  
+[[JP] Add New Language](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Add-new-language)  
 ## For Developers
 [[JP] API Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)  
 [[JP] ScriptType Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ScriptType-Tutorial)  
