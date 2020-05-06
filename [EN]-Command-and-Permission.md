@@ -1,9 +1,9 @@
 ## ScriptType
 <table>
-<tr><th>ScriptType</th><th>説明</th></tr>
-<tr><th>interact</th><th>ブロックを叩いた時</th></tr>
-<tr><th>break</th><th>ブロックを破壊した時</th></tr>
-<tr><th>walk</th><th>ブロックを歩いた時</th></tr>
+<tr><th>ScriptType</th><th>Description</th></tr>
+<tr><th>interact</th><th>When you click on a block.</th></tr>
+<tr><th>break</th><th>When you destroy a block.</th></tr>
+<tr><th>walk</th><th>When I walked on the block.</th></tr>
 </table>
 
 ## ScriptBlockPlus Commands
