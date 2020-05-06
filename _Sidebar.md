@@ -1,7 +1,7 @@
   * [Home](https://github.com/yuttyann/ScriptBlockPlus/wiki)
   * [General](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [[JP] Option Description](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)
-    * [[JP] Command and Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)
+    * [[JP] Command, Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)
   * [For Developers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
     * [[JP] API Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)
     * [[JP] ScriptType Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ScriptType-Tutorial)
