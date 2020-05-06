@@ -15,8 +15,8 @@
 |:---:|:---|:---|
 |**scriptaction** |@scriptaction:&lt;アクション&gt;<br />`,`で区切ると複数可能 |指定した条件と一致する場合有効です。<br />`shift` シフト<br />`left` 左クリック<br />`right` 右クリック |
 |**blocktype** |@blocktype:&lt;ブロックID&gt;<br />`,`で区切ると複数可能 |指定したブロックと一致する場合有効です。<br />ブロックIDは`Material`を参照してください。 |
-|**group** |@group:[ワールド/]&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
-|**permission** |@perm:[ワールド/]&lt;権限&gt; |指定した権限と一致する場合有効です。 |
+|**group** |@group:[ワールド/]<br />&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
+|**permission** |@perm:[ワールド/]<br />&lt;権限&gt; |指定した権限と一致する場合有効です。 |
 |**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
 |**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptType`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)、`UUID`、**`座標`** です。 |
