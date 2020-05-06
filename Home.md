@@ -1,6 +1,6 @@
 ## General
 [[JP] Option Description](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)  
-[[JP] Command and Permiss](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)  
+[[JP] Command and Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)  
 ## For Developers
 [[JP] API Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)  
 [[JP] ScriptType Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ScriptType-Tutorial)  
