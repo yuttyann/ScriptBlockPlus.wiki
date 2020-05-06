@@ -7,7 +7,7 @@
 </table>
 
 ## ScriptBlockPlus Commands
-コマンドの説明文は[言語ファイル](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/resources/lang)をご覧ください。
+See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/resources/lang) for command descriptions.
 <table>
 <tr><th>Command</th><th>Short</th><th>Description</th><th>Permission</th></tr>
 <tr><th>scriptblockplus</th><th>sbp</th><td>ScriptBlockPlus Commands</td><td>Argument dependent</td></tr>
@@ -32,7 +32,7 @@
 ## ScriptBlockPlus Arguments
 <table>
 <tr><th>Name</th><th>Description</th></tr>
-<tr><th>&lt;scripttype&gt;</th><th>[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scripttype)</th></tr>
+<tr><th>&lt;scripttype&gt;</th><th>ScriptType</th></tr>
 <tr><th>&lt;world&gt;</th><th>World mame</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X, Y, Z coordinate</th></tr>
 <tr><th>&lt;pasteonair&gt;</th><th>Whether to paste the script on the air block.(true / false)</th></tr>
