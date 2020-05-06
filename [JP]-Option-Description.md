@@ -13,32 +13,32 @@
 
 | ID | 構文 | 説明 |
 |:---:|:---|:---|
-|**scriptaction** |@scriptaction:アクション<br />`,`で区切ると複数可能 |指定した条件と一致する場合有効です。<br />`shift` シフト<br />`left` 左クリック<br />`right` 右クリック |
-|**blocktype** |@blocktype:ブロックID<br />`,`で区切ると複数可能 |指定したブロックと一致する場合有効です。<br />ブロックIDは`Material`を参照してください。 |
+|**scriptaction** |@scriptaction:&lt;アクション&gt;<br />`,`で区切ると複数可能 |指定した条件と一致する場合有効です。<br />`shift` シフト<br />`left` 左クリック<br />`right` 右クリック |
+|**blocktype** |@blocktype:&lt;ブロックID&gt;<br />`,`で区切ると複数可能 |指定したブロックと一致する場合有効です。<br />ブロックIDは`Material`を参照してください。 |
 |**group** |@group:[ワールド/]グループ |指定したグループと一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
 |**permission** |@perm:[ワールド/]権限 |指定した権限と一致する場合有効です。 |
-|**calculation** |@calc:値1 演算子 値2<br />[失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/オプションの記述方法と詳細#calculation-解説)を参照 |
-|**oldcooldown** |@oldcooldown:秒数 |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
-|**cooldown** |@cooldown:秒数 |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptType`](https://github.com/yuttyann/ScriptBlockPlus/wiki/コマンドとパーミッション#scripttype-一覧)、`UUID`、**`座標`** です。 |
-|**delay** |@delay:Tick(20Tickで1秒)<br />[/実行保持?] |スクリプトを遅延させて実行します。<br />実行保持が有効の場合、<br />遅延が終了するまで再度実行は不可です。 |
-|**itemhand** |@hand:アイテムID<br />[:ダメージ値] 個数 [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。<br />アイテムIDは`Material`を参照してください。 |
-|**itemcost** |$item:アイテムID<br />[:ダメージ値] 個数 [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。<br />アイテムIDは`Material`を参照してください。 |
-|**moneycost** |$cost:値段 |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
-|**group_add** |@groupADD:[ワールド/]<br />グループ |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**group_remove** |@groupREMOVE:[ワールド/]<br />グループ |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**perm_add** |@permADD:[ワールド/]<br />権限 |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**perm_remove** |@permREMOVE:[ワールド/]<br />権限 |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**say** |@say メッセージ |プレイヤーに`Say`コマンドを実行します。 |
-|**server** |@server メッセージ |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**toplayer** |@player メッセージ |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**sound** |@sound:サウンドID<br />-音量-高さ[-遅延]<br />[/ワールド再生?] |プレイヤー座標からサウンドを再生します。 |
-|**title** |@title:メイン/サブ<br />[/表示-待ち-消滅(時間)] |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**actionbar** |@actionbar:メッセージ |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypass** |@bypass [/]コマンド |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**command** |@command [/]コマンド |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**console** |@console [/]コマンド |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/コマンドとパーミッション#scripttype-一覧)<br />/ワールド,X,Y,Z |指定座標のスクリプトを実行します。 |
-|**amount** |@amount:回数 |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
+|**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt; &lt;値2&gt;<br />[失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
+|**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
+|**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptType`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)、`UUID`、**`座標`** です。 |
+|**delay** |@delay:&lt;1/20秒&gt;<br />[/実行保持?] |スクリプトを遅延させて実行します。<br />実行保持が有効の場合、<br />遅延が終了するまで再度実行は不可です。 |
+|**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。<br />アイテムIDは`Material`を参照してください。 |
+|**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。<br />アイテムIDは`Material`を参照してください。 |
+|**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
+|**group_add** |@groupADD:[ワールド/]<br />&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**group_remove** |@groupREMOVE:[ワールド/]<br />&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**perm_add** |@permADD:[ワールド/]<br />&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**perm_remove** |@permREMOVE:[ワールド/]<br />&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**say** |@say &lt;メッセージ&gt; |プレイヤーに`Say`コマンドを実行します。 |
+|**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/ワールド再生?] |プレイヤー座標からサウンドを再生します。 |
+|**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待ち-消滅(時間)] |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**actionbar** |@actionbar:&lt;メッセージ&gt; |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**execute** |@execute:[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)<br />&lt;/ワールド,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
+|**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
 
 ## Calculation 解説
 | 関係演算子 | 例 | 説明 |
