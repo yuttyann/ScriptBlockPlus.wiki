@@ -1,4 +1,4 @@
-## EndProcess実装クラスの作成
+## クラスの作成
 **[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
 ```java
 public class Sample implements EndProcess {
