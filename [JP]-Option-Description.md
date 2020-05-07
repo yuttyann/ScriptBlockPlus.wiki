@@ -20,7 +20,7 @@
 |**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
 |**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptType`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)、`UUID`、**`座標`** です。 |
-|**delay** |@delay:&lt;1/20秒&gt;<br />[/実行制限?] |スクリプトを遅延させて実行します。<br />実行制限が有効の場合、<br />遅延が終了するまで再度実行は不可です。 |
+|**delay** |@delay:&lt;1/20秒&gt;<br />[/実行制限?] |スクリプトを遅延させて実行します。<br />実行制限が`True`の場合、<br />遅延が終了するまで再度実行は不可です。 |
 |**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。<br />アイテムIDは`Material`を参照してください。 |
 |**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。<br />アイテムIDは`Material`を参照してください。 |
 |**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
