@@ -33,10 +33,10 @@ public class Sample extends BaseOption {
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
-        // このメソッドは生成しなくても動作に問題はないよ！
+        // このメソッドは基本的には不要のため、生成しなくても大丈夫です。
 	@Override
 	public boolean isFailedIgnore() {
-                // 戻り値解説 <true = EndProcessを無視、false = EndProcessを実行(基本これ！)>
+                // 戻り値解説 <true = EndProcessを無視、false = EndProcessを実行>
 		return false;
 	}
 }
