@@ -89,28 +89,28 @@ sf.save();
 
 ## Eventの追加
 ```java
-//実装例なので、適当な命名 「Hoge」
-//物がブロックに当たった場合にスクリプトを実行するという処理
+// 物がブロックに当たった場合にスクリプトを実行するという処理の実装例です。
 //ScriptListener.java を継承することが基本的な前提
-public class HogeListener extends ScriptListener {
+public class ScriptHitListener extends ScriptListener {
 
-	public static final ScriptType HOGE = new ScriptType("hoge"); // ScriptType を生成
+	public static final ScriptType HIT = new ScriptType("hit"); // ScriptType を生成
 
-	public HogeListener(Plugin plugin) {
-		super(plugin, HOGE);
+	public ScriptHitListener(Plugin plugin) {
+		super(plugin, HIT);
 	}
 
-	@EventHandler // ブロックに物が当たった時のイベント
+	@EventHandler // 物が当たった時のイベント
 	public void onProjectileHitEvent(ProjectileHitEvent event) {
 		Entity entity = event.getEntity();
 		if (entity instanceof Player) {
 			Block block = event.getHitBlock();
 			Location location = block.getLocation();
-			if (mapManager.containsCoords(scriptType, location)) { // 指定座標にスクリプトが存在しているのかチェック
+                        // 指定座標にスクリプトが存在しているのかチェック
+			if (mapManager.containsCoords(scriptType, location)) { 
 				Player player = (Player) entity;
-				HogeEvent hogeEvent = new HogeEvent(player, block);
-				Bukkit.getServer().getPluginManager().callEvent(hogeEvent); //HogeEvent を呼ぶ
-				if (hogeEvent.isCancelled()) {
+				ScriptHit hitEvent = new ScriptHitEvent(player, block);
+				Bukkit.getServer().getPluginManager().callEvent(hitEvent); //ScriptHitEvent を呼ぶ
+				if (hitEvent.isCancelled()) {
 					return;
 				}
 				new ScriptRead(this, player, location).read(0); // スクリプトを実行する
@@ -119,10 +119,10 @@ public class HogeListener extends ScriptListener {
 	}
 }
 
-// トリガーの実行イベントを作る場合は TriggerEvent.java を継承するとスムーズに作ることが可能
-public class HogeEvent extends TriggerEvent {
+// 呼び出されるイベントのクラス
+public class ScriptHitEvent extends TriggerEvent {
 
-	public HogeEvent(Player player, Block block) {
+	public ScriptHitEvent(Player player, Block block) {
 		super(player, block);
 	}
 }
