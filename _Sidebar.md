@@ -9,5 +9,5 @@
   * [[JP] ScriptType Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ScriptType-Tutorial)
   * [[JP] ObjectMap Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ObjectMap-Tutorial)
   * [[JP] Option Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Tutorial)
-  * [[JP] EndProcess Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Tutorial)
+  * [[JP] EndProcess Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-EndProcess-Tutorial)
   * [[JP] Add New Language](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Add-new-language)
