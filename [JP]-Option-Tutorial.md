@@ -29,7 +29,7 @@ public class Sample extends BaseOption {
         }
 
 	/**
-	 * 失敗時に終了処理を無視するかどうか</br>
+	 * 失敗時に終了処理を無視するかどうか
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
