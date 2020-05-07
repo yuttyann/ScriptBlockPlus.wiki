@@ -1,4 +1,4 @@
-## BaseOption継承クラスの作成
+## クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
 public class Sample extends BaseOption {
