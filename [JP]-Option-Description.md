@@ -37,7 +37,7 @@
 |**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:&lt;[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)&gt;<br />/&lt;ワールド,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
+|**execute** |@execute:&lt;[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)&gt;<br />/&lt;World,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
 |**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
 
 ## Calculation 解説
@@ -54,8 +54,8 @@
 |:---|:---|
 |**数値** |小数点も使用可能 |
 |**文字列** |演算子"=="のみ使用可能です。 |
-|**プレースホルダ（デフォルト）** | <a href="#place-d">下記を参照</a> |
-|**プレースホルダ（PlaceholderAPI）** |[プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPIが必要`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
+|**プレースホルダ(Default)** | <a href="#place-d">下記を参照</a> |
+|**プレースホルダ(PlaceholderAPI)** |[プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPIが必要`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
 
 <br />
 <details open>
