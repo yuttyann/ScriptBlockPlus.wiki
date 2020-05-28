@@ -63,11 +63,11 @@
 
 | プレースホルダ | 説明 |
 |:---|:---|
-|**%player_others_in_range_<distance>%** | 周囲のプレイヤー数 |
+|**%player_others_in_range_&lt;distance&gt;%** | 周囲のプレイヤー数 |
 |**%player_count_[scripttype/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | 指定座標のスクリプトの実行回数 |
-|**%player_ping_<player>%** | PING値 |
-|**%server_online_<world>%** | ワールドのプレイヤー数 |
-|**%objective_score_<objectname>%** | オブジェクトスコア |
+|**%player_ping_&lt;player&gt;%** | PING値 |
+|**%server_online_&lt;world&gt;%** | ワールドのプレイヤー数 |
+|**%objective_score_&lt;objectname&gt;%** | オブジェクトスコア |
 |**%server_online%** | オンラインプレイヤー数 |
 |**%server_offline%** | オフラインプレイヤー数 |
 |**%player_count%** | スクリプトの実行回数（座標別） |
