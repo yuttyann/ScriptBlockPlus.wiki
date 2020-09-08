@@ -1,4 +1,4 @@
-## ObjectMapの概要
+## 概要
 [SBPlayer.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/SBPlayer.java)と[ScriptRead.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptRead.java)から取得できる。
 <br />
 ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.html)のようにデータを保持させることができます。
@@ -6,7 +6,7 @@ ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.htm
 <br />
 詳細はこちら->[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)
 
-## ObjectMapの取得(SBPlayerの場合)
+## SBPlayerによる取得
 プレイヤー個別にデータを管理することができます。
 <br />
 ObjectMapを使用することで、Map<UUID, xxx>等を書く必要が無くなります。
@@ -15,7 +15,7 @@ SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) or SBPlayer.fromUUID(UUID
 ObjectMap objectMap = sbPlayer.getObjectMap();
 ```
 
-## ObjectMapの取得(ScriptReadの場合)
+## ScriptReadによる取得
 一時的なデータを扱います。(スクリプト実行終了後、自動的に初期化)
 <br />
 同時にスクリプトを実行しても内部データを重複させずに保持させることができます。
