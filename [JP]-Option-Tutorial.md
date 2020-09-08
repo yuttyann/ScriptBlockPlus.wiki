@@ -1,3 +1,8 @@
+## 概要
+このプラグインの中核となる機能です。  
+オプションを追加することでスクリプトに思い通りの動作をさせることが可能です。
+最初のステップとして、メッセージをプレイヤーに表示する簡単なプログラムから書くことを推奨します。
+
 ## クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
