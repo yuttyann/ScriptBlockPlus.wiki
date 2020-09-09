@@ -33,7 +33,7 @@
 |**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/ワールド再生?] |プレイヤー座標からサウンドを再生します。 |
 |**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待ち-消滅(時間)] |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**actionbar** |@actionbar:&lt;メッセージ&gt; |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**actionbar** |@actionbar:&lt;メッセージ&gt;[/表示秒数] |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
