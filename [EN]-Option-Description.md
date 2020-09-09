@@ -33,7 +33,7 @@
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/Play sound in the world?] |Plays a sound from player coords. |
 |**title** |@title:&lt;main&gt;[/sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**actionbar** |@actionbar:&lt;Message&gt; |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass** |@bypass [/]&lt;Command&gt; |Executes the command, ignoring permissions.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;Command&gt; |Run commands from the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;Command&gt; |Run commands from the console.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
