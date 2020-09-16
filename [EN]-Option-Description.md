@@ -64,7 +64,7 @@
 | Placeholder | Description |
 |:---|:---|
 |**%player_others_in_range_&lt;distance&gt;%** | The number of players around you. |
-|**%player_count_[scripttype/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | The number of times the script with the specified coords is executed. |
+|**%player_count_[[scripttype](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scripttype)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | The number of times the script with the specified coords is executed. |
 |**%player_ping_&lt;player&gt;%** | Ping |
 |**%server_online_&lt;world&gt;%** | The number of players in the world. |
 |**%objective_score_&lt;objectname&gt;%** | The score of the object. |
