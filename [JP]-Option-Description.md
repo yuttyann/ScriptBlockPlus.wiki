@@ -37,7 +37,7 @@
 |**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:&lt;[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)&gt;<br />/&lt;World,X,Y,Z&gt; |指定座標のスクリプトを実行します。 |
+|**execute** |@execute:&lt;[スクリプトの種類](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
 |**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
 
 ## Calculation 解説
@@ -64,7 +64,7 @@
 | プレースホルダ | 説明 |
 |:---|:---|
 |**%player_others_in_range_&lt;distance&gt;%** | 周囲のプレイヤー数 |
-|**%player_count_[scripttype/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | 指定座標のスクリプトの実行回数 |
+|**%player_count_[[scripttype](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | 指定座標のスクリプトの実行回数 |
 |**%player_ping_&lt;player&gt;%** | PING値 |
 |**%server_online_&lt;world&gt;%** | ワールドのプレイヤー数 |
 |**%objective_score_&lt;objectname&gt;%** | オブジェクトスコア |
