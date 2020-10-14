@@ -24,7 +24,7 @@
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v1.9.9'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.0'
 　}
 ```
 ## APIの取得
