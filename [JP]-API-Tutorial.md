@@ -108,7 +108,7 @@ public class ScriptHitListener extends ScriptListener {
                         // 指定座標にスクリプトが存在しているのかチェック
 			if (mapManager.containsCoords(scriptType, location)) { 
 				Player player = (Player) entity;
-				ScriptHit hitEvent = new ScriptHitEvent(player, block);
+				ScriptHitEvent hitEvent = new ScriptHitEvent(player, block);
 				Bukkit.getServer().getPluginManager().callEvent(hitEvent); //ScriptHitEvent を呼ぶ
 				if (hitEvent.isCancelled()) {
 					return;
