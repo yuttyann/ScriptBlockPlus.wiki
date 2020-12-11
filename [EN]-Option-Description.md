@@ -31,7 +31,7 @@
 |**say** |@say &lt;Message&gt; |Let the player execute the `Say` command. |
 |**server** |@server &lt;Message&gt; |Send a message to the entire server.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/Play sound in the world?] |Plays a sound from player coords. |
+|**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/Send to all players?] |Plays a sound from player coords. |
 |**title** |@title:&lt;main&gt;[/sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass** |@bypass [/]&lt;Command&gt; |Executes the command, ignoring permissions.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
