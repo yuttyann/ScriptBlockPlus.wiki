@@ -42,10 +42,8 @@ public class Sample extends BaseOption {
 }
 ```
 
-## Option
+## Option, BaseOption
 クラスの詳細 &lt;[Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)
-
-## BaseOption
 クラスの詳細 &lt;[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)&gt;
 
 ## オプションの追加
