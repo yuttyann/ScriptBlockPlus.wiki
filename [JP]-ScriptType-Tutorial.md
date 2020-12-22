@@ -6,7 +6,6 @@
 クラスの詳細 &lt;[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)&gt;
 
 ## ScriptTypeの追加
-<br />
 インスタンスを生成した時点で追加されます。
 <br />
 追加した時点で、パーミッション、コマンド、Tab保管に自動で反映されます。
