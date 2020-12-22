@@ -4,6 +4,7 @@
 <tr><th>interact</th><th>ブロックを叩いた時</th></tr>
 <tr><th>break</th><th>ブロックを破壊した時</th></tr>
 <tr><th>walk</th><th>ブロックを歩いた時</th></tr>
+<tr><th>hit</th><th>ブロックに物を当てた時</th></tr>
 </table>
 
 ## ScriptBlockPlus コマンド
