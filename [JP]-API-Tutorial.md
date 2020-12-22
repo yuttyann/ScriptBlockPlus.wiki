@@ -11,7 +11,7 @@
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v2.0.1</version>
+    <version>v2.0.2</version>
   </dependency>
 ```
 ### Gradle
@@ -24,11 +24,11 @@
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.1'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.2'
 　}
 ```
 ## APIの取得
-詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
+クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 ```java
 ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ```
@@ -53,10 +53,10 @@ sbapi.scriptRead(Player player, Location location, ScriptType scriptType, int in
 **スクリプトの作者を取得する。**
 ```java
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
-List<String> authors = sf.getAuthors(boolean isMinecraftID);
+List<UUID> author = sf.getAuthor();
 ```
 
-**スクリプトを作成(create)、追加する。(add)**
+**スクリプトを作成、追加する。**
 ```java
 SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
 se.create(Player player, Location location, String script);
