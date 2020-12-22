@@ -33,7 +33,7 @@
 ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ```
 
-## APIの使用(簡単な例)
+## APIの使用（簡易的な物です。）
 **スクリプトが存在するかチェックする。**
 ```java
 【SBEdit】
