@@ -34,7 +34,9 @@
 |**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/全員に送信?] |プレイヤー座標からサウンドを再生します。 |
 |**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待ち-消滅]\(Tick\) |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;メッセージ&gt;[/秒数] |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypass** |@bypass [/]&lt;コマンド&gt; |権限を無視してコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypass_op** |@bypass [/]&lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypass_perm** |@bypassPERM:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/権限&gt; |一時的に権限を与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypass_group** |@bypassGROUP:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/グループ&gt; |一時的にグループを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**execute** |@execute:&lt;[スクリプトの種類](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scripttype-一覧)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
