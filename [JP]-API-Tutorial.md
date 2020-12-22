@@ -38,11 +38,11 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ```java
 【SBEdit】
 SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
-boolean hasPath = se.has();
+boolean has = se.has();
 
 【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
-boolean hasPath = sf.has();
+boolean has = sf.has();
 ```
 
 **スクリプトを実行する。**
