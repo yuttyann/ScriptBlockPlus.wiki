@@ -9,10 +9,12 @@
 ## ScriptTypeの追加
 <br />
 インスタンスを生成した時点で追加されます。
-```java
-// 追加 例
-public static final ScriptType HOGE = new ScriptType("hoge");
-```
+<br />
 追加した時点で、パーミッション、コマンド、Tab保管に自動で反映されます。
 <br />
-イベントの作成、初期パーミッションの権限振り分け(`plugin.yml`)の設定等は各自のプラグインで行ってください。
+<strong>イベントの作成、初期パーミッションの権限振り分け(plugin.yml)の設定等は各自のプラグインで行ってください。</strong>
+
+```java
+// HOGE というトリガーを追加
+public static final ScriptType HOGE = new ScriptType("hoge");
+```
