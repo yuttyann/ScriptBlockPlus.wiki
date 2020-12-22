@@ -1,15 +1,12 @@
 ## ScriptTypeの概要
-このプラグインの中核となる機能です。
+スクリプトを実行するためのトリガーです。
 <br />
-叩く、壊す、踏む等の発動条件の追加もScriptTypeを利用しています。
-<br />
-つまりスクリプトを判別する為に使用するキーです。
+叩く、壊す、踏む、当てる等の条件の追加も"`ScriptType`"を利用しています。
 <br />
 <br />
 詳細はこちら->[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)
 
 ## ScriptTypeの追加
-実は「ScriptBlock v1.6.0」から、ScriptTypeの追加が可能です。
 <br />
 インスタンスを生成した時点で追加されます。
 ```java
