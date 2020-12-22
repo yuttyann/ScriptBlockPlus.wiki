@@ -3,8 +3,7 @@
 <br />
 叩く、壊す、踏む、当てる等の条件の追加も"`ScriptType`"を利用しています。
 <br />
-<br />
-詳細はこちら->[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)
+クラスの詳細 &lt;[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)&gt;
 
 ## ScriptTypeの追加
 <br />
