@@ -6,12 +6,8 @@
 ## クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
+@OptionTag(name = "sample", syntax = "@sample:") //名前と構文の指定の例
 public class Sample extends BaseOption {
-
-	public Sample() {
-                super("名前(例: sample)", "構文(例: @sample:、@sample )");
-		//名前はパーミッションノードに使用するため、分かりやすい名前で作成してください。
-	}
 
 	/**
 	 * インスタンスを生成する
@@ -28,8 +24,7 @@ public class Sample extends BaseOption {
 	 */
 	@Override
         protected boolean isValid() throws Exception {
-                // オプションの処理
-                // 戻り値解説 <true = スクリプトの続行、false = スクリプトの停止>
+                // 戻り値 true = スクリプトの続行、false = スクリプトの中止
                 return true;
         }
 
@@ -38,31 +33,34 @@ public class Sample extends BaseOption {
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
-        // このメソッドは基本的には不要のため、生成しなくても大丈夫です。
+        /* このメソッドは必要な時のみ継承してください */
 	@Override
 	public boolean isFailedIgnore() {
-                // 戻り値解説 <true = EndProcessを無視、false = EndProcessを実行>
+                // 戻り値 true = 終了処理を無視、false = 終了処理を実行
 		return false;
 	}
 }
 ```
 
 ## Option
-詳細はこちら->[Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)
+クラスの詳細 &lt;[Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)
 
 ## BaseOption
-詳細はこちら->[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
+クラスの詳細 &lt;[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)&gt;
 
-## Optionの追加
-詳細はこちら->[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)
-<br />
+## オプションの追加
+クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 ```java
-// OptionPriority - 追加位置の指定
-// 〇〇〇.class - 追加するオプションのクラス 
-sbapi.registerOption(OptionPriority.NORMAL, Sample.class);
-```
+sbapi.registerOption(new OptionIndex(IndexType.<追加する位置>, <検索するオプションのクラス>), <追加するオプションのクラス>);
 
-[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)->[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、<br />
+/**
+ *【補足"OptionIndex"について】
+ * 例: オプション"Cooldown"の一つ前にオプション"Simple"を追加したい場合
+ **/
+sbapi.registerOption(new OptionIndex(IndexType.BEFORE[検索したオプションの一つ前]), Cooldown.class[検索するクラス]), Simple.class[追加するクラス]);
+```
+## オプションのソート
+[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)->[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、
 登録されているオプションの順にソートしていきます。
 <pre>
 ★実行例★
@@ -72,5 +70,5 @@ sbapi.registerOption(OptionPriority.NORMAL, Sample.class);
 【SortScripts: false】
 [@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
 
-つまりテンプレート内の最適な順で、オプションをソートしてくれる機能です。
+最適な順で、オプションをソートしてくれる便利な機能です。
 </pre>
