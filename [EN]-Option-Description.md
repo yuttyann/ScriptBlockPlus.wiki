@@ -35,8 +35,8 @@
 |**title** |@title:&lt;main&gt;[/sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass_op** |@bypass [/]&lt;Command&gt; |Temp give OP and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**bypass_perm** |@bypassPERM:[/]&lt;Command&gt;<br />[/World]&lt;/Permission&gt; |Temp give Permission and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**bypass_group** |@bypassGROUP:[/]&lt;Command&gt;<br />[/World]&lt;/Group&gt; |Temp give Group and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**bypass_perm** |@bypassPERM:[/]&lt;Command&gt;<br />[/World]&lt;/Node&gt; |Temp give Permission and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**bypass_group** |@bypassGROUP:[/]&lt;Command&gt;<br />[/World]&lt;/GroupID&gt; |Temp give Group and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;Command&gt; |Run commands from the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;Command&gt; |Run commands from the console.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**execute** |@execute:&lt;[ScriptType](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scripttype)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
