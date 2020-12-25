@@ -16,14 +16,14 @@ ObjectMap objectMap = sbPlayer.getObjectMap();
 一時的なデータを扱います（保持している要素はすべてのスクリプトの実行が終了した際に初期化されます。）
 ```
 初期化までのプロセス
-ScriptRead
+ScriptRead 生成
 ↓
-ObjectMap
+ObjectMap 生成
 ↓
-ScriptRead.read
+ScriptRead.read 実行
 ↓
-EndProcess
+EndProcess 実行
 ↓
-ObjectMap.clear
+ObjectMap.clear 実行
 ```
 メソッドの詳細 &lt;[BaseOption.java/getTempMap](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java#L91)&gt;
