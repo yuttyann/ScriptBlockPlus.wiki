@@ -86,3 +86,36 @@ se.save();
 SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
 ```
+
+**トリガーを追加する（例）**
+```java
+public class HogeListener implements Listener {
+
+    public static final ScriptType HOGE = new ScriptType("hoge"); // トリガーを生成（インスタンスを作成した時点で登録される）
+
+
+    // スクリプトの実行例
+    @EventHandler
+    public void onHoge(HogeEvent event) {
+        Block block = event.getBlock();
+        Location location = block.getLocation();
+        if (BlockScriptJson.has(location, HOGE)) { // スクリプトが存在するのかチェックを行う。
+            Player player = event.getPlayer();
+            ScriptBlockHogeEvent hogeEvent = new ScriptBlockHogeEvent(player, block); // スクリプトを実行したというイベントを送る
+            Bukkit.getServer().getPluginManager().callEvent(hogeEvent);
+            if (hogeEvent.isCancelled()) {
+                return;
+            }
+            new ScriptRead(player, location, HOGE).read(0); // スクリプトを実行する
+        }
+    }
+}
+
+// 呼び出されるイベントの例
+public class ScriptBlockHogeEvent extends TriggerEvent { // TriggerEvent というクラスを継承する
+
+    public ScriptBlockHogeEvent(Player player, Block block) {
+        super(player, block);
+    }
+}
+```
