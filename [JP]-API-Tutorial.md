@@ -106,6 +106,10 @@ public class HogeListener implements Listener {
             if (hogeEvent.isCancelled()) {
                 return;
             }
+            if (!Permission.has(player, HOGE, false)) {
+                SBConfig.NOT_PERMISSION.send(player);
+                return;
+            }
             new ScriptRead(player, location, HOGE).read(0); // スクリプトを実行する
         }
     }
