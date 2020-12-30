@@ -106,7 +106,7 @@ public class HogeListener implements Listener {
             if (hogeEvent.isCancelled()) {
                 return;
             }
-            if (!Permission.has(player, HOGE, false)) {
+            if (!Permission.has(player, HOGE, false)) { // パーミッションチェック
                 SBConfig.NOT_PERMISSION.send(player);
                 return;
             }
