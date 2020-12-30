@@ -11,7 +11,7 @@
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v2.0.3</version>
+    <version>v2.0.4</version>
   </dependency>
 ```
 ### Gradle
@@ -24,7 +24,7 @@
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.3'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.4'
 　}
 ```
 ## APIの取得
