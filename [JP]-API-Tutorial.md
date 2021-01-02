@@ -87,7 +87,7 @@ SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
 ```
 
-**トリガーを追加する（例）**
+**トリガーを追加する（今後改善予定）**
 ```java
 public class HogeListener implements Listener {
 
