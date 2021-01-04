@@ -124,10 +124,9 @@ public class ScriptBlockHogeEvent extends TriggerEvent { // TriggerEvent とい�
 }
 ```
 
-
-**トリガーを追加する(予定)**
-トリガーの実装例 &lt;[trigger](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;
-トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;
+**トリガーを追加する(予定)**  
+トリガーの実装例 &lt;[trigger](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;  
+トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
 ```java
 public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
 
