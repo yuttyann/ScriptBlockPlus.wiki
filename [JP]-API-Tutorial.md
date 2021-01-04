@@ -87,6 +87,7 @@ SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
 sf.save();
 ```
 
+
 **トリガーを追加する（[改善予定](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)）**
 ```java
 public class HogeListener implements Listener {
@@ -123,10 +124,11 @@ public class ScriptBlockHogeEvent extends TriggerEvent { // TriggerEvent とい�
     }
 }
 ```
+<details open>
+    <summary name="place-d">トリガーを追加する(v2.0.5で追加予定)</summary>
 
-**トリガーを追加する(予定)**  
-トリガーの実装例 &lt;[trigger](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;  
 トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
+トリガーの実装例 &lt;[listener/trigger/****Trigger.java](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;  
 ```java
 public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
 
@@ -159,3 +161,5 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
     }
 }
 ```
+
+</details>
