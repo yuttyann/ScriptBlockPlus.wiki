@@ -124,7 +124,7 @@ public class ScriptBlockHogeEvent extends TriggerEvent { // TriggerEvent とい�
     }
 }
 ```
-<details open>
+<details>
     <summary name="place-d">トリガーを追加する(v2.0.5で追加予定)</summary>
 
 トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
