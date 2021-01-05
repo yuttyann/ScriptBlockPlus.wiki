@@ -136,7 +136,7 @@ TriggerListener.register(new HogeTrigger(plugin));
 // 実装
 public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
 
-    public static final ScriptType HOGE = new ScriptType("hoge");
+    public static final ScriptKey HOGE = new ScriptKey("hoge");
 
     public HogeTrigger(@NotNull Plugin plugin) {
         super(plugin, HOGE, EventPriority.NORMAL);
