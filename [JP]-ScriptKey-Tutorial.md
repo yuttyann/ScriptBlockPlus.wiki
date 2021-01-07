@@ -13,6 +13,6 @@
 <strong>イベントの作成、初期パーミッションの権限振り分け(plugin.yml)の設定等は各自のプラグインで行ってください。</strong>
 
 ```java
-// HOGE というトリガーを追加
+// HOGE というキーを追加
 public static final ScriptKey HOGE = new ScriptKey("hoge");
 ```
