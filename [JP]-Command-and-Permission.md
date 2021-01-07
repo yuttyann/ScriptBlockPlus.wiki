@@ -33,7 +33,7 @@
 ## ScriptBlockPlus コマンドの引数解説
 <table>
 <tr><th>名前</th><th>説明</th></tr>
-<tr><th>&lt;scripttype&gt;</th><th>ScriptType一覧を参照</th></tr>
+<tr><th>&lt;scriptkey&gt;</th><th>ScriptKey一覧を参照</th></tr>
 <tr><th>&lt;world&gt;</th><th>ワールド名</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X座標、Y座標、Z座標</th></tr>
 <tr><th>&lt;pasteonair&gt;</th><th>空気ブロックに貼り付けるのかどうか(true / false)</th></tr>
