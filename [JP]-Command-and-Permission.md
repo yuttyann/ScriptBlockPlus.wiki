@@ -1,6 +1,6 @@
-## ScriptType 一覧
+## ScriptKey 一覧
 <table>
-<tr><th>ScriptType</th><th>説明</th></tr>
+<tr><th>ScriptKey</th><th>説明</th></tr>
 <tr><th>interact</th><th>ブロックを叩いた時</th></tr>
 <tr><th>break</th><th>ブロックを破壊した時</th></tr>
 <tr><th>walk</th><th>ブロックを歩いた時</th></tr>
