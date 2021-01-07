@@ -1,7 +1,7 @@
-## ScriptTypeの概要
+## ScriptKeyの概要
 スクリプトを判別するためのキーです。
 <br />
-叩く、壊す、踏む、当てる等の条件の追加も"`ScriptType`"を利用しています。
+叩く、壊す、踏む、当てる等の条件の追加も"`ScriptKey`"を利用しています。
 <br />
 クラスの詳細 &lt;[ScriptType.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/ScriptType.java)&gt;
 
@@ -14,5 +14,5 @@
 
 ```java
 // HOGE というトリガーを追加
-public static final ScriptType HOGE = new ScriptType("hoge");
+public static final ScriptKey HOGE = new ScriptKey("hoge");
 ```
