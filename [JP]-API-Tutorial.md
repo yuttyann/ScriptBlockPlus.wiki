@@ -11,7 +11,7 @@
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v2.0.4</version>
+    <version>v2.0.5</version>
   </dependency>
 ```
 ### Gradle
@@ -24,7 +24,7 @@
 　}
 
 　dependencies {
-　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.4'
+　　　implementation 'com.github.yuttyann:ScriptBlockPlus:v2.0.5'
 　}
 ```
 ## APIの取得
@@ -37,96 +37,58 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 **スクリプトが存在するかチェックする。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
 boolean has = se.has();
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
+SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 boolean has = sf.has();
 ```
 
 **スクリプトを実行する。**
 ```java
-sbapi.scriptRead(Player player, Location location, ScriptType scriptType, int index);
+sbapi.scriptRead(Player player, Location location, ScriptKey scriptKey, int index);
 ```
 
 **スクリプトの作者を取得する。**
 ```java
-SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
+SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 List<UUID> author = sf.getAuthor();
 ```
 
 **スクリプトを作成、追加する。**
 ```java
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
 se.create(Player player, Location location, String script);
 
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
 se.add(Player player, Location location, String script);
 ```
 
 **スクリプトを削除する。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
 se.remove(Player player, Location location);
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
+SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 sf.remove();
 ```
 
 **変更を保存する。**
 ```java
 【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptType scriptType);
+SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
 se.save();
 
 【SBFile】
-SBFile sf = sbapi.getSBFile(Location location, ScriptType scriptType);
+SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 sf.save();
 ```
 
 
-**トリガーを追加する（[改善予定](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)）**
-```java
-public class HogeListener implements Listener {
-
-    public static final ScriptType HOGE = new ScriptType("hoge"); // トリガーを生成（インスタンスを作成した時点で登録される）
-
-
-    // スクリプトの実行例
-    @EventHandler
-    public void onHoge(HogeEvent event) {
-        Block block = event.getBlock();
-        Location location = block.getLocation();
-        if (BlockScriptJson.has(location, HOGE)) { // スクリプトが存在するのかチェックを行う。
-            Player player = event.getPlayer();
-            ScriptBlockHogeEvent hogeEvent = new ScriptBlockHogeEvent(player, block); // スクリプトを実行したというイベントを送る
-            Bukkit.getServer().getPluginManager().callEvent(hogeEvent);
-            if (hogeEvent.isCancelled()) {
-                return;
-            }
-            if (!Permission.has(player, HOGE, false)) { // パーミッションチェック
-                SBConfig.NOT_PERMISSION.send(player);
-                return;
-            }
-            new ScriptRead(player, location, HOGE).read(0); // スクリプトを実行する
-        }
-    }
-}
-
-// 呼び出されるイベントの例
-public class ScriptBlockHogeEvent extends TriggerEvent { // TriggerEvent というクラスを継承する
-
-    public ScriptBlockHogeEvent(Player player, Block block) {
-        super(player, block);
-    }
-}
-```
-<details>
-    <summary name="place-d">トリガーを追加する(v2.0.5で追加予定)</summary>
-
+**トリガーを追加する**
 トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
 トリガーの実装例 &lt;[listener/trigger/****Trigger.java](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;  
 ```java
@@ -167,5 +129,3 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
     }
 }
 ```
-
-</details>
