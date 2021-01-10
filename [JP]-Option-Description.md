@@ -21,8 +21,8 @@
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
 |**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)、`UUID`、**`座標`** です。 |
 |**delay** |@delay:&lt;1/20秒&gt;<br />[/実行制限?] |スクリプトを遅延させて実行します。<br />実行制限が`True`の場合、<br />遅延が終了するまで再度実行は不可です。 |
-|**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。<br />アイテムIDは`Material`を参照してください。 |
-|**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。<br />アイテムIDは`Material`を参照してください。 |
+|**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。|
+|**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。|
 |**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
 |**group_add** |@groupADD:[ワールド/]<br />&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
 |**group_remove** |@groupREMOVE:[ワールド/]<br />&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
@@ -31,7 +31,7 @@
 |**say** |@say &lt;メッセージ&gt; |プレイヤーに`Say`コマンドを実行させます。 |
 |**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/全員に送信?] |プレイヤー座標からサウンドを再生します。 |
+|**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/全員に送信?] |スクリプトの座標からサウンドを再生します。 |
 |**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待ち-消滅]\(Tick\) |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;メッセージ&gt;[/秒数] |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**bypass_op** |@bypass [/]&lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
