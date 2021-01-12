@@ -21,8 +21,8 @@
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is `Coords`. |
 |**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey), `UUID`, `Coords`. |
 |**delay** |@delay:&lt;Tick&gt;<br />[/Execution limit?] |Run the script with a delay.<br />If the `Execution limit` is true,<br />you cannot run again if the delay is active. |
-|**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if you have the specified item in your hand.<br />It does not consume items. |
-|**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if the specified item is in the inventory.<br />It does not consume items. |
+|**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if you have the specified item in your hand.<br />Does not consume items. |
+|**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if the specified item is in the inventory.<br />Consume the item. |
 |**moneycost** |$cost:&lt;price&gt; |It is effective when the amount of money in possession exceeds the price.<br />Consume money.<br />**`Economic plugin is required.`** |
 |**group_add** |@groupADD:[World/]&lt;GroupID&gt; |Add a group to the player.<br />**`Permission plugin is required.`** |
 |**group_remove** |@groupREMOVE:[World/]&lt;GroupID&gt; |Delete a group of players.<br />**`Permission plugin is required.`** |
