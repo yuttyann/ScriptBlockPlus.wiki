@@ -8,7 +8,7 @@
 </table>
 
 ## ScriptBlockPlus コマンド
-コマンドの説明文は[言語ファイル](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/resources/lang)をご覧ください。
+コマンドの説明文は[言語ファイル](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L6)をご覧ください。
 <table>
 <tr><th>コマンド名</th><th>短縮形</th><th>説明</th><th>パーミッション</th></tr>
 <tr><th>scriptblockplus</th><th>sbp</th><td>ScriptBlockPlusのコマンド</td><td>引数依存</td></tr>
