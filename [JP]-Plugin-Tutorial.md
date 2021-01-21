@@ -17,7 +17,7 @@
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; create &lt;options&gt;** | スクリプトを作成します。<br>`以前の設定を削除し、上書きする形で作成を行います。` |
 | **/sbp &lt;scriptkey&gt; add &lt;options&gt;** | スクリプトを追加します。<br>`設定をそのままに、指定したオプションのみ追加します。` |
-| **/sbp &lt;scriptkey&gt; remove** | スクリプトを削除します。 |
-| **/sbp &lt;scriptkey&gt; view** | スクリプトを表示します。 |
+| **/sbp &lt;scriptkey&gt; remove** | スクリプトを削除します。<br>`クールタイム等を含めた全ての設定を削除します。` |
+| **/sbp &lt;scriptkey&gt; view** | スクリプトの設定を表示します。 |
 
 ## スクリプトのコピー、ペースト
