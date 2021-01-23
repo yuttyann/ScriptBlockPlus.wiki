@@ -10,7 +10,7 @@
 | **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
 | **&lt;pasteonair&gt;** |空気ブロックにペーストするのかどうか(true / false)|
 | **[filter]** |セレクターの結果を指定した引数で選別する|
-| **[selector]** |[ターゲットセレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)|
+| **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ### スクリプトの編集、表示
