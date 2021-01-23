@@ -9,7 +9,7 @@
 | **&lt;scriptkey&gt;** |[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)の一覧を参照|
 | **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
 | **&lt;pasteonair&gt;** |空気ブロックにペーストするのかどうか(true / false)|
-| **[filter]** |セレクターの結果を指定した引数で選別する|
+| **[filter]** |フィルター|
 | **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
