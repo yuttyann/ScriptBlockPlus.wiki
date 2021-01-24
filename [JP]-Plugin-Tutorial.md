@@ -68,3 +68,10 @@
 
 ### 詳細
 こちらの[サイト](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)を参照してください。
+
+コンフィグ
+-----------
+
+### SortScripts
+
+### OptionPermission
