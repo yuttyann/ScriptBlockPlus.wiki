@@ -57,16 +57,3 @@ sbapi.registerOption(new OptionIndex(IndexType.<追加する位置>, <検索す�
  **/
 sbapi.registerOption(new OptionIndex(IndexType.BEFORE[検索したオプションの一つ前]), Cooldown.class[検索するクラス]), Simple.class[追加するクラス]);
 ```
-## オプションのソート
-[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)->[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、
-登録されているオプションの順にソートしていきます。
-<pre>
-★実行例★
-【SortScripts: true】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal] 
-
-【SortScripts: false】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
-
-最適な順で、オプションをソートしてくれる便利な機能です。
-</pre>
