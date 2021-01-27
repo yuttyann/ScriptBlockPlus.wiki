@@ -73,5 +73,17 @@
 -----------
 
 ### SortScripts
+[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)->[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、
+登録されているオプションの順にソートしていきます。
+<pre>
+★実行例★
+【SortScripts: true】
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal] 
+
+【SortScripts: false】
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
+
+最適な順で、オプションをソートしてくれる便利な機能です。
+</pre>
 
 ### OptionPermission
