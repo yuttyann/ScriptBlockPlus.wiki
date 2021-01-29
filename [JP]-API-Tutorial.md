@@ -89,8 +89,8 @@ sf.save();
 
 
 **トリガーを追加する**  
-トリガーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
 トリガーの実装例 &lt;[listener/trigger/****Trigger.java](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/trigger)&gt;  
+トリガーリスナーの詳細 &lt;[TriggerListener.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/listener/TriggerListener.java)&gt;  
 ```java
 // 追加
 TriggerListener.register(new HogeTrigger(plugin));
