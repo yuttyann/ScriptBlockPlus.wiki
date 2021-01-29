@@ -7,9 +7,9 @@
 
 | 記号 | 説明 |
 |:---:|:---:|
+| **{ }** | `true` or `false`|
 | **&lt; &gt;** | 必須な項目。|
 | **[ ]** | 必須ではない項目。|
-| **{ }** | `true` or `false`|
 
 | ID | 構文 | 説明 |
 |:---:|:---|:---|
@@ -19,7 +19,7 @@
 |**permission** |@perm:[ワールド/]<br />&lt;権限&gt; |指定した権限と一致する場合有効です。 |
 |**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
-|**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)、`UUID`、**`座標`** です。 |
+|**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`UUID`、**`座標`** です。 |
 |**delay** |@delay:&lt;1/20秒&gt;<br />[/**{実行制限}**] |スクリプトを遅延させて実行します。<br />実行制限が`True`の場合、<br />遅延が終了するまで再度実行は不可です。 |
 |**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。|
 |**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] |指定した物を所持している場合有効です。<br />※アイテムを消費します。|
@@ -39,7 +39,7 @@
 |**bypass_group** |@bypassGROUP:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/グループ&gt; |一時的にグループを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:&lt;[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
+|**execute** |@execute:&lt;[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
 |**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
 
 ## Calculation 解説
@@ -66,7 +66,7 @@
 | プレースホルダ | 説明 |
 |:---|:---|
 |**%player_others_in_range_&lt;distance&gt;%** | 周囲のプレイヤー数 |
-|**%player_count_[[scriptkey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | 指定座標のスクリプトの実行回数 |
+|**%player_count_[[scriptkey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | 指定座標のスクリプトの実行回数 |
 |**%player_ping_&lt;player&gt;%** | PING値 |
 |**%server_online_&lt;world&gt;%** | ワールドのプレイヤー数 |
 |**%objective_score_&lt;objectname&gt;%** | オブジェクトスコア |
