@@ -7,9 +7,9 @@
 
 | Symbol | Description |
 |:---:|:---:|
-| **?** | `true` or `false`|
-| **&lt; &gt;** | This is an item that must be written.|
-| **[ ]** | Describe only when necessary.|
+| **&lt; &gt;** |This is an item that must be written|
+| **[ ]** |Describe only when necessary|
+| **{ }** |`true` or `false`|
 
 | ID | Syntax | Description |
 |:---:|:---|:---|
@@ -19,8 +19,8 @@
 |**permission** |@perm:[World/]&lt;Node&gt; |Enabled if it matches the specified permissions. |
 |**calculation** |@calc:&lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [Failure message] |Effective when the conditions are met.<br />`%value1%` Value1<br />`%value2%` Value2<br />`%operator%` Operator<br />See [`Calculation`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#calculation). |
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is `Coords`. |
-|**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey), `UUID`, `Coords`. |
-|**delay** |@delay:&lt;Tick&gt;<br />[/Execution limit?] |Run the script with a delay.<br />If the `Execution limit` is true,<br />you cannot run again if the delay is active. |
+|**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `UUID`, `Coords`. |
+|**delay** |@delay:&lt;Tick&gt;<br />[/**{Execution limit}**] |Run the script with a delay.<br />If the `Execution limit` is true,<br />you cannot run again if the delay is active. |
 |**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if you have the specified item in your hand.<br />Does not consume items. |
 |**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if the specified item is in the inventory.<br />Consume the item. |
 |**moneycost** |$cost:&lt;price&gt; |It is effective when the amount of money in possession exceeds the price.<br />Consume money.<br />**`Economic plugin is required.`** |
@@ -31,7 +31,7 @@
 |**say** |@say &lt;Message&gt; |Let the player execute the `Say` command. |
 |**server** |@server &lt;Message&gt; |Send a message to the entire server.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/Send to all players?] |Plays a sound from player coords. |
+|**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/**{Send to all players}**] |Plays a sound from player coords. |
 |**title** |@title:&lt;main&gt;[/sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass_op** |@bypass [/]&lt;Command&gt; |Temp give OP and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
@@ -39,7 +39,7 @@
 |**bypass_group** |@bypassGROUP:[/]&lt;Command&gt;<br />[/World]&lt;/GroupID&gt; |Temp give Group and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;Command&gt; |Run commands from the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;Command&gt; |Run commands from the console.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**execute** |@execute:&lt;[ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
+|**execute** |@execute:&lt;[ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
 |**amount** |@amount:&lt;Amount&gt; |Limit the number of executions.<br />If the conditions are met, the setting will be'Deleted'. |
 
 ## Calculation
@@ -66,7 +66,7 @@
 | Placeholder | Description |
 |:---|:---|
 |**%player_others_in_range_&lt;distance&gt;%** | The number of players around you. |
-|**%player_count_[[scriptkey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | The number of times the script with the specified coords is executed. |
+|**%player_count_[[scriptkey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission)/]&lt;world&gt;,&lt;x&gt;,&lt;y&gt;,&lt;z&gt;%** | The number of times the script with the specified coords is executed. |
 |**%player_ping_&lt;player&gt;%** | Ping |
 |**%server_online_&lt;world&gt;%** | The number of players in the world. |
 |**%objective_score_&lt;objectname&gt;%** | The score of the object. |
