@@ -79,10 +79,10 @@
 ```
 ★実行例★
 【SortScripts: true】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; [@delay:100][@actionbar:メッセージ][@command /heal] 
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-->; [@delay:100][@actionbar:メッセージ][@command /heal] 
 
 【SortScripts: false】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行-&gt; 変化無し
+[@command /heal][@actionbar:メッセージ][@delay:100] --実行-->; 変化無し
 
 最適な順で、オプションをソートしてくれる便利な機能です。
 ```
