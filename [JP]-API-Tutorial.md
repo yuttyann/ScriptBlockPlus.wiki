@@ -125,7 +125,7 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
                 Optional<TriggerEvent> triggerEvent = trigger.getTriggerEvent(); // イベントの取得
                 // 処理
                 break;
-            case READ:
+            case READ: // スクリプトの実行
                 Optional<ObjectMap> tempMap = trigger.getTempMap(); // 実行クラスの取得
                 // 処理
                 break;
