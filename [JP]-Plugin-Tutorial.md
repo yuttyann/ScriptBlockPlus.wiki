@@ -4,7 +4,7 @@
 スクリプトの実行
 -----------
 
-[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
+[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
 `(例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。)`
 | スクリプトキー | 説明 |
 |:---:|:---|
@@ -12,7 +12,6 @@
 | **break** |対象のブロックを破壊した時|
 | **walk** |対象のブロックの上を歩いた時|
 | **hit** |対象のブロックに発射物を当てた時|
-
 
 セレクター
 -----------
