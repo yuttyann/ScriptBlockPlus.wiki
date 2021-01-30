@@ -5,7 +5,7 @@
 -----------
 
 [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
-`（例えば"interact"が設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。）`
+`（例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。）`
 | スクリプトキー | 説明 |
 |:---:|:---|
 | **interact** |対象のブロックをクリックした時|
