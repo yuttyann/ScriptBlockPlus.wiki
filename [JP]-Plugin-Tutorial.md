@@ -48,8 +48,14 @@
 補助ツール
 -----------
 
+### Block Selector
+
+### Script Editor
+**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L36)です。**  
+[選択範囲にスクリプトをペースト]()したい場合は、`Script Editor`でコピーを行ってから実行してください。
+
 ### Script Viewer
-**周囲のスクリプトを検索するツールです。**  
+**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L45)です。**  
 [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/)を導入することで、高性能な検索機能を使用することができます。  
 | 状況 | 説明 |
 |:---|:---|
