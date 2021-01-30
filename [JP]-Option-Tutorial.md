@@ -7,7 +7,7 @@
 <br />
 クラスの詳細 &lt;[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)&gt;
 
-## クラスの作成
+## クラスの作成(v2.0.7以降の仕様です。)
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
 @OptionTag(name = "sample", syntax = "@sample:") //名前と構文の指定の例
@@ -45,8 +45,16 @@ sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのイ
 // メソッドの仕様等は"OptionIndex"クラスを参照してください。
 
 /**
- *【補足"OptionIndex"について】
+ *【補足１】
  * 例: オプション"Cooldown"の一つ前にオプション"Simple"を追加したい場合
  **/
 sbapi.registerOption(OptionIndex.before(Cooldown.class), Simple::new); // "() -> new Simple()"と記述することも可能
+
+/**
+ *【補足２】
+ * 例: 先頭にオプション"Simple"を追加したい場合
+ **/
+sbapi.registerOption(OptionIndex.top(), Simple::new); // "() -> new Simple()"と記述することも可能
 ```
+**（位置を考えずに適当に追加を行うと、ソートを行った際に問題が発生する可能性があります。）**  
+オプションの並び順は、[オプションの一覧](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)を参照してください。
