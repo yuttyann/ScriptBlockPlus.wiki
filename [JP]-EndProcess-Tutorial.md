@@ -2,19 +2,10 @@
 スクリプトの実行が終了した時に呼び出される処理です。  
 成功時、失敗時の処理を記述することができるので最終的な処理に役立ちます。  
 
-## クラスの作成
+## クラスの作成(v2.0.7以降の仕様です。)
 **[EndProcess.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/endprocess/EndProcess.java)を実装してください。**
 ```java
 public class Sample implements EndProcess {
-
-	/**
-	 * インスタンスを生成する
-	 * @return EndProcess
-	 */
-	@Override
-        public boolean newInstance() {
-                return new Sample(); //リフレクションを使わず生成することで安定&高速化
-        }
 
 	/**
 	 * スクリプト実行成功時の処理
@@ -41,6 +32,8 @@ public class Sample implements EndProcess {
 クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 <br />
 ```java
-// 〇〇〇.class - 追加するエンドプロセスのクラス
-sbapi.addEndProcess(Sample.class);
+sbapi.addEndProcess(<エンドプロセスのインスタンス生成処理>);
+
+// 実装例
+sbapi.addEndProcess(Sample::new); // "() -> new Simple()"と記述することも可能
 ```
