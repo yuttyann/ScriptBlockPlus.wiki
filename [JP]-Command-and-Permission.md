@@ -1,11 +1,10 @@
 ## ScriptKey 一覧
-<table>
-<tr><th>スクリプトキー</th><th>説明</th></tr>
-<tr><th>interact</th><th>ブロックを叩いた時</th></tr>
-<tr><th>break</th><th>ブロックを破壊した時</th></tr>
-<tr><th>walk</th><th>ブロックを歩いた時</th></tr>
-<tr><th>hit</th><th>ブロックに物を当てた時</th></tr>
-</table>
+| スクリプトキー | 説明 |
+|:---:|:---|
+| **interact** |対象のブロックをクリックした時|
+| **break** |対象のブロックを破壊した時|
+| **walk** |対象のブロックの上を歩いた時|
+| **hit** |対象のブロックに発射物を当てた時|
 
 ## ScriptBlockPlus コマンド
 コマンドの説明文は[言語ファイル](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L6)をご覧ください。
