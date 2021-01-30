@@ -36,7 +36,7 @@
 <tr><th>&lt;world&gt;</th><th>ワールド名</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X座標、Y座標、Z座標</th></tr>
 <tr><th>&lt;pasteonair&gt;</th><th>空気ブロックに貼り付けるのかどうか(true / false)</th></tr>
-<tr><th>&lt;sound | material&gt;</th><th>BukkitAPIのMaterialまたはSoundの情報をTXTに出力</th></tr>
+<tr><th>&lt;sound | material&gt;</th><th>BukkitAPIのMaterialまたはSoundの情報をテキストに出力</th></tr>
 <tr><th>[overwrite]</th><th>既存のスクリプトを上書きするのかどうか(true / false)</th></tr>
 </table>
 
