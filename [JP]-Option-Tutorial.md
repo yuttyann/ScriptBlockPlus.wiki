@@ -1,5 +1,5 @@
 ## 概要
-オプションを追加することでスクリプトに思い通りの動作をさせることが可能です。  
+オプションを追加することで、思い通りの動作をさせることが可能です。  
 最初のステップとして、メッセージをプレイヤーに表示する簡単なプログラムから書くことを推奨します。  
 
 ## オプション
@@ -12,15 +12,6 @@
 ```java
 @OptionTag(name = "sample", syntax = "@sample:") //名前と構文の指定の例
 public class Sample extends BaseOption {
-
-	/**
-	 * インスタンスを生成する
-	 * @return Option
-	 */
-	@Override
-        public boolean newInstance() {
-                return new Sample(); //リフレクションを使わず生成することで安定&高速化
-        }
 
 	/**
 	 * オプションの処理を実行する
@@ -37,7 +28,7 @@ public class Sample extends BaseOption {
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
-        /* このメソッドは必要な時のみ継承してください */
+        // このメソッドは必要な時のみ実装してください。
 	@Override
 	public boolean isFailedIgnore() {
                 // 戻り値 true = 終了処理を無視、false = 終了処理を実行
@@ -47,13 +38,15 @@ public class Sample extends BaseOption {
 ```
 
 ## オプションの追加
+クラスの詳細 &lt;[OptionIndex.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionIndex.java)&gt;  
 クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 ```java
-sbapi.registerOption(new OptionIndex(IndexType.<追加する位置>, <検索するオプションのクラス>), <追加するオプションのクラス>);
+sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのインスタンス生成処理>);
+// メソッドの仕様等は"OptionIndex"クラスを参照してください。
 
 /**
  *【補足"OptionIndex"について】
  * 例: オプション"Cooldown"の一つ前にオプション"Simple"を追加したい場合
  **/
-sbapi.registerOption(new OptionIndex(IndexType.BEFORE[検索したオプションの一つ前]), Cooldown.class[検索するクラス]), Simple.class[追加するクラス]);
+sbapi.registerOption(OptionIndex.before(Cooldown.class), Simple::new); // "() -> new Simple()"と記述することも可能
 ```
