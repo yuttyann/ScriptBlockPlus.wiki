@@ -1,11 +1,10 @@
 ## ScriptKey
-<table>
-<tr><th>ScriptKey</th><th>Description</th></tr>
-<tr><th>interact</th><th>When you click on a block.</th></tr>
-<tr><th>break</th><th>When you destroy a block.</th></tr>
-<tr><th>walk</th><th>When I walked on the block.</th></tr>
-<tr><th>hit</th><th>When a projectile hits a block.</th></tr>
-</table>
+| ScriptKey | Description |
+|:---:|:---|
+| **interact** |When you click on a block.|
+| **break** |When you destroy a block.|
+| **walk** |When I walked on the block.|
+| **hit** |When a projectile hits a block.|
 
 ## ScriptBlockPlus Commands
 See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L6) for command descriptions.
