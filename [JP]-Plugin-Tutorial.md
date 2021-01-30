@@ -4,16 +4,14 @@
 スクリプトの実行
 -----------
 
+[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
+`(例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。)`
 | スクリプトキー | 説明 |
 |:---:|:---|
 | **interact** |対象のブロックをクリックした時|
 | **break** |対象のブロックを破壊した時|
 | **walk** |対象のブロックの上を歩いた時|
 | **hit** |対象のブロックに発射物を当てた時|
-
-### 概要
-[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
-`(例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。)`
 
 セレクター
 -----------
@@ -24,7 +22,7 @@
 | **&lt;online&gt;** |サーバーに存在するプレイヤーの数と置き換えます。|
 | **&lt;players&gt;** |ワールドに存在するプレイヤーの数と置き換えます。|
 
-### 詳細
+### 記述
 こちらの[サイト](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)を参照してください。
 
 フィルター
@@ -36,7 +34,7 @@
 | **perm=`node`** |指定したパーミッションが許可されているのか判定します。<br>`node`には**パーミッションノード**を記述してください。|
 | **limit=`number`** |実行回数を制限します。<br>`number`には**整数**を記述してください。|
 
-### 詳細
+### 記述
 フィルターを使用することで、セレクターの結果を限定することができます。  
 基本的には`filter{引数=値}`といった形で記述していきます。  
 `(filter{引数=値,引数=値} とすることで複数指定することも可能です。)`
