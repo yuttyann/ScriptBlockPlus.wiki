@@ -3,7 +3,7 @@
 |:---:|:---|
 | **interact** |When you click on a block.|
 | **break** |When you destroy a block.|
-| **walk** |When I walked on the block.|
+| **walk** |When you walked on the block.|
 | **hit** |When a projectile hits a block.|
 
 ## ScriptBlockPlus Commands
