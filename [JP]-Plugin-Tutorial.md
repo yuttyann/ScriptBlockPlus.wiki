@@ -48,6 +48,11 @@
 補助ツール
 -----------
 
+### ツールの取得
+| コマンド | 説明 |
+|:---|:---|
+| **/sbp tool** |実行者に補助ツールを配布します。|
+
 ### Block Selector
 **[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L27)です。**  
 
