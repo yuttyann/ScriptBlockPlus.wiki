@@ -62,7 +62,7 @@ Commands
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ### Running the script
-| Command | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** | 指定した座標のスクリプトを実行します。|
 
@@ -70,7 +70,7 @@ Commands
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
 オプションを指定する際は、`括弧([...])`で囲むことで複数指定することが可能です。  
 `(例: [@player &aHEAL!!] [@bypass /heal])`
-| コマンド | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; create &lt;options&gt;** | スクリプトを作成します。<br>`以前の設定を削除し、上書きする形で作成を行います。`|
 | **/sbp &lt;scriptkey&gt; add &lt;options&gt;** | スクリプトを追加します。<br>`設定をそのままに、指定したオプションのみ追加します。`|
@@ -79,20 +79,20 @@ Commands
 
 ### Make the script work with Redstone
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
-| コマンド | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |スクリプトが動力で動作するか設定します。|
 
 ### Paste the script into the selected area
 最初に、任意のブロックを対象に`Script Editor`を使用してコピーを行ってください。  
 その後`Block Selector`で範囲選択を行い、ペーストを行うコマンドを実行してください。  
-| コマンド | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp selector paste &lt;pasteonair&gt; [overwrite]** | 選択範囲にスクリプトをペーストします。|
 
 ### Delete scripts in the selected range
 `Block Selector`で範囲選択を行い、削除を行うコマンドを実行してください。  
-| コマンド | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp selector remove** | 選択範囲のスクリプトを削除します。|
 
@@ -100,7 +100,7 @@ Tools
 -----------
 
 ### Getting the tools
-| コマンド | 説明 |
+| Command | Description |
 |:---|:---|
 | **/sbp tool** |実行者に補助ツールを配布します。|
 
@@ -114,10 +114,10 @@ Tools
 ### Script Viewer
 **[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L45)です。**  
 [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/)を導入することで、高性能な検索機能を使用することができます。  
-| 状況 | 説明 |
+| ProtocolLib | Description |
 |:---|:---|
-| **ProtocolLib導入時** |プレイヤーを中心とした周囲`20m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
-| **ProtocolLib非導入時** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
+| **Enabled** |プレイヤーを中心とした周囲`20m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
+| **Disabled** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
 
 Config
 -----------
