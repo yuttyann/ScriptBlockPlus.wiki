@@ -102,22 +102,22 @@ Tools
 ### Getting the tools
 | Command | Description |
 |:---|:---|
-| **/sbp tool** |get the scriptblock tools|
+| **/sbp tool** |Distribute the tools to the sender.|
 
 ### Block Selector
-**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L27)です。**  
+**[This tool is used to select a range.]()**  
 
 ### Script Editor
-**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L36)です。**  
-[選択した範囲内にスクリプトをペースト](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AE%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
+**[A tool for editing script.]()**  
+[If you want to paste a script into the selected area](), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L45)です。**  
-[**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/)を導入することで、高性能な検索機能を使用することができます。  
+**[This is a tool to search for scripts in the surrounding area.]()**  
+By installing [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/), you can use a high-performance search function.  
 | ProtocolLib | Description |
 |:---|:---|
-| **Enabled** |プレイヤーを中心とした周囲`20m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
-| **Disabled** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
+| **Enabled** |Searches for scripts within a `20m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
+| **Disabled** |Searches for scripts within a `10m` radius around the player.<br>Air blocks are shown in light blue, and other blocks in yellow-green.<br>**Every 0.5 seconds, a large number of particles are being sent, so the load is considerable.**|
 
 Config
 -----------
