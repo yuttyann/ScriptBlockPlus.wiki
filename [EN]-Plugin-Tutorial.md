@@ -109,7 +109,7 @@ Tools
 
 ### Script Editor
 **[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L34)**  
-[If you want to paste a script into the selected area](), copy the script in `Script Editor` and then execute the command.
+[If you want to paste a script into the selected area](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#paste-the-script-into-the-selected-area), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
 **[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L43)**  
