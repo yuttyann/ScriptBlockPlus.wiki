@@ -48,8 +48,8 @@ It is also possible to specify more than one filter by writing `filter{argument=
 コマンド
 -----------
 
-### 引数
-| 引数名 | 説明 |
+### Argments
+| Argment | Description |
 |:---:|:---|
 | **&lt;scriptkey&gt;** |[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)の一覧を参照|
 | **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
@@ -61,12 +61,12 @@ It is also possible to specify more than one filter by writing `filter{argument=
 | **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)の一覧を参照|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
-### スクリプトの実行
+### Running the script
 | コマンド | 説明 |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** | 指定した座標のスクリプトを実行します。|
 
-### スクリプトの編集、表示
+### Edit and View scripts
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
 オプションを指定する際は、`括弧([...])`で囲むことで複数指定することが可能です。  
 `(例: [@player &aHEAL!!] [@bypass /heal])`
@@ -77,29 +77,29 @@ It is also possible to specify more than one filter by writing `filter{argument=
 | **/sbp &lt;scriptkey&gt; remove** | スクリプトを削除します。<br>`クールタイム等を含めた全ての設定を削除します。`|
 | **/sbp &lt;scriptkey&gt; view** | スクリプトの設定を表示します。|
 
-### スクリプトをレッドストーンの動力で動作するようにする
+### Make the script work with Redstone
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
 | コマンド | 説明 |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |スクリプトが動力で動作するか設定します。|
 
-### 選択した範囲内にスクリプトをペースト
+### Paste the script into the selected area
 最初に、任意のブロックを対象に`Script Editor`を使用してコピーを行ってください。  
 その後`Block Selector`で範囲選択を行い、ペーストを行うコマンドを実行してください。  
 | コマンド | 説明 |
 |:---|:---|
 | **/sbp selector paste &lt;pasteonair&gt; [overwrite]** | 選択範囲にスクリプトをペーストします。|
 
-### 選択した範囲内のスクリプトの削除
+### Delete scripts in the selected range
 `Block Selector`で範囲選択を行い、削除を行うコマンドを実行してください。  
 | コマンド | 説明 |
 |:---|:---|
 | **/sbp selector remove** | 選択範囲のスクリプトを削除します。|
 
-補助ツール
+Tools
 -----------
 
-### ツールの取得
+### Getting the tools
 | コマンド | 説明 |
 |:---|:---|
 | **/sbp tool** |実行者に補助ツールを配布します。|
@@ -119,20 +119,22 @@ It is also possible to specify more than one filter by writing `filter{argument=
 | **ProtocolLib導入時** |プレイヤーを中心とした周囲`20m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
 | **ProtocolLib非導入時** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
 
-コンフィグ
+Config
 -----------
 
 ### SortScripts
-[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)の[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L27)を有効にしている場合は、
-登録されているオプションの順にソートしていきます。  
-**最適な順番で、オプションのソートを行ってくれる便利な機能です。**
+If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L27), the Options will be sorted in the order in which they are registered.  
+**This is a useful feature that sorts the Options in the best possible order.**
 ```
-★実行例★
-【SortScripts: true】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行--> [@delay:100][@actionbar:メッセージ][@command /heal] 
+------------------------------------
+|   config.yml/SortScripts: true   |
+------------------------------------
+[@command /heal][@actionbar:You have been healed.][@delay:100] ---> [@delay:100][@actionbar:You have been healed.][@command /heal]
 
-【SortScripts: false】
-[@command /heal][@actionbar:メッセージ][@delay:100] --実行--> 変化無し
+-------------------------------------
+|   config.yml/SortScripts: false   |
+-------------------------------------
+[@command /heal][@actionbar:You have been healed.][@delay:100] ---> No change
 ```
 
 ### OptionPermission
