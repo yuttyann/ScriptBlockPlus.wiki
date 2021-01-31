@@ -25,20 +25,23 @@
 <tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; run &lt;world&gt; <br />&lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>selector paste &lt;pasteonair&gt; [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
 
 ## ScriptBlockPlus コマンドの引数
-<table>
-<tr><th>引数</th><th>説明</th></tr>
-<tr><th>&lt;scriptkey&gt;</th><th>ScriptKeyの一覧を参照</th></tr>
-<tr><th>&lt;world&gt;</th><th>ワールドの名前</th></tr>
-<tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X座標、Y座標、Z座標</th></tr>
-<tr><th>&lt;pasteonair&gt;</th><th>空気ブロックに貼り付けるのかどうか(true / false)</th></tr>
-<tr><th>&lt;sound | material&gt;</th><th>BukkitAPIのMaterialまたはSoundの情報をテキストに出力</th></tr>
-<tr><th>[overwrite]</th><th>既存のスクリプトを上書きするのかどうか(true / false)</th></tr>
-</table>
+| 引数名 | 説明 |
+|:---:|:---|
+| **&lt;scriptkey&gt;** |[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)の一覧を参照|
+| **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
+| **&lt;world&gt;** |ワールドの名前|
+| **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X座標、Y座標、Z座標|
+| **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
+| **&lt;pasteonair&gt;** |空気ブロックにペーストするのかどうか(true / false)|
+| **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
+| **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)の一覧を参照|
+| **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ## その他のパーミッション
 <table>
