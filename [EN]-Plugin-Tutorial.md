@@ -52,7 +52,7 @@ Commands
 | Argment | Description |
 |:---:|:---|
 | **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
-| **&lt;options&gt;** |See the list of [Options]().|
+| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#option-list).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
@@ -143,4 +143,4 @@ If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 **Permission:** `scriptblockplus.option.<optionid>`
 | Argment | Description |
 |:---:|:---|
-| **&lt;optionid&gt;** |See `ID` in the list of [Options]().|
+| **&lt;optionid&gt;** |See `ID` in the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#option-list).|
