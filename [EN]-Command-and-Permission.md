@@ -36,7 +36,7 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 <tr><th>&lt;world&gt;</th><th>World mame</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X, Y, Z coordinate</th></tr>
 <tr><th>&lt;pasteonair&gt;</th><th>Whether to paste the script on the air block.(true / false)</th></tr>
-<tr><th>&lt;sound | material&gt;</th><th>Output Bukkit API Material or Sound information to TXT.</th></tr>
+<tr><th>&lt;sound | material&gt;</th><th>Output Bukkit API Material or Sound information to Text.</th></tr>
 <tr><th>[overwrite]</th><th>Whether to overwrite the existing script.(true / false)</th></tr>
 </table>
 
