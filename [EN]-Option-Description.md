@@ -55,7 +55,7 @@
 | Value | Description |
 |:---|:---|
 |**Number** |Decimal point can also be used. |
-|**String** |Only the operator "==" can be used. |
+|**String** |Only the operator "==", "!=" can be used. |
 |**Placeholder(Default)** | <a href="#place-d">Please refer to the following.</a> |
 |**Placeholder(PlaceholderAPI)** |[Placeholder List](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`Placeholder API is required.`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
 
