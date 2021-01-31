@@ -35,9 +35,9 @@ Filter
 
 | Argment | Description |
 |:---|:---|
-| **op=`has`** |**OP**の所持、不所持を判定します。<br>`has`には**true**または**false**を記述してください。<br>`true`は**OP**を所持しているプレイヤーが対象です。<br>`false`は**OP**を所持していないプレイヤーが対象です。|
-| **perm=`node`** |指定したパーミッションが許可されているのか判定します。<br>`node`には**パーミッションノード**を記述してください。|
-| **limit=`number`** |実行回数を制限します。<br>`number`には**整数**を記述してください。|
+| **op=`has`** |Check if the player has the **OP**.<br>`has` must be **true** or **false**.|
+| **perm=`node`** |Check if the player has the **Permisson**.<br>`node` should be a **Permission Node**.|
+| **limit=`number`** |Limit the number of executions.<br>`number` should be an **Integer**.|
 
 ### Description
 Filters can be used to narrow down the results of the selector.  
