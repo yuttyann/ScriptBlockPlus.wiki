@@ -14,7 +14,7 @@ It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5B
 | **hit** |When a projectile hits a block.|
 
 ### Redstone
-This will only work if you have enabled the setting to run script in Redstone.  
+This will only work if you have enabled the [setting to run script in Redstone](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#make-the-script-work-with-redstone).  
 **Searches for players in the surrounding area based on the selector and filters that have been set.**  
 `(For example, if "@p" is set, it will search for the nearest player and execute the script on them.)`
 
