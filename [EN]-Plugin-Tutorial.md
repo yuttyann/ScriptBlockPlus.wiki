@@ -143,4 +143,4 @@ If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 **Permission:** `scriptblockplus.option.<optionid>`
 | Argment | Description |
 |:---:|:---|
-| **&lt;optionid&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧の`ID`を参照してください。|
+| **&lt;optionid&gt;** |See `ID` in the list of [Options]().|
