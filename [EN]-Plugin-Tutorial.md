@@ -39,7 +39,7 @@ Filter
 | **perm=`node`** |指定したパーミッションが許可されているのか判定します。<br>`node`には**パーミッションノード**を記述してください。|
 | **limit=`number`** |実行回数を制限します。<br>`number`には**整数**を記述してください。|
 
-### 記述
+### Description
 Filters can be used to narrow down the results of the selector.  
 Basically, it is written in the form of `filter{argument=value}`.  
 It is also possible to specify more than one filter by writing `filter{argument=value,argument=value}`.  
