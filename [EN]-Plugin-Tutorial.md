@@ -72,29 +72,29 @@ You can specify multiple Options by enclosing them in parentheses `[...]`.
 `(For example, [@player &aHEAL!!] [@bypass /heal])`
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; create &lt;options&gt;** | Create a script.<br>`以前の設定を削除し、上書きする形で作成を行います。`|
-| **/sbp &lt;scriptkey&gt; add &lt;options&gt;** | Add the script.<br>`設定をそのままに、指定したオプションのみ追加します。`|
-| **/sbp &lt;scriptkey&gt; remove** |Delete the script.<br>`クールタイム等を含めた全ての設定を削除します。`|
-| **/sbp &lt;scriptkey&gt; view** |Views script settings.|
+| **/sbp &lt;scriptkey&gt; create &lt;options&gt;** |Create a new script to the block.<br>`The previous settings will be deleted and overwritten.`|
+| **/sbp &lt;scriptkey&gt; add &lt;options&gt;** |Add a new script to the block.<br>`Adds only the specified options, leaving the settings unchanged.`|
+| **/sbp &lt;scriptkey&gt; remove** |Remove the script from the block.<br>`Delete all settings, including cool time, etc.`|
+| **/sbp &lt;scriptkey&gt; view** |View the script for the block.|
 
 ### Make the script work with Redstone
 After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |スクリプトが動力で動作するか設定します。|
+| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |set if the scriptblock works with redstone.|
 
 ### Paste the script into the selected area
 First, use the `Script Editor` to copy the Script for any block.  
 Then use the `Block Selector` to select a range, and execute the command to paste.
 | Command | Description |
 |:---|:---|
-| **/sbp selector paste &lt;pasteonair&gt; [overwrite]** | 選択範囲にスクリプトをペーストします。|
+| **/sbp selector paste &lt;pasteonair&gt; [overwrite]** |Paste the script into the selection.|
 
 ### Delete scripts in the selected range
 Use the `Block Selector` to select a range, and then execute the command to delete it.  
 | Command | Description |
 |:---|:---|
-| **/sbp selector remove** | 選択範囲のスクリプトを削除します。|
+| **/sbp selector remove** |Delete the script into the selection.|
 
 Tools
 -----------
