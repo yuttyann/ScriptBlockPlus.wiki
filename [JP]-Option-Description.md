@@ -55,7 +55,7 @@
 | 値 | 説明 |
 |:---|:---|
 |**数値** |小数点も使用可能 |
-|**文字列** |演算子"=="のみ使用可能です。 |
+|**文字列** |演算子"=="、"!="のみ使用可能です。 |
 |**プレースホルダ(Default)** | <a href="#place-d">下記を参照</a> |
 |**プレースホルダ(PlaceholderAPI)** |[プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPIが必要`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
 
