@@ -24,21 +24,24 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 <tr><td>&lt;scriptkey&gt; add &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; run &lt;world&gt; <br />&lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>selector paste &lt;pasteonair&gt; [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
 
 ## ScriptBlockPlus Arguments
-<table>
-<tr><th>Argument</th><th>Description</th></tr>
-<tr><th>&lt;scriptkey&gt;</th><th>ScriptKey</th></tr>
-<tr><th>&lt;world&gt;</th><th>World mame</th></tr>
-<tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X, Y, Z coordinate</th></tr>
-<tr><th>&lt;pasteonair&gt;</th><th>Whether to paste the script on the air block.(true / false)</th></tr>
-<tr><th>&lt;sound | material&gt;</th><th>Output Bukkit API Material or Sound information to Text.</th></tr>
-<tr><th>[overwrite]</th><th>Whether to overwrite the existing script.(true / false)</th></tr>
-</table>
+| Argment | Description |
+|:---:|:---|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
+| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
+| **&lt;world&gt;** |World name|
+| **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
+| **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
+| **&lt;pasteonair&gt;** |Whether to paste the script on the air block(true / false).|
+| **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
+| **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
+| **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ## Other Permissions
 <table>
