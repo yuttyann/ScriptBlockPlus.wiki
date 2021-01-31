@@ -94,7 +94,7 @@ Then use the `Block Selector` to select a range, and execute the command to past
 Use the `Block Selector` to select a range, and then execute the command to delete it.  
 | Command | Description |
 |:---|:---|
-| **/sbp selector remove** |Delete the script into the selection.|
+| **/sbp selector remove** |Remove the script into the selection.|
 
 Tools
 -----------
