@@ -1,5 +1,4 @@
-(編集中、プラグイン自体の使い方を書いていきます。次回アップデートまでには完成予定)  
-**ここでは主に、説明が必要な機能について解説しています。**
+**The main important functions are explained in this section.**
 
 スクリプトの実行
 -----------
