@@ -4,7 +4,7 @@ Running the script
 -----------
 
 ### Overview
-It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](), but basically it is executed based on the condition of the ScriptKey.    
+It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](), but basically it is executed based on the condition of the **ScriptKey**.    
 `(For example, if you want to execute a script that is set to "interact", you need to click on the target block.)`
 | ScriptKey | Description |
 |:---:|:---|
