@@ -51,15 +51,15 @@ Commands
 ### Argments
 | Argment | Description |
 |:---:|:---|
-| **&lt;scriptkey&gt;** |[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey-%E4%B8%80%E8%A6%A7)の一覧を参照|
-| **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
-| **&lt;world&gt;** |ワールドの名前|
-| **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X座標、Y座標、Z座標|
-| **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
-| **&lt;pasteonair&gt;** |空気ブロックにペーストするのかどうか(true / false)|
-| **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
-| **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)の一覧を参照|
-| **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKeys]().|
+| **&lt;options&gt;** |See the list of [Options]().|
+| **&lt;world&gt;** |World name|
+| **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
+| **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
+| **&lt;pasteonair&gt;** |Whether to paste the script on the air block(true / false).|
+| **[filter]** |See the list of [Filters]().|
+| **[selector]** |See the list of [Selectors]().|
+| **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ### Running the script
 | Command | Description |
