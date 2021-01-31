@@ -128,7 +128,6 @@
 登録されているオプションの順にソートしていきます。  
 **最適な順番で、オプションのソートを行ってくれる便利な機能です。**
 ```
-★実行例★
 【SortScripts: true】
 [@command /heal][@actionbar:メッセージ][@delay:100] --実行--> [@delay:100][@actionbar:メッセージ][@command /heal] 
 
