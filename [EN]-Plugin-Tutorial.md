@@ -45,7 +45,7 @@ Basically, it is written in the form of `filter{argument=value}`.
 It is also possible to specify more than one filter by writing `filter{argument=value,argument=value}`.  
 `(For example, if "filter{op=true,limit=1} @a[sort=nearest]" is set, it will target the closest player who has the OP.)`
 
-コマンド
+Commands
 -----------
 
 ### Argments
@@ -62,7 +62,7 @@ It is also possible to specify more than one filter by writing `filter{argument=
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ### Running the script
-| コマンド | 説明 |
+| Command | 説明 |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** | 指定した座標のスクリプトを実行します。|
 
