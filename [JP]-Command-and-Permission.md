@@ -29,9 +29,9 @@
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
 
-## ScriptBlockPlus コマンドの引数解説
+## ScriptBlockPlus コマンドの引数
 <table>
-<tr><th>名前</th><th>説明</th></tr>
+<tr><th>引数</th><th>説明</th></tr>
 <tr><th>&lt;scriptkey&gt;</th><th>ScriptKeyの一覧を参照</th></tr>
 <tr><th>&lt;world&gt;</th><th>ワールドの名前</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X座標、Y座標、Z座標</th></tr>
