@@ -1,49 +1,49 @@
 **The main important functions are explained in this section.**
 
-スクリプトの実行
+Running the script
 -----------
 
-### 概要
-[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
-`(例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。)`
-| スクリプトキー | 説明 |
+### Overview
+It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](), but basically it is executed based on the condition of the ScriptKey.    
+`(For example, if you want to execute a script that is set to "interact", you need to click on the target block.)`
+| ScriptKey | Description |
 |:---:|:---|
-| **interact** |対象のブロックをクリックした時|
-| **break** |対象のブロックを破壊した時|
-| **walk** |対象のブロックの上を歩いた時|
-| **hit** |対象のブロックに発射物を当てた時|
+| **interact** |When you click on a block.|
+| **break** |When you destroy a block.|
+| **walk** |When you walked on the block.|
+| **hit** |When a projectile hits a block.|
 
-### レッドストーン
-[レッドストーンの動力でスクリプトを実行する設定](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%81%AE%E5%8B%95%E5%8A%9B%E3%81%A7%E5%8B%95%E4%BD%9C%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)を有効にしている場合のみ実行可能です。  
-**設定されているセレクターとフィルターを元に周囲のプレイヤーの検索を行います。**  
-`(例えば"@p"が設定されている場合は、動力を送った際に最も近いプレイヤー一人を検索してスクリプトを実行させます。)`
+### Redstone
+This will only work if you have enabled the setting to run script in Redstone.  
+**Searches for players in the surrounding area based on the selector and filters that have been set.**  
+`(For example, if "@p" is set, it will search for the nearest player and execute the script on them.)`
 
-セレクター
+Selector
 -----------
 
-| プレースホルダ | 説明 |
+| Placeholder | Description |
 |:---:|:---|
-| **&lt;world&gt;** |ワールド名と置き換えます。|
-| **&lt;online&gt;** |サーバーに存在するプレイヤーの数と置き換えます。|
-| **&lt;players&gt;** |ワールドに存在するプレイヤーの数と置き換えます。|
+| **&lt;world&gt;** |World name|
+| **&lt;online&gt;** |Number of players online|
+| **&lt;players&gt;** |Number of players in the world|
 
 ### 記述
 こちらの[サイト](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89#Java_Edition.E3.81.AB.E3.81.8A.E3.81.91.E3.82.8B.E3.82.BF.E3.83.BC.E3.82.B2.E3.83.83.E3.83.88.E3.82.BB.E3.83.AC.E3.82.AF.E3.82.BF.E3.83.BC)を参照してください。
 
-フィルター
+Filter
 -----------
 
-| 引数 | 説明 |
+| Argment | Description |
 |:---|:---|
 | **op=`has`** |**OP**の所持、不所持を判定します。<br>`has`には**true**または**false**を記述してください。<br>`true`は**OP**を所持しているプレイヤーが対象です。<br>`false`は**OP**を所持していないプレイヤーが対象です。|
 | **perm=`node`** |指定したパーミッションが許可されているのか判定します。<br>`node`には**パーミッションノード**を記述してください。|
 | **limit=`number`** |実行回数を制限します。<br>`number`には**整数**を記述してください。|
 
 ### 記述
-フィルターを使用することで、セレクターの結果を限定することができます。  
-基本的には`filter{引数=値}`といった形で記述していきます。  
-また`filter{引数=値,引数=値}`とすることで複数指定することも可能です。  
-`(例えば"filter{op=true,limit=1} @a[sort=nearest]"が設定されている場合は、OPを所持している最も近いプレイヤー一人を対象にします。)`
+Filters can be used to narrow down the results of the selector.  
+Basically, it is written in the form of `filter{argument=value}`.  
+It is also possible to specify more than one filter by writing `filter{argument=value,argument=value}`.  
+`(For example, if "filter{op=true,limit=1} @a[sort=nearest]" is set, it will target the closest player who has the OP.)`
 
 コマンド
 -----------
