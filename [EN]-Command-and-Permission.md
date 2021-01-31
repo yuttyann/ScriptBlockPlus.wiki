@@ -31,7 +31,7 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 
 ## ScriptBlockPlus Arguments
 <table>
-<tr><th>Name</th><th>Description</th></tr>
+<tr><th>Argument</th><th>Description</th></tr>
 <tr><th>&lt;scriptkey&gt;</th><th>ScriptKey</th></tr>
 <tr><th>&lt;world&gt;</th><th>World mame</th></tr>
 <tr><th>&lt;x&gt; &lt;y&gt; &lt;z&gt;</th><th>X, Y, Z coordinate</th></tr>
