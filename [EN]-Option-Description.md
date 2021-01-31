@@ -45,12 +45,12 @@
 ## Calculation
 | Operator | Example | Description |
 |:---:|:---:|:---|
-|**==** |a == b |True if `a` and` b` are equal |
-|**!=** |a != b |True if `a` and` b` are not equal |
-|**>** |a > b |True if `a` is greater than` b` |
-|**>=** |a >= b |True if `a` is greater than or equal to` b` |
-|**<** |a < b |True if `a` is less than` b` |
-|**<=** |a <= b |True if `a` is less than or equal to` b` |
+|**==** |a == b |True if `a` and `b` are equal |
+|**!=** |a != b |True if `a` and `b` are not equal |
+|**>** |a > b |True if `a` is greater than `b` |
+|**>=** |a >= b |True if `a` is greater than or equal to `b` |
+|**<** |a < b |True if `a` is less than `b` |
+|**<=** |a <= b |True if `a` is less than or equal to `b` |
 
 | Value | Description |
 |:---|:---|
