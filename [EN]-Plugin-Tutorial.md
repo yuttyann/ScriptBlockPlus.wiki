@@ -139,9 +139,8 @@ If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/
 
 ### OptionPermission
 
-[`config.yml`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml)の[`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L38)を有効にしている場合は、
-オプションの実行に[権限](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%91%E3%83%BC%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3)が要求されます。  
-**要求される権限:** `scriptblockplus.option.<optionid>`
-| 引数 | 説明 |
+If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L38) is enabled, [Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#other-permissions) will be required to execute the option.  
+**Permission:** `scriptblockplus.option.<optionid>`
+| Argment | Description |
 |:---:|:---|
 | **&lt;optionid&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧の`ID`を参照してください。|
