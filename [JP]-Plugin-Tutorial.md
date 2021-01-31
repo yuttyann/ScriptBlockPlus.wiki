@@ -109,7 +109,7 @@
 
 ### Script Editor
 **[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L36)です。**  
-[選択した範囲内にスクリプトをペースト](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%81%AE%E5%8B%95%E5%8A%9B%E3%81%A7%E5%8B%95%E4%BD%9C%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)したい場合は、`Script Editor`でコピーを行ってから実行してください。
+[選択した範囲内にスクリプトをペースト](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
 
 ### Script Viewer
 **[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L45)です。**  
