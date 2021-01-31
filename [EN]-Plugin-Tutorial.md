@@ -105,14 +105,14 @@ Tools
 | **/sbp tool** |Distribute the tools to the sender.|
 
 ### Block Selector
-**[This tool is used to select a range.]()**  
+**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L27)**  
 
 ### Script Editor
-**[A tool for editing script.]()**  
+**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L34)**  
 [If you want to paste a script into the selected area](), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[This is a tool to search for scripts in the surrounding area.]()**  
+**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L34)**  
 By installing [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/), you can use a high-performance search function.  
 | ProtocolLib | Description |
 |:---|:---|
