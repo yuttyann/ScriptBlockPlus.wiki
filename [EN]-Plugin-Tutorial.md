@@ -52,13 +52,13 @@ Commands
 | Argment | Description |
 |:---:|:---|
 | **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
-| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#option-list).|
+| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **&lt;pasteonair&gt;** |Whether to paste the script on the air block(true / false).|
-| **[filter]** |See the list of [Filters]().|
-| **[selector]** |See the list of [Selectors]().|
+| **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
+| **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ### Running the script
@@ -81,7 +81,7 @@ You can specify multiple Options by enclosing them in parentheses `[...]`.
 After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |set if the scriptblock works with redstone.|
+| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |Set if the scriptblock works with Redstone.|
 
 ### Paste the script into the selected area
 First, use the `Script Editor` to copy the Script for any block.  
@@ -143,4 +143,4 @@ If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 **Permission:** `scriptblockplus.option.<optionid>`
 | Argment | Description |
 |:---:|:---|
-| **&lt;optionid&gt;** |See `ID` in the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#option-list).|
+| **&lt;optionid&gt;** |See `ID` in the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
