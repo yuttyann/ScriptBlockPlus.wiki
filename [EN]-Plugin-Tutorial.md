@@ -112,7 +112,7 @@ Tools
 [If you want to paste a script into the selected area](), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L34)**  
+**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L43)**  
 By installing [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/), you can use a high-performance search function.  
 | ProtocolLib | Description |
 |:---|:---|
