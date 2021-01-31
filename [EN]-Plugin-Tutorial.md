@@ -64,34 +64,34 @@ Commands
 ### Running the script
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** | 指定した座標のスクリプトを実行します。|
+| **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** |Executes the Script at the specified coordinates.|
 
 ### Edit and View scripts
-コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
-オプションを指定する際は、`括弧([...])`で囲むことで複数指定することが可能です。  
-`(例: [@player &aHEAL!!] [@bypass /heal])`
+After executing the command, `Right Click` on any block.  
+You can specify multiple Options by enclosing them in parentheses `[...]`.  
+`(For example, [@player &aHEAL!!] [@bypass /heal])`
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; create &lt;options&gt;** | スクリプトを作成します。<br>`以前の設定を削除し、上書きする形で作成を行います。`|
-| **/sbp &lt;scriptkey&gt; add &lt;options&gt;** | スクリプトを追加します。<br>`設定をそのままに、指定したオプションのみ追加します。`|
-| **/sbp &lt;scriptkey&gt; remove** | スクリプトを削除します。<br>`クールタイム等を含めた全ての設定を削除します。`|
-| **/sbp &lt;scriptkey&gt; view** | スクリプトの設定を表示します。|
+| **/sbp &lt;scriptkey&gt; create &lt;options&gt;** | Create a script.<br>`以前の設定を削除し、上書きする形で作成を行います。`|
+| **/sbp &lt;scriptkey&gt; add &lt;options&gt;** | Add the script.<br>`設定をそのままに、指定したオプションのみ追加します。`|
+| **/sbp &lt;scriptkey&gt; remove** |Delete the script.<br>`クールタイム等を含めた全ての設定を削除します。`|
+| **/sbp &lt;scriptkey&gt; view** |Views script settings.|
 
 ### Make the script work with Redstone
-コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
+After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
 | **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |スクリプトが動力で動作するか設定します。|
 
 ### Paste the script into the selected area
-最初に、任意のブロックを対象に`Script Editor`を使用してコピーを行ってください。  
-その後`Block Selector`で範囲選択を行い、ペーストを行うコマンドを実行してください。  
+First, use the `Script Editor` to copy the Script for any block.  
+Then use the `Block Selector` to select a range, and execute the command to paste.
 | Command | Description |
 |:---|:---|
 | **/sbp selector paste &lt;pasteonair&gt; [overwrite]** | 選択範囲にスクリプトをペーストします。|
 
 ### Delete scripts in the selected range
-`Block Selector`で範囲選択を行い、削除を行うコマンドを実行してください。  
+Use the `Block Selector` to select a range, and then execute the command to delete it.  
 | Command | Description |
 |:---|:---|
 | **/sbp selector remove** | 選択範囲のスクリプトを削除します。|
@@ -102,7 +102,7 @@ Tools
 ### Getting the tools
 | Command | Description |
 |:---|:---|
-| **/sbp tool** |実行者に補助ツールを配布します。|
+| **/sbp tool** |get the scriptblock tools|
 
 ### Block Selector
 **[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L27)です。**  
