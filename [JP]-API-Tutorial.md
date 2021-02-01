@@ -114,25 +114,22 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
         return new Trigger(event.getPlayer(), event.getBlock(), event);
     }
 
-    // 特定のタイミングで呼ばれるメソッド（継承は任意）
+    // パーミッション判定、イベント生成、スクリプト実行のタイミングで呼ばれます(継承は任意)。
     @Override
     @NotNull
     protected Result handle(@NotNull Trigger trigger) {
-        // パーミッション判定、イベント生成、スクリプト実行のタイミングで呼ばれます。
         switch (trigger.getProgress()) { // プロセスの進行度を取得
-            case PERM: // パーミッション判定
+            case PERM: // パーミッションの判定
                 break;
-            case EVENT: // TriggerEvent の生成
+            case EVENT: // トリガーイベントの生成
                 Optional<TriggerEvent> triggerEvent = trigger.getTriggerEvent(); // イベントの取得
-                // 処理
                 break;
             case READ: // スクリプトの実行
                 Optional<ObjectMap> tempMap = trigger.getTempMap(); // 実行クラスの取得
-                // 処理
                 break;
         }
-        // Result.FAILURE を返すとプロセスが中断されます。
-        return super.handle(trigger); // デフォルトの戻り値の"Result.SUCCESS"を返す
+        // デフォルトの戻り値の"Result.SUCCESS"を返す（Result.FAILURE を返すとプロセスが中断されます。）
+        return super.handle(trigger); 
     }
 }
 ```
