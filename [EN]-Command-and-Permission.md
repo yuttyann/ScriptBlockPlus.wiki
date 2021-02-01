@@ -19,7 +19,6 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 <tr><td>backup</td><td>scriptblockplus.command.backup</td><td>OP</td></tr>
 <tr><td>checkver</td><td>scriptblockplus.command.checkver</td><td>OP</td></tr>
 <tr><td>datamigr</td><td>scriptblockplus.command.datamigr</td><td>OP</td></tr>
-<tr><td>export &lt;sound | material&gt;</td><td>scriptblockplus.command.export</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; create &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; add &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
