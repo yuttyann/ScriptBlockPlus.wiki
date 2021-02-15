@@ -116,7 +116,7 @@ Tools
 By installing [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/), you can use a high-performance search function.  
 | ProtocolLib | Description |
 |:---|:---|
-| **Enabled** |Searches for scripts within a `20m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
+| **Enabled** |Searches for scripts within a `15m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
 | **Disabled** |Searches for scripts within a `10m` radius around the player.<br>Air blocks are shown in light blue, and other blocks in yellow-green.<br>**Every 0.5 seconds, a large number of particles are being sent, so the load is considerable.**|
 
 Config
