@@ -32,8 +32,8 @@ public class Sample implements EndProcess {
 クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 <br />
 ```java
-sbapi.addEndProcess(<エンドプロセスのインスタンス生成処理>);
+sbapi.registerEndProcess(<エンドプロセスのインスタンス生成処理>);
 
 // 実装例
-sbapi.addEndProcess(Sample::new); // "() -> new Simple()"と記述することも可能
+sbapi.registerEndProcess(Sample::new); // "() -> new Simple()"と記述することも可能
 ```
