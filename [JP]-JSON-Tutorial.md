@@ -3,7 +3,6 @@
 ## JSONクラスの作成
 **引数無し、要素が一つのみ**
 ```java
-
 // SingleJsonには保存するエレメントのクラスを指定する
 public class ExampleJson extends SingleJson<Example> {
 
@@ -62,4 +61,7 @@ public class Example extends SingleElement {
         this.flag = flag;
     }
 }
+```
+**引数有り、要素が複数**
+```java
 ```
