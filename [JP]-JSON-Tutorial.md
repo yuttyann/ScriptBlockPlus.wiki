@@ -65,7 +65,7 @@ public class Example extends SingleElement {
 **引数有り、要素が複数**
 ```java
 // 引数有りのJSONは最初に引数、一番最後にエレメントを指定する <..., Example>
-public class ExampleJson extends TwoJson<String, String, ExampleJson.Example> {
+public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
     // キャッシュを行う場合は必ず作成する
     public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
@@ -86,7 +86,7 @@ public class ExampleJson extends TwoJson<String, String, ExampleJson.Example> {
      * @return Example - インスタンス
      */
     @Override
-    protected Example newInstance(String test1, String test2) {
+    protected Example newInstance(Test1 test1, Test2 test2) {
         return new Example(test1, test2);
     }
 
@@ -110,33 +110,33 @@ public class ExampleJson extends TwoJson<String, String, ExampleJson.Example> {
 }
 
 // エレメントのクラスを作成(JSONに保存される要素)
-public class Example extends TwoElement<String, String> {
+public class Example extends TwoElement<Test1, Test2> {
     // マルチ(One, Two, Three...)エレメント(引数有り、要素が複数)
 
-    private final String test1;
-    private final String test2;
+    private final Test1 test1;
+    private final Test2 test2;
 
-    public Example(String test1, String test2) {
+    public Example(Test1 test1, Test2 test2) {
         this.test1 = test1;
         this.test2 = test2;
     }
 
     // 必ずコンストラクタの引数を返す
     @Override
-    protected String getA() {
+    protected Test1 getA() {
         return test1;
     }
 
     // 必ずコンストラクタの引数を返す
     @Override
-    protected String getB() {
+    protected Test2 getB() {
         return test2;
     }
 
     // 任意継承
     // 指定された引数が等しいのか比較する
     @Override
-    public boolean isElement(String test1, String test2) {
+    public boolean isElement(Test1 test1, Test2 test2) {
         // 内部処理
         return compare(getA(), test1) && compare(getB(), test2);
     }
