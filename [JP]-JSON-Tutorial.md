@@ -1,9 +1,9 @@
 かきかけ
 
 ## JSONクラスの作成
+**引数無し、要素が一つのみ**  
 クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)&gt;  
-クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;  
-**引数無し、要素が一つのみ**
+クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;
 ```java
 // SingleJsonには保存するエレメントのクラスを指定する
 public class ExampleJson extends SingleJson<Example> {
@@ -64,7 +64,7 @@ public class Example extends SingleElement {
     }
 }
 ```
-**引数有り、要素が複数**
+**引数有り、要素が複数**  
 クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/TwoJson.java)&gt;  
 クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/TwoJson.java#L42)&gt;   
 引数の数を変更したい場合は、OneJson(引数一つ)やThreeJson(引数三つ)を利用してください。  
