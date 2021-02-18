@@ -1,6 +1,6 @@
 かきかけ
 
-## JSONクラスの作成
+## xxxJsonクラスの作成
 **引数無し、要素が一つのみ**  
 クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)&gt;  
 クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;
