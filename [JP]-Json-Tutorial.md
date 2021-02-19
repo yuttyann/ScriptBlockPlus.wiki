@@ -48,6 +48,9 @@ ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 json.saveJson();
 ```
 
+## JsonTagについて
+...
+
 ## クラスの作成
 基本的には、エレメントの内容が保存されます。  
 また、JSONの管理は〇〇〇Jsonを継承したクラスで行います。  
