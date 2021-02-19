@@ -4,6 +4,50 @@
 **[基礎クラス]** [BaseJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseJson.java), [BaseElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseElement.java)  
 **[派生クラス]** [Basics](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic)  
 
+## 使い方
+基本的には、上記の**基礎、派生クラス**等を参照してください。  
+今回は[SingleJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)の仕様を元に、基本的な機能について解説をしていきます。
+
+**要素を取得する。**
+```java
+// JSONの取得
+String name = ...;
+ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
+
+// 要素の取得(見つからなかった場合は、インスタンスを生成して返す)
+Example element = json.load();
+
+// 要素の取得(見つからなかった場合は、nullを返す)
+Example element = json.fastLoad();
+```
+**要素が存在するのか。**
+```java
+// JSONの取得
+String name = ...;
+ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
+
+// 要素が存在するのか判定
+json.has();
+```
+**要素を削除する。**
+```java
+// JSONの取得
+String name = ...;
+ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
+
+// 要素の削除
+json.remove();
+```
+**要素を保存する。**
+```java
+// JSONの取得
+String name = ...;
+ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
+
+// 要素の保存
+json.saveJson();
+```
+
 ## クラスの作成
 基本的には、エレメントの内容が保存されます。  
 また、JSONの管理は〇〇〇Jsonを継承したクラスで行います。  
