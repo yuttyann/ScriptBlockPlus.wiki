@@ -62,6 +62,7 @@ Json &lt;[PlayerCountJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob
 クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;
 ```java
 // SingleJsonには保存するエレメントのクラスを指定する
+@JsonTag(path = "json/example")
 public class ExampleJson extends SingleJson<Example> {
 
     // キャッシュを行う場合は必ず作成する
@@ -127,6 +128,7 @@ public class Example extends SingleElement {
 また、引数の数を四つ以上にしたい場合は、クラス構造を複製して単純に引数の数を増やしてください。
 ```java
 // 引数有りのJSONは最初に引数、一番最後にエレメントを指定する <..., Example>
+@JsonTag(path = "json/example")
 public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
     // キャッシュを行う場合は必ず作成する
