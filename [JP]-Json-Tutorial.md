@@ -1,5 +1,6 @@
 # 概要
-ScriptBlockPlus v2.1.0にて、JSONのライブラリを整えたので使い方を公開します。
+ScriptBlockPlus v2.1.0にて、Jsonのライブラリを整えたので使い方を公開します。  
+基礎となるJsonクラス、Elementクラスを実装することで簡単にJsonのデータベースを実装することが可能です。
 
 ## 参考
 **[基礎クラス]** [BaseJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseJson.java), [BaseElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseElement.java)  
@@ -11,7 +12,7 @@ ScriptBlockPlus v2.1.0にて、JSONのライブラリを整えたので使い方
 
 **要素を取得する。**
 ```java
-// JSONの取得
+// Jsonの取得
 String name = ...;
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
@@ -23,7 +24,7 @@ Example element = json.fastLoad();
 ```
 **要素が存在するのか。**
 ```java
-// JSONの取得
+// Jsonの取得
 String name = ...;
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
@@ -32,7 +33,7 @@ json.has();
 ```
 **要素を削除する。**
 ```java
-// JSONの取得
+// Jsonの取得
 String name = ...;
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
@@ -41,7 +42,7 @@ json.remove();
 ```
 **要素を保存する。**
 ```java
-// JSONの取得
+// Jsonの取得
 String name = ...;
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
@@ -95,11 +96,11 @@ Json &lt;[PlayerCountJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob
 クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;
 ```java
 // SingleJsonには保存するエレメントのクラスを指定する
-@JsonTag(path = "json/example") // JSONクラスには必ずJsonTagを実装する
+@JsonTag(path = "json/example") // Jsonクラスには必ずJsonTagを実装する
 public class ExampleJson extends SingleJson<Example> {
 
     // キャッシュを行う場合は必ず作成する
-    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
+    public static final CacheJson CACHE_Json = new CacheJson(ExampleJson.class, ExampleJson::new);
 
     // 安全性を向上するためにキャッシュを行う場合は"private"なコンストラクタへ変更する   
     /**
@@ -122,12 +123,12 @@ public class ExampleJson extends SingleJson<Example> {
 
     // キャッシュを生成する(基本的にはこのメソッドで取得を行う)
     /**
-     * JSONを取得します。
+     * Jsonを取得します。
      * @param name - ファイルの名前
      */
     public static ExampleJson get(String name) {
         /**
-         * JSONを取得します。
+         * Jsonを取得します。
          * このメソッドは、キャッシュの保存を行います。
          * キャッシュが見つからない場合は、インスタンスの生成を行います。
          * また、キャッシュを利用する場合は基本的に"private"なコンストラクタの実装を推奨します。
@@ -135,11 +136,11 @@ public class ExampleJson extends SingleJson<Example> {
          * @param cacheJson - キャッシュ
          * @return BaseJson - インスタンス
          */
-        return newJson(name, CACHE_JSON);
+        return newJson(name, CACHE_Json);
     }
 }
 
-// エレメントのクラスを作成(JSONに保存される要素)
+// エレメントのクラスを作成(Jsonに保存される要素)
 public class Example extends SingleElement {
     // シングルエレメント(引数無し、要素が一つだけ)
 
@@ -160,12 +161,12 @@ public class Example extends SingleElement {
 引数の数を変更したい場合は、[OneJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/OneJson.java)(引数一つ)や[ThreeJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/ThreeJson.java)(引数三つ)を利用してください。  
 また、引数の数を四つ以上にしたい場合は、クラス構造を複製して単純に引数の数を増やしてください。
 ```java
-// 引数有りのJSONは最初に引数、一番最後にエレメントを指定する <..., Example>
-@JsonTag(path = "json/example") // JSONクラスには必ずJsonTagを実装する
+// 引数有りのJsonは最初に引数、一番最後にエレメントを指定する <..., Example>
+@JsonTag(path = "json/example") // Jsonクラスには必ずJsonTagを実装する
 public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
     // キャッシュを行う場合は必ず作成する
-    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
+    public static final CacheJson CACHE_Json = new CacheJson(ExampleJson.class, ExampleJson::new);
 
     // 安全性を向上するためにキャッシュを行う場合は"private"なコンストラクタへ変更する   
     /**
@@ -189,12 +190,12 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
     // キャッシュを生成する(基本的にはこのメソッドで取得を行う)
     /**
-     * JSONを取得します。
+     * Jsonを取得します。
      * @param name - ファイルの名前
      */
     public static ExampleJson get(String name) {
         /**
-         * JSONを取得します。
+         * Jsonを取得します。
          * このメソッドは、キャッシュの保存を行います。
          * キャッシュが見つからない場合は、インスタンスの生成を行います。
          * また、キャッシュを利用する場合は基本的に"private"なコンストラクタの実装を推奨します。
@@ -202,11 +203,11 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
          * @param cacheJson - キャッシュ
          * @return BaseJson - インスタンス
          */
-        return newJson(name, CACHE_JSON);
+        return newJson(name, CACHE_Json);
     }
 }
 
-// エレメントのクラスを作成(JSONに保存される要素)
+// エレメントのクラスを作成(Jsonに保存される要素)
 public class Example extends TwoElement<Test1, Test2> {
     // マルチ(One, Two, Three...)エレメント(引数有り、要素が複数)
 
