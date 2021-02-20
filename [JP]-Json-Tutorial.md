@@ -50,6 +50,11 @@ ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 json.saveJson();
 ```
 
+## Gsonの操作
+...
+```java
+```
+
 ## JsonTagについて
 [JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
 [JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)の情報にファイルパスやどのプラグインのデータベースにファイルを保存するのか等指定することができます。  
@@ -80,11 +85,6 @@ public class ExampleJson extends SingleJson<Example> {
 public class ExampleJson extends SingleJson<Example> {
     ........
 }
-```
-
-## Gsonの操作
-...
-```java
 ```
 
 ## クラスの作成
