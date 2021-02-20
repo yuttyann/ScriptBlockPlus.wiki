@@ -82,6 +82,11 @@ public class ExampleJson extends SingleJson<Example> {
 }
 ```
 
+## Gsonの操作
+...
+```java
+```
+
 ## クラスの作成
 基本的には、エレメントの内容が保存されます。  
 また、Jsonの管理は〇〇〇Jsonを継承したクラスで行います。  
