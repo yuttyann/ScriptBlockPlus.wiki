@@ -1,4 +1,5 @@
-かきかけ
+# 概要
+ScriptBlockPlus v2.1.0にて、JSONのライブラリを整えたので使い方を公開します。
 
 ## 参考
 **[基礎クラス]** [BaseJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseJson.java), [BaseElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseElement.java)  
@@ -49,11 +50,40 @@ json.saveJson();
 ```
 
 ## JsonTagについて
-...
+[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
+[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)の情報にファイルパスやどのプラグインのデータベースにファイルを保存するのか等指定することができます。  
+また、**Json**を作成する場合は必ずクラスに[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)を付けなければいけません。  
+
+**実装する**
+```java
+@JsonTag(....)
+public class ExampleJson extends SingleJson<Example> {
+    ........
+}
+```
+**ファイルパスを指定する**  
+例として`plugins/プラグイン名/(ファイルパス)`の(ファイルパス)の部分を指定します。  
+下記の実装例では`plugins/ScriptBlockPlus/json/example/(ファイルの名前).json`が生成されます。
+```java
+@JsonTag(path = "json/example")
+public class ExampleJson extends SingleJson<Example> {
+    ........
+}
+```
+**プラグインを指定する**  
+どのプラグインのデータベース内で生成されるのかを指定します。  
+下記の実装例では`plugins/ExamplePlugin/json/example/(ファイルの名前).json`が生成されます。  
+また、デフォルトでは **ScriptBlockPlus** のファイル内で生成されるようになっています。
+```java
+@JsonTag(path = "json/example", plugin = "ExamplePlugin")
+public class ExampleJson extends SingleJson<Example> {
+    ........
+}
+```
 
 ## クラスの作成
 基本的には、エレメントの内容が保存されます。  
-また、JSONの管理は〇〇〇Jsonを継承したクラスで行います。  
+また、Jsonの管理は〇〇〇Jsonを継承したクラスで行います。  
 
 **実装例**  
 Json &lt;[BlockScriptJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/derived/BlockScriptJson.java)&gt;, Element &lt;[BlockScript.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/element/BlockScript.java)&gt;  
