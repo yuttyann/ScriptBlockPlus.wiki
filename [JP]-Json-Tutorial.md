@@ -18,9 +18,6 @@ ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // 要素の取得(見つからなかった場合は、インスタンスを生成して返す)
 Example element = json.load();
-
-// 要素の取得(見つからなかった場合は、nullを返す)
-Example element = json.fastLoad();
 ```
 **要素が存在するのか**
 ```java
