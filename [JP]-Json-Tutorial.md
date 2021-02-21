@@ -1,7 +1,7 @@
 # 概要
 ScriptBlockPlus v2.1.0にて、Jsonのライブラリを整えたので使い方を公開します。  
 基礎となるJsonクラス、Elementクラスを実装することで簡単にJsonのデータベースを実装することが可能です。  
-**(内部的に[Gson](https://github.com/google/gson)を使用しているため、仕様等に関しては各自調べてください。)**
+**(内部的に[Gson](https://github.com/google/gson)を利用しているため、仕様等に関しては各自調べてください。)**
 
 ## 参考
 **[基礎クラス]** [BaseJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseJson.java), [BaseElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseElement.java)  
