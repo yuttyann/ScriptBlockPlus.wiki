@@ -156,6 +156,7 @@ public class ExampleJson extends SingleJson<Example> {
 public class Example extends SingleElement {
     // シングルエレメント(引数無し、要素が一つだけ)
 
+    @SerializedName("singleFlag")
     private boolean flag;
 
     public boolean isFlag() {
@@ -223,7 +224,10 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 public class Example extends TwoElement<Test1, Test2> {
     // マルチ(One, Two, Three...)エレメント(引数有り、要素が複数)
 
+    @SerializedName("test1")
     private final Test1 test1;
+
+    @SerializedName("test2")
     private final Test2 test2;
 
     public Example(Test1 test1, Test2 test2) {
