@@ -48,8 +48,18 @@ json.saveJson();
 ```
 
 ## Gsonの操作
-...
 ```java
+// GsonHolderの取得
+GsonHolder gsonHolder = BaseJson.GSON_HOLDER;
+
+// GsonBuilderの操作(ラムダ式)
+gsonHolder.builder(gsonBuilder -> ...);
+
+// Gsonの取得
+Gson gson = gsonHolder.getGson();
+
+// 実装例(アダプターの追加)
+gsonHolder.builder(gsonBuilder -> b.registerTypeAdapter(クラス, アダプター));
 ```
 
 ## JsonTagについて
