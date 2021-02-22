@@ -7,6 +7,27 @@ ScriptBlockPlus v2.1.0にて、Jsonのライブラリを整えたので使い方
 **[基礎クラス]** [BaseJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseJson.java), [BaseElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/BaseElement.java)  
 **[派生クラス]** [Basics](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic)  
 
+## 移行
+もし、v2.1.0未満のJsonライブラリを利用していた場合は、新しい形式にデータを移行する必要があります。  
+(各自のプラグインのデータベース内に生成していた場合のみ。`例: plugins/Example/json/...`)  
+
+**移行方法**  
+```java
+// 対象のプラグインを取得します。
+Plugin plugin = Bukkit.getPlugin().getPluginManager().getPlugin(...);
+
+// 検索を行うフォルダを指定します。
+// プラグインのデータベース内のパスを指定してください。
+// 例: "plugins/Example/json/..."だとしたら、"json"と指定する。
+String folder = "json";
+
+// 古い形式のファイルパスを取得します。
+ConvartList convartList = ConvartList.create(plugin, folder);
+
+// Jsonのコンバートを行います。
+LegacyFormatJson.convart(convartList);
+```
+
 ## 使い方
 基本的には、上記の**基礎、派生クラス**等を参照してください。  
 今回は[SingleJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)の仕様を元に、基本的な機能について解説をしていきます。
