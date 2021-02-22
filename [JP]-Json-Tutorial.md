@@ -135,7 +135,7 @@ Json &lt;[PlayerCountJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob
 public class ExampleJson extends SingleJson<Example> {
 
     // キャッシュを行う場合は必ず作成する
-    public static final CacheJson CACHE_Json = new CacheJson(ExampleJson.class, ExampleJson::new);
+    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
 
     // 安全性を向上するためにキャッシュを行う場合は"private"なコンストラクタへ変更する   
     /**
@@ -202,7 +202,7 @@ public class Example extends SingleElement {
 public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
     // キャッシュを行う場合は必ず作成する
-    public static final CacheJson CACHE_Json = new CacheJson(ExampleJson.class, ExampleJson::new);
+    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
 
     // 安全性を向上するためにキャッシュを行う場合は"private"なコンストラクタへ変更する   
     /**
