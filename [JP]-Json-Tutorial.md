@@ -82,7 +82,7 @@ gsonHolder.builder(gsonBuilder -> ...);
 Gson gson = gsonHolder.getGson();
 
 // 実装例(アダプターの追加)
-gsonHolder.builder(gsonBuilder -> b.registerTypeAdapter(クラス, アダプター));
+gsonHolder.builder(gsonBuilder -> gsonBuilder.registerTypeAdapter(クラス, アダプター));
 ```
 
 ## JsonTagについて
