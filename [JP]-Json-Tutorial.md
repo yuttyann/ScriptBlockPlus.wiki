@@ -119,7 +119,7 @@ public class ExampleJson extends SingleJson<Example> {
 
 ## キャッシュの自動生成
 [キャッシュの設定](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L21)が有効な場合は、サーバー起動時またはリロード時に自動的に全てのキャッシュが生成されます。  
-但し、各自のプラグインでキャッシュを利用したJsonを実装している場合は、手動で生成を行うJsonを追加する必要があります。  
+但し、各自のプラグインでキャッシュを利用したJsonを実装している場合は、手動で生成を許可する必要があります。  
 
 **実装方法**
 ```java
