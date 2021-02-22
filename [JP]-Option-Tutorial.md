@@ -23,12 +23,11 @@ public class Sample extends BaseOption {
 
     // 任意継承
     /**
-     * 失敗時に終了処理を無視します。
-     * @return boolean - trueの場合は終了処理を無視し、falseの場合は実行します。
+     * 失敗時に終了処理を無視するのかどうか。
+     * @return boolean - 終了処理を無視する場合はtrue
      */
     @Override
     public boolean isFailedIgnore() {
-        // 戻り値 true = 終了処理を無視、false = 終了処理を実行
         return false;
     }
 }
