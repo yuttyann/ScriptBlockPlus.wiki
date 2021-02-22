@@ -33,37 +33,37 @@
 ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ```
 
-## APIの使用（簡易的な物です。）
-**スクリプトが存在するかチェックする。**
+## 利用方法(簡易)
+**スクリプトが存在するのかどうか**
 ```java
-SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
-boolean has = sf.has();
+SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
+boolean has = sbFile.has();
 ```
 
-**スクリプトを実行する。**
+**スクリプトを実行する**
 ```java
 sbapi.scriptRead(Player player, Location location, ScriptKey scriptKey, int index);
 ```
 
-**スクリプトの作者を取得する。**
+**スクリプトの作者を取得する**
 ```java
 SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 List<UUID> author = sf.getAuthor();
 ```
 
-**スクリプトを作成する。**
+**スクリプトを作成する**
 ```java
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
 sbEdit.create(Player player, Location location, String script);
 ```
 
-**スクリプトを追加する。**
+**スクリプトを追加する**
 ```java
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
 sbEdit.add(Player player, Location location, String script);
 ```
 
-**スクリプトを削除する。**
+**スクリプトを削除する**
 ```java
 // SBEdit
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
@@ -74,7 +74,7 @@ SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 sbFile.remove();
 ```
 
-**変更を保存する。**
+**変更を保存する**
 ```java
 // SBEdit
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
