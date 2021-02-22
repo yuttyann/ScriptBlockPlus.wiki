@@ -7,33 +7,30 @@
 **[派生クラス]** [BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
 
 ## クラスの作成
-**[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
-//名前と構文の指定の例
 @OptionTag(name = "sample", syntax = "@sample:")
 public class Sample extends BaseOption {
 
-	/**
-	 * オプションの処理を実行する
-	 * @return 実行が成功したかどうか
-	 */
-	@Override
-        protected boolean isValid() throws Exception {
-                // 戻り値 true = スクリプトの続行、false = スクリプトの中止
-                return true;
-        }
+    /**
+     * オプションの処理を実行します。
+     * @throws Exception オプションの処理内で例外が発生した時にスローされます。
+     * @return boolean - 有効な場合はtrue
+     */
+    @Override
+    protected boolean isValid() throws Exception {
+        return true;
+    }
 
-	// 任意継承
-	/**
-	 * 失敗時に終了処理を無視するかどうか
-	 * 戻り値が true の場合は無視します
-	 * @return 無視するかどうか
-	 */
-	@Override
-	public boolean isFailedIgnore() {
-                // 戻り値 true = 終了処理を無視、false = 終了処理を実行
-		return false;
-	}
+    // 任意継承
+    /**
+     * 失敗時に終了処理を無視します。
+     * @return boolean - trueの場合は終了処理を無視し、falseの場合は実行します。
+     */
+    @Override
+    public boolean isFailedIgnore() {
+        // 戻り値 true = 終了処理を無視、false = 終了処理を実行
+        return false;
+    }
 }
 ```
 
