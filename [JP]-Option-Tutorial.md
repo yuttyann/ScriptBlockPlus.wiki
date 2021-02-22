@@ -42,19 +42,19 @@ public class Sample extends BaseOption {
 クラスの詳細 &lt;[OptionIndex.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionIndex.java)&gt;  
 クラスの詳細 &lt;[ScriptBlockAPI.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/ScriptBlockAPI.java)&gt;
 ```java
-sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのインスタンス生成処理>);
 // メソッドの仕様等は"OptionIndex"クラスを参照してください。
+sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのインスタンス生成処理>);
 
 /**
  *【補足１】
  * 例: オプション"Cooldown"の一つ前にオプション"Simple"を追加したい場合
- **/
+ */
 sbapi.registerOption(OptionIndex.before(Cooldown.class), Simple::new); // "() -> new Simple()"と記述することも可能
 
 /**
  *【補足２】
  * 例: 先頭にオプション"Simple"を追加したい場合
- **/
+ */
 sbapi.registerOption(OptionIndex.top(), Simple::new); // "() -> new Simple()"と記述することも可能
 ```
 **（位置を考えずに適当に追加を行うと、ソートを行った際に問題が発生する可能性があります。）**  
