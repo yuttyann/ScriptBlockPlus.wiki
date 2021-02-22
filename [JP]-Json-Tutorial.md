@@ -175,6 +175,25 @@ public class ExampleJson extends SingleJson<Example> {
         super(name);
     }
 
+
+    // 任意継承
+    /**
+     * ファイルを保存した時にキャッシュを削除するのかどうか。
+     * @return boolean - 削除を行う場合はtrue
+     */
+    protected boolean isTemporary() {
+        return false;
+    }
+
+    // 任意継承
+    /**
+     * ファイルが存在する時のみキャッシュを保存するのかどうか。
+     * @return boolean - ファイルが存在する時のみキャッシュを保存する場合はtrue
+     */
+    protected boolean isCacheFileExists() {
+        return true;
+    }
+
     // 要素のインスタンスを生成
     /**
      * インスタンスを生成します。
@@ -240,6 +259,24 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
      */
     private ExampleJson(String name) {
         super(name);
+    }
+
+    // 任意継承
+    /**
+     * ファイルを保存した時にキャッシュを削除するのかどうか。
+     * @return boolean - 削除を行う場合はtrue
+     */
+    protected boolean isTemporary() {
+        return false;
+    }
+
+    // 任意継承
+    /**
+     * ファイルが存在する時のみキャッシュを保存するのかどうか。
+     * @return boolean - ファイルが存在する時のみキャッシュを保存する場合はtrue
+     */
+    protected boolean isCacheFileExists() {
+        return true;
     }
 
     // 要素のインスタンスを生成
