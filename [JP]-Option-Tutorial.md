@@ -8,7 +8,7 @@
 
 ## OptionTagの解説
 [OptionTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionTag.java)は、アノテーションと呼ばれる所謂注釈です。
-アノテーションにオプションの名前と構文を指定することができます。
+アノテーションにオプションの名前と構文を指定することができます。  
 また、オプションを作成する場合は必ずクラスにアノテーションを付与しなければいけません。
 
 ## クラスの作成
