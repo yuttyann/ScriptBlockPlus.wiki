@@ -147,7 +147,7 @@ public void onEnable() {
 ```
 
 ## クラスの作成
-基本的には、エレメントの内容が保存されます。  
+基本的には、要素の内容が保存されます。  
 また、Jsonの管理は〇〇〇Jsonを継承したクラスで行います。  
 
 **実装例**  
@@ -159,7 +159,7 @@ Json &lt;[PlayerCountJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob
 クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)&gt;  
 クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L38)&gt;
 ```java
-// SingleJsonには保存するエレメントのクラスを指定する
+// SingleJsonには保存する要素を指定する
 @JsonTag(path = "json/example") // Jsonクラスには必ずJsonTagを実装する
 public class ExampleJson extends SingleJson<Example> {
 
@@ -175,7 +175,7 @@ public class ExampleJson extends SingleJson<Example> {
         super(name);
     }
 
-    // エレメントのインスタンスを生成
+    // 要素のインスタンスを生成
     /**
      * インスタンスを生成します。
      * @return Example - インスタンス
@@ -226,7 +226,7 @@ public class Example extends SingleElement {
 引数の数を変更したい場合は、[OneJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/OneJson.java)(引数一つ)や[ThreeJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/ThreeJson.java)(引数三つ)を利用してください。  
 また、引数の数を四つ以上にしたい場合は、クラス構造を複製して単純に引数の数を増やしてください。
 ```java
-// 引数有りのJsonは最初に引数、一番最後にエレメントを指定する <..., Example>
+// 引数有りのJsonは最初に引数、一番最後に要素を指定する <..., Example>
 @JsonTag(path = "json/example") // Jsonクラスには必ずJsonTagを実装する
 public class ExampleJson extends TwoJson<Test1, Test2, Example> {
 
@@ -242,7 +242,7 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
         super(name);
     }
 
-    // エレメントのインスタンスを生成
+    // 要素のインスタンスを生成
     /**
      * インスタンスを生成します。
      * @param ... 引数
