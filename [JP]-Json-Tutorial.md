@@ -204,9 +204,9 @@ public class ExampleJson extends SingleJson<Example> {
     }
 }
 
-// エレメントのクラスを作成(Jsonに保存される要素)
+// 要素のクラスを作成(Jsonに保存される要素)
 public class Example extends SingleElement {
-    // シングルエレメント(引数無し、要素が一つだけ)
+    // シングル(引数無し、要素が一つだけ)
 
     @SerializedName("singleFlag")
     private boolean flag;
@@ -272,9 +272,9 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
     }
 }
 
-// エレメントのクラスを作成(Jsonに保存される要素)
+// 要素のクラスを作成(Jsonに保存される要素)
 public class Example extends TwoElement<Test1, Test2> {
-    // マルチ(One, Two, Three...)エレメント(引数有り、要素が複数)
+    // マルチ(引数有り、要素が複数)
 
     @SerializedName("test1")
     private final Test1 test1;
