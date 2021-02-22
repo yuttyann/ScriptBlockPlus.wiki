@@ -87,7 +87,7 @@ gsonHolder.builder(gsonBuilder -> gsonBuilder.registerTypeAdapter(クラス, ア
 
 ## JsonTagの解説
 [JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
-[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)にファイルパスや、保存するプラグインのID等を指定することができます。  
+アノテーションにファイルパスや、保存するプラグインのID等を指定することができます。  
 また、**Json**を作成する場合は必ずクラスにアノテーションを付与しなければいけません。  
 
 **実装方法**
