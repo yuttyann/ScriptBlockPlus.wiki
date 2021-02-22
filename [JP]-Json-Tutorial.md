@@ -134,16 +134,16 @@ public class ExampleJson extends SingleJson<Example> {
 }
 
 // サーバーの起動処理
-    @Override
-    public void onEnable() {
-        ........
+@Override
+public void onEnable() {
+    ........
 
-        // 自動生成を許可
-        ExampleJson.CACHE_JSON.setLoader();
+    // 自動生成を許可
+    ExampleJson.CACHE_JSON.setLoader();
 
-        // また、起動時のみ手動でキャッシュを生成する必要がある
-        CacheJson.loading(ExampleJson.class);
-    }
+    // また、起動時のみ手動でキャッシュを生成する必要がある
+    CacheJson.loading(ExampleJson.class);
+}
 ```
 
 ## クラスの作成
