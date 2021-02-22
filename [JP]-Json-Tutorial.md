@@ -42,7 +42,7 @@ ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 // 要素の取得(見つからなかった場合は、インスタンスを生成して返す)
 Example element = json.load();
 ```
-**要素が存在するのか**
+**要素が存在するのかどうか**
 ```java
 // Jsonの取得
 String name = ...;
