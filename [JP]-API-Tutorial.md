@@ -36,11 +36,6 @@ ScriptBlockAPI sbapi = ScriptBlock.getInstance().getAPI();
 ## APIの使用（簡易的な物です。）
 **スクリプトが存在するかチェックする。**
 ```java
-【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
-boolean has = se.has();
-
-【SBFile】
 SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 boolean has = sf.has();
 ```
