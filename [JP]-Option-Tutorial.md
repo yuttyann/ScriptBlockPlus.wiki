@@ -1,11 +1,10 @@
 ## 概要
-オプションを追加することで、思い通りの動作をさせることが可能です。  
-最初のステップとして、メッセージをプレイヤーに表示する簡単なプログラムから書くことを推奨します。  
+スクリプトに記述されたオプション構文から値を取得し、処理を実行する機能です。  
+`(例えば"@message:text"というオプションから値"text"を取得し、その文字列をプレイヤーに送信することが可能です。`)
 
-## オプション
-クラスの詳細 &lt;[Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)&gt;
-<br />
-クラスの詳細 &lt;[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)&gt;
+## 参考
+**[基礎クラス]** [Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)  
+**[派生クラス]** [BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
 
 ## クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
