@@ -44,7 +44,8 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
         return new Trigger(event.getPlayer(), event.getBlock(), event);
     }
 
-    // パーミッション判定、イベント生成、スクリプト実行のタイミングで呼ばれます(継承は任意)。
+    // 任意継承
+    // パーミッション判定、イベント生成、スクリプト実行のタイミングで呼ばれます。
     @Override
     @NotNull
     protected Result handle(@NotNull Trigger trigger) {
