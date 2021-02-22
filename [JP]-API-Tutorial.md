@@ -47,8 +47,8 @@ sbapi.scriptRead(Player player, Location location, ScriptKey scriptKey, int inde
 
 **スクリプトの作者を取得する**
 ```java
-SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
-List<UUID> author = sf.getAuthor();
+SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
+List<UUID> author = sbFile.getAuthor();
 ```
 
 **スクリプトを作成する**
