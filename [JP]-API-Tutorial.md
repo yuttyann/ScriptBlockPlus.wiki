@@ -51,33 +51,36 @@ SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
 List<UUID> author = sf.getAuthor();
 ```
 
-**スクリプトを作成、追加する。**
+**スクリプトを作成する。**
 ```java
-SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
-se.create(Player player, Location location, String script);
+SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
+sbEdit.create(Player player, Location location, String script);
+```
 
-SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
-se.add(Player player, Location location, String script);
+**スクリプトを追加する。**
+```java
+SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
+sbEdit.add(Player player, Location location, String script);
 ```
 
 **スクリプトを削除する。**
 ```java
-【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
-se.remove(Player player, Location location);
+// SBEdit
+SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
+sbEdit.remove(Player player, Location location);
 
-【SBFile】
-SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
-sf.remove();
+// SBFile
+SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
+sbFile.remove();
 ```
 
 **変更を保存する。**
 ```java
-【SBEdit】
-SBEdit se = sbapi.getSBEdit(ScriptKey scriptKey);
-se.save();
+// SBEdit
+SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
+sbEdit.save();
 
-【SBFile】
-SBFile sf = sbapi.getSBFile(Location location, ScriptKey scriptKey);
-sf.save();
+// SBFile
+SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
+sbFile.save();
 ```
