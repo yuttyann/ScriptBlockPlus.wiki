@@ -7,10 +7,11 @@
 <br />
 クラスの詳細 &lt;[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)&gt;
 
-## クラスの作成(v2.0.7以降の仕様です。)
+## クラスの作成
 **[BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)を継承してください。**
 ```java
-@OptionTag(name = "sample", syntax = "@sample:") //名前と構文の指定の例
+//名前と構文の指定の例
+@OptionTag(name = "sample", syntax = "@sample:")
 public class Sample extends BaseOption {
 
 	/**
@@ -23,12 +24,12 @@ public class Sample extends BaseOption {
                 return true;
         }
 
+	// 任意継承
 	/**
 	 * 失敗時に終了処理を無視するかどうか
 	 * 戻り値が true の場合は無視します
 	 * @return 無視するかどうか
 	 */
-        // このメソッドは必要な時のみ実装してください。
 	@Override
 	public boolean isFailedIgnore() {
                 // 戻り値 true = 終了処理を無視、false = 終了処理を実行
