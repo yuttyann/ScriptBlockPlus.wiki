@@ -90,7 +90,7 @@ gsonHolder.builder(gsonBuilder -> gsonBuilder.registerTypeAdapter(クラス, ア
 [JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)の情報にファイルパスやどのプラグインのデータベースにファイルを保存するのか等指定することができます。  
 また、**Json**を作成する場合は必ずクラスに[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)を付けなければいけません。  
 
-**実装する**
+**実装方法**
 ```java
 @JsonTag(....)
 public class ExampleJson extends SingleJson<Example> {
@@ -115,6 +115,35 @@ public class ExampleJson extends SingleJson<Example> {
 public class ExampleJson extends SingleJson<Example> {
     ........
 }
+```
+
+## キャッシュの自動生成
+[キャッシュの設定](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L21)が有効な場合は、サーバー起動時またはリロード時に自動的に全てのキャッシュが生成されます。  
+但し、各自のプラグインでキャッシュを利用したJsonを実装している場合は、手動で生成を行うJsonを追加する必要があります。  
+
+**実装方法**
+```java
+// Jsonのクラス
+@JsonTag(path = "json/example")
+public class ExampleJson extends SingleJson<Example> {
+
+    // 自動生成を行う場合は、このフィールドが必要
+    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
+
+    ........
+}
+
+// サーバーの起動処理
+    @Override
+    public void onEnable() {
+        ........
+
+        // 自動生成を許可
+        ExampleJson.CACHE_JSON.setLoader();
+
+        // また、起動時のみ手動でキャッシュを生成する必要がある
+        CacheJson.loading(ExampleJson.class);
+    }
 ```
 
 ## クラスの作成
