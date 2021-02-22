@@ -10,7 +10,7 @@ ScriptBlockPlus v2.1.0にて、Jsonのライブラリを整えたので使い方
 ## 移行
 もし、v2.1.0未満のJsonライブラリを利用していた場合は、新しい形式にデータを移行する必要があります。  
 (各自のプラグインのデータベース内に生成していた場合のみ。`例: plugins/Example/json/...`)  
-また、コンバートを行った場合はフォルダ内に`format.sbp`が生成されます。
+また、移行を行った場合はフォルダ内に`format.sbp`が生成されます。
 
 **移行方法**  
 ```java
@@ -25,7 +25,7 @@ String folder = "json";
 // 古い形式のファイルパスを取得します。
 ConvartList convartList = ConvartList.create(plugin, folder);
 
-// Jsonのコンバートを行います。
+// Jsonの移行を行います。
 LegacyFormatJson.convart(convartList);
 ```
 
