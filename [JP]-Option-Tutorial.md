@@ -9,8 +9,15 @@
 ## OptionTagの解説
 [OptionTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionTag.java)は、アノテーションと呼ばれる所謂注釈です。  
 アノテーションにオプションの名前と構文を指定することができます。  
-また、オプションを作成する場合は必ずクラスにアノテーションを付与しなければいけません。
+また、オプションを作成する場合は必ずクラスにアノテーションを付与しなければいけません。  
+そして、下記の例では構文を`@sample:`に設定しています。  
+`(例えばスクリプト作成時に"@sample:TEST"と記述した場合は、値として"TEST"が取得できます。)`
 ```java
+// オプションの名前(ID)を sample に、構文を @sample: に設定。
+@OptionTag(name = "sample", syntax = "@sample:")
+public class Sample extends BaseOption {
+    ........
+}
 ```
 
 ## クラスの作成
