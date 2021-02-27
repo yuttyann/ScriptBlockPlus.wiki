@@ -7,7 +7,7 @@
 **[派生クラス]** [BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
 
 ## OptionTagの解説
-[OptionTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionTag.java)は、アノテーションと呼ばれる所謂注釈です。  
+[OptionTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/OptionTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
 アノテーションにオプションの名前と構文を指定することができます。  
 また、オプションを作成する場合は必ずクラスにアノテーションを付与しなければいけません。  
 そして、下記の例では構文を`@sample:`に設定しています。  
