@@ -127,7 +127,7 @@ public class ExampleJson extends SingleJson<Example> {
 @JsonTag(path = "json/example")
 public class ExampleJson extends SingleJson<Example> {
 
-    // 自動生成を行う場合は、このフィールドが必要
+    // キャッシュを行う場合は必ず作成する
     public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
 
     ........
