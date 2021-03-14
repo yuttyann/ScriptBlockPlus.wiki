@@ -219,7 +219,7 @@ public class ExampleJson extends SingleJson<Example> {
          * @param cacheJson - キャッシュ
          * @return BaseJson - インスタンス
          */
-        return newJson(name, CACHE_Json);
+        return newJson(name, CACHE_JSON);
     }
 }
 
@@ -305,7 +305,7 @@ public class ExampleJson extends TwoJson<Test1, Test2, Example> {
          * @param cacheJson - キャッシュ
          * @return BaseJson - インスタンス
          */
-        return newJson(name, CACHE_Json);
+        return newJson(name, CACHE_JSON);
     }
 }
 
