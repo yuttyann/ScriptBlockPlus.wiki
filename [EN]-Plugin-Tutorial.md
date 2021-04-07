@@ -113,8 +113,7 @@ Tools
 
 ### Script Viewer
 **[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L43)**  
-By installing [**`ProtocolLib`**](https://www.spigotmc.org/resources/protocollib.1997/), you can use a high-performance search function.  
-| ProtocolLib | Description |
+| NMS | Description |
 |:---|:---|
 | **Enabled** |Searches for scripts within a `15m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
 | **Disabled** |Searches for scripts within a `10m` radius around the player.<br>Air blocks are shown in light blue, and other blocks in yellow-green.<br>**Every 0.5 seconds, a large number of particles are being sent, so the load is considerable.**|
