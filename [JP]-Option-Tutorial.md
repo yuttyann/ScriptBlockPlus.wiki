@@ -56,13 +56,13 @@ sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのイ
 
 /**
  *【補足１】
- * 例: オプション"Cooldown"の一つ前にオプション"Simple"を追加したい場合
+ * 例: オプション"Cooldown"より先に"Simple"を実行したい場合
  */
 sbapi.registerOption(OptionIndex.before(Cooldown.class), Simple::new); // "() -> new Simple()"と記述することも可能
 
 /**
  *【補足２】
- * 例: 先頭にオプション"Simple"を追加したい場合
+ * 例: 一番先にオプション"Simple"を実行したい場合
  */
 sbapi.registerOption(OptionIndex.top(), Simple::new); // "() -> new Simple()"と記述することも可能
 ```
