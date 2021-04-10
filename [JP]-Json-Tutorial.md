@@ -118,7 +118,7 @@ public class ExampleJson extends SingleJson<Example> {
 **プラグインを指定する**  
 どのプラグインのデータベース内で生成されるのかを指定します。  
 下記の実装例では`plugins/ExamplePlugin/json/example/(ファイルの名前).json`が生成されます。  
-また、デフォルトでは **ScriptBlockPlus** のファイル内で生成されるようになっています。
+また、デフォルトでは **ScriptBlockPlus** のフォルダ内で生成されるようになっています。
 ```java
 @JsonTag(path = "json/example", plugin = "ExamplePlugin")
 public class ExampleJson extends SingleJson<Example> {
