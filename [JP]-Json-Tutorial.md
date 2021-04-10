@@ -14,8 +14,8 @@ ScriptBlockPlus v2.1.0にて、Jsonのライブラリを整えたので使い方
 
 **移行方法**  
 ```java
-// 対象のプラグインを取得します。
-Plugin plugin = Bukkit.getPlugin().getPluginManager().getPlugin(...);
+// 対象のプラグインを取得します(例として"Example"を指定)。
+Plugin plugin = Bukkit.getPlugin().getPluginManager().getPlugin("Example");
 
 // 検索を行うフォルダを指定します。
 // プラグインのデータベース内のパスを指定してください。
