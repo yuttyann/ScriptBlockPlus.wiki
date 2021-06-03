@@ -32,7 +32,7 @@
 |**server** |@server &lt;Message&gt; |Send a message to the entire server.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/**{Send to all players}**] |Plays a sound from player coords. |
-|**title** |@title:&lt;main&gt;[/sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**title** |@title:&lt;Main&gt;[/Sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass_op** |@bypass [/]&lt;Command&gt; |Temp give OP and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**bypass_perm** |@bypassPERM:[/]&lt;Command&gt;<br />[/World]&lt;/Node&gt; |Temp give Permission and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
