@@ -20,7 +20,7 @@
 |**calculation** |@calc:&lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [Failure message] |Effective when the conditions are met.<br />`%value1%` Value1<br />`%value2%` Value2<br />`%operator%` Operator<br />See [`Calculation`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#calculation). |
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is `Coords`. |
 |**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `UUID`, `Coords`. |
-|**delay** |@delay:&lt;Tick&gt;<br />[/**{Execution Restrictions}**] |Run the script with a delay.<br />If the `Execution Restrictions` is true,<br />you cannot run again if the delay is active. |
+|**delay** |@delay:&lt;Tick&gt;<br />[/**{Stay}**] |Run the script with a delay.<br />If the `Stay` is true,<br />you cannot run again if the delay is active. |
 |**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if you have the specified item in your hand.<br />Does not consume items. |
 |**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name] |Enabled if the specified item is in the inventory.<br />Consume the item. |
 |**moneycost** |$cost:&lt;price&gt; |It is effective when the amount of money in possession exceeds the price.<br />Consume money.<br />**`Economic plugin is required.`** |
