@@ -23,10 +23,10 @@ Plugin plugin = Bukkit.getPlugin().getPluginManager().getPlugin("Example");
 String folder = "json";
 
 // 古い形式のファイルパスを取得します。
-ConvartList convartList = ConvartList.create(plugin, folder);
+ConvertList convertList = ConvertList.create(plugin, folder);
 
 // Jsonの移行を行います。
-LegacyFormatJson.convart(convartList);
+LegacyFormatJson.convert(convertList);
 ```
 
 ## 使い方
