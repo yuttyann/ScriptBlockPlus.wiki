@@ -56,7 +56,7 @@
 | **&lt;world&gt;** |ワールドの名前|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X座標、Y座標、Z座標|
 | **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
-| **&lt;pasteonair&gt;** |空気ブロックにペーストするのかどうか(true / false)|
+| **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
 | **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)の一覧を参照|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
@@ -88,7 +88,7 @@
 その後`Block Selector`で範囲選択を行い、ペーストを行うコマンドを実行してください。  
 | コマンド | 説明 |
 |:---|:---|
-| **/sbp selector paste &lt;pasteonair&gt; [overwrite]** | 選択範囲にスクリプトをペーストします。|
+| **/sbp selector paste [pasteonair] [overwrite]** | 選択範囲にスクリプトをペーストします。|
 
 ### 選択した範囲内のスクリプトの削除
 `Block Selector`で範囲選択を行い、削除を行うコマンドを実行してください。  
