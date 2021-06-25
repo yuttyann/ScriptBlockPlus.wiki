@@ -56,7 +56,7 @@ Commands
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
-| **&lt;pasteonair&gt;** |Whether to paste the script on the air block(true / false).|
+| **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
 | **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
@@ -88,7 +88,7 @@ First, use the `Script Editor` to copy the Script for any block.
 Then use the `Block Selector` to select a range, and execute the command to paste.
 | Command | Description |
 |:---|:---|
-| **/sbp selector paste &lt;pasteonair&gt; [overwrite]** |Paste the script into the selection.|
+| **/sbp selector paste [pasteonair] [overwrite]** |Paste the script into the selection.|
 
 ### Delete scripts in the selected range
 Use the `Block Selector` to select a range, and then execute the command to delete it.  
