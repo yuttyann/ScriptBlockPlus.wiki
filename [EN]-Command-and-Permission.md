@@ -25,7 +25,7 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 <tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>selector paste &lt;pasteonair&gt; [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
+<tr><td>selector paste [pasteonair] [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
 
@@ -37,7 +37,7 @@ See the [Language File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
-| **&lt;pasteonair&gt;** |Whether to paste the script on the air block(true / false).|
+| **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
 | **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
