@@ -36,7 +36,7 @@ LegacyFormatJson.convert(convertList);
 **要素を取得する**
 ```java
 // Jsonの取得
-String name = ...;
+String name = "example";
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // 要素の取得(見つからなかった場合は、インスタンスを生成して返す)
@@ -45,7 +45,7 @@ Example element = json.load();
 **要素が存在するのかどうか**
 ```java
 // Jsonの取得
-String name = ...;
+String name = "example";
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // 要素が存在するのか判定
@@ -54,7 +54,7 @@ json.has();
 **要素を削除する**
 ```java
 // Jsonの取得
-String name = ...;
+String name = "example";
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // 要素の削除
@@ -63,7 +63,7 @@ json.remove();
 **要素を保存する**
 ```java
 // Jsonの取得
-String name = ...;
+String name = "example";
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // 要素の保存
@@ -72,7 +72,7 @@ json.saveJson();
 **ファイルを削除する**
 ```java
 // Jsonの取得
-String name = ...;
+String name = "example";
 ExampleJson json = new ExampleJson(name) or ExampleJson.xxx(name);
 
 // ファイルの削除(キャッシュも削除する)
@@ -95,63 +95,54 @@ gsonHolder.builder(gsonBuilder -> gsonBuilder.registerTypeAdapter(クラス, ア
 ```
 
 ## JsonTagの解説
-[JsonTag](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/annotation/JsonTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
-アノテーションにファイルパスや、保存するプラグインのID等を指定することができます。  
-また、**Json**を作成する場合は必ずクラスにアノテーションを付与しなければいけません。  
+[JsonTag](https://github.com/yuttyann/GsonLib/blob/main/src/main/java/com/github/yuttyann/gsonlib/annotation/JsonTag.java)は、アノテーションと呼ばれる所謂`注釈`です。  
+整形を行う際のスペースの数や、整形を許可する要素の上限数を指定することができます。  
+また、**Json**を作成する場合は必ずクラスにアノテーション(`@JsonTag`)を付与しなければいけません。  
 
 **実装方法**
 ```java
+// パスの指定
+// 下記の例では"plugins/ScriptBlockPlus/json/example/(ファイルの名前).json"が生成されます。
+@JsonTag(path = "json/example")
+
+// プラグインの指定
+// デフォルトでは"ScriptBlockPlus"のフォルダ内で生成されるようになっています。
+@JsonTag(plugin = "ExamplePlugin")
+
+// 整形を許可する要素の上限数
+@JsonTag(limit = 100000)
+
+// 整形時のインデント
+@JsonTag(indent = "  ")
+
+// ファイルを保存した時にキャッシュを削除するのかどうか
+@JsonTag(temporary = false)
+
+// ファイルが存在する時のみキャッシュを保存するのかどうか
+@JsonTag(cachefileexists = true)
+
+
 @JsonTag(...)
 public class ExampleJson extends SingleJson<Example> {
     ........
 }
 ```
-**ファイルパスを指定する**  
-例として`plugins/プラグイン名/(ファイルパス)`の(ファイルパス)の部分を指定します。  
-下記の実装例では`plugins/ScriptBlockPlus/json/example/(ファイルの名前).json`が生成されます。
-```java
-@JsonTag(path = "json/example")
-public class ExampleJson extends SingleJson<Example> {
-    ........
-}
-```
-**プラグインを指定する**  
-どのプラグインのデータベース内で生成されるのかを指定します。  
-下記の実装例では`plugins/ExamplePlugin/json/example/(ファイルの名前).json`が生成されます。  
-また、デフォルトでは **ScriptBlockPlus** のフォルダ内で生成されるようになっています。
-```java
-@JsonTag(path = "json/example", plugin = "ExamplePlugin")
-public class ExampleJson extends SingleJson<Example> {
-    ........
-}
-```
 
-## キャッシュの自動生成
-[キャッシュの設定](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L21)が有効な場合は、サーバー起動時またはリロード時に自動的に全てのキャッシュが生成されます。  
-但し、各自のプラグインでキャッシュを利用したJsonを実装している場合は、手動で生成を許可する必要があります。  
+## Excludeの解説
+[Exclude](https://github.com/yuttyann/GsonLib/blob/main/src/main/java/com/github/yuttyann/gsonlib/annotation/Exclude.java)は、上記と同じ`注釈`です。  
+デシリアライズ化を行う際に、この注釈を付与したフィールドをスルーすることができます。  
 
 **実装方法**
 ```java
-// Jsonのクラス
-@JsonTag(path = "json/example")
-public class ExampleJson extends SingleJson<Example> {
+public class Example extends SingleElement {
 
-    // キャッシュを行う場合は必ず作成する
-    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
+    @SerializedName("flag")
+    private boolean flag1;
+
+    @Exclude
+    private boolean flag2;
 
     ........
-}
-
-// サーバーの起動処理
-@Override
-public void onEnable() {
-    ........
-
-    // 自動生成を許可
-    ExampleJson.CACHE_JSON.setLoader();
-
-    // また、起動時のみ手動でキャッシュを生成する必要がある
-    CacheJson.loading(ExampleJson.class);
 }
 ```
 
@@ -165,19 +156,20 @@ Json &lt;[PlayerTimerJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob
 Json &lt;[PlayerCountJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/derived/PlayerCountJson.java)&gt;, Element &lt;[PlayerCount.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/element/PlayerCount.java)&gt;  
 
 **キャッシュの実装**  
-クラスの詳細 &lt;[CacheJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/CacheJson.java)&gt;  
-Jsonクラスにフィールドとメソッドを追加することで、キャッシュを行うことが可能になります。  
+クラスの詳細 &lt;[CacheJson.java](https://github.com/yuttyann/GsonLib/blob/main/src/main/java/com/github/yuttyann/gsonlib/CacheJson.java)&gt;  
 `(基本的に実装方法は変わらないため、SingleJsonを利用している場合を前提に話を進めます。)`
 ```java
 @JsonTag(...)
 public class ExampleJson extends SingleJson<Example> {
 
     // キャッシュを行う場合は、必ず実装する
-    public static final CacheJson CACHE_JSON = new CacheJson(ExampleJson.class, ExampleJson::new);
+    static {
+        CacheJson.register(ExampleJson.class);
+    }
 
     // 安全性の面でアクセス修飾子を"private"へ変更する
-    private ExampleJson(File file) {
-        super(file);
+    private ExampleJson(String name) {
+        super(name);
     }
 
     // 標準装備
@@ -186,28 +178,40 @@ public class ExampleJson extends SingleJson<Example> {
         return new Example();
     }
 
-    // キャッシュを生成します(存在する場合は、キャッシュから取得する)
-    public static ExampleJson get(File file) {
-        return newJson(file, CACHE_JSON);
+    // インスタンスを生成します(キャッシュが存在する場合は、そこから取得します)
+    public static ExampleJson newJson(String name) {
+        return newJson(ExampleJson.class, name);
     }
 }
 ```
 
+**キャッシュの自動生成**  
+[自動生成の設定](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L21)が有効な場合は、サーバー起動時またはリロード時に自動的に全てのキャッシュが生成されます。  
+但し、各自のプラグインでキャッシュを利用したJsonを実装している場合は、登録する必要があります。  
+```java
+// サーバーの起動処理
+@Override
+public void onEnable() {
+    CacheJson.register(ExampleJson.class);
+    CacheJson.loading(ExampleJson.class);
+}
+```
+
 **引数無し、要素が一つのみ**  
-クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java)&gt;  
-クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/SingleJson.java#L40)&gt;
+クラスの詳細 &lt;[SingleJson.java](https://github.com/yuttyann/GsonLib/tree/main/src/main/java/com/github/yuttyann/gsonlib/basic/SingleJson.java)&gt;  
+クラスの詳細 &lt;[SingleElement.java](https://github.com/yuttyann/GsonLib/blob/main/src/main/java/com/github/yuttyann/gsonlib/basic/SingleJson.java#L40)&gt;
 
 ```java
 // Json
-@JsonTag(...)
+@JsonTag
 public class ExampleJson extends SingleJson<Example> {
 
     /**
      * コンストラクタ
-     * @param file - ファイル
+     * @param name - ファイルの名前
      */
-    public ExampleJson(File file) {
-        super(file);
+    public ExampleJson(String name) {
+        super(name);
     }
 
     /**
@@ -237,59 +241,91 @@ public class Example extends SingleElement {
 ```
 
 **引数有り、要素が複数**  
-クラスの詳細 &lt;[TwoJson.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/TwoJson.java)&gt;  
-クラスの詳細 &lt;[TwoElement.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/TwoJson.java#L42)&gt;   
-引数の数を変更したい場合は、[OneJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/OneJson.java)や[ThreeJson](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/file/json/basic/ThreeJson.java)を利用してください。  
+クラスの詳細 &lt;[TwoJson.java](https://github.com/yuttyann/GsonLib/tree/main/src/main/java/com/github/yuttyann/gsonlib/basic/TwoJson.java)&gt;  
+クラスの詳細 &lt;[TwoElement.java](https://github.com/yuttyann/GsonLib/tree/main/src/main/java/com/github/yuttyann/gsonlib/basic/TwoJson.java#L42)&gt;   
+引数の数を変更したい場合は、[OneJson](https://github.com/yuttyann/GsonLib/tree/main/src/main/java/com/github/yuttyann/gsonlib/basic/OneJson.java)や[ThreeJson](https://github.com/yuttyann/GsonLib/tree/main/src/main/java/com/github/yuttyann/gsonlib/basic/ThreeJson.java)を利用してください。  
 また、引数の数を４つ以上にしたい場合は、クラス構造を複製して単純に引数の数を増やしてください。
 
 ```java
 // Json
-@JsonTag(...)
-public class ExampleJson extends TwoJson<Test1, Test2, Example> {
+@JsonTag(path = "example")
+public class ExampleJson extends TwoJson<Integer, Integer, Example> {
 
     /**
      * コンストラクタ
-     * @param file - ファイル
+     * @param name - ファイルの名前
      */
-    public ExampleJson(File file) {
-        super(file);
+    public ExampleJson(String name) {
+        super(name);
     }
 
     /**
      * インスタンスを生成します。
-     * @param ... 引数
+     * @param x 引数X
+     * @param y 引数Y
      * @return Example - インスタンス
      */
     @Override
-    protected Example newInstance(Test1 test1, Test2 test2) {
-        return new Example(test1, test2);
+    protected Example newInstance(Integer x, Integer y) {
+        return new Example(x, y);
     }
 }
 
 // Element
-public class Example extends TwoElement<Test1, Test2> {
+public class Example extends TwoElement<Integer, Integer> {
 
-    @SerializedName("test1")
-    private final Test1 test1;
+    @SerializedName("x")
+    private final Integer x;
 
-    @SerializedName("test2")
-    private final Test2 test2;
+    @SerializedName("y")
+    private final Integer y;
 
-    public Example(Test1 test1, Test2 test2) {
-        this.test1 = test1;
-        this.test2 = test2;
+    @SerializedName("option")
+    private int value;
+
+    public Example(Integer x, Integer y) {
+        this.x = x;
+        this.y = y;
     }
 
     // 必ずコンストラクタの引数1を返す
     @Override
-    protected Test1 getA() {
-        return test1;
+    protected Integer getA() {
+        return x;
     }
 
     // 必ずコンストラクタの引数2を返す
     @Override
-    protected Test2 getB() {
-        return test2;
+    protected Integer getB() {
+        return y;
+    }
+
+    // 任意のメソッド
+    public void setValue(int value) {
+        this.value = value;
+    }
+
+    public int getValue() {
+        return value;
     }
 }
+```
+
+**使用例**  
+上記に記述したクラスを実際に使ってみましょう。
+```java
+// ExampleJson を生成する。
+ExampleJson json = new ExampleJson("A");
+
+// 要素に、任意の値を設定する。
+json.load(1, 2).setValue(100); // x:1,y:2を指定 値を100に設定
+json.load(1, 2).setValue(50);  // x:1,y:2を指定 値を50に設定
+json.load(0, 1).setValue(100); // x:0,y:1を指定 値を100に設定
+
+// Jsonの保存を行う。
+json.saveJson();
+
+// 結果表示
+System.out.println("toString: " + json.toString());
+// toString: [{"x":1,"y":2,"option":50},{"x":0,"y":1,"option":100}]
 ```
