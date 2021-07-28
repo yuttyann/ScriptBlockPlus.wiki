@@ -8,8 +8,8 @@ v2.1.4にて、自動アップデート機能を各プラグインで実装で�
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <update version="最新のプラグインのバージョン(比較の仕様上、x.xやx.x.x等の形式に絞ってください。)">
-    <download url="アップデート先のダイレクトリンク(必須)" />
-    <changelog url="更新内容等のダイレクトリンク(任意)" />
+    <download url="アップデート先のダイレクトリンク(.jar)" />
+    <changelog url="更新内容等のダイレクトリンク(.txt)" />
     <details>
       <text info="更新" />
       <text info="内容" />
