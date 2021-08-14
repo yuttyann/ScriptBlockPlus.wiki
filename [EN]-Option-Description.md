@@ -16,7 +16,9 @@
 |**scriptaction** |@scriptaction:&lt;Action&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Effective when the specified conditions are met.<br />`shift` Shift<br />`left` LeftClick<br />`right` RightClick |
 |**blocktype** |@blocktype:&lt;BlockID&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Effective when it matches the specified block.<br />For block ID, refer to `Material`. |
 |**group** |@group:[World/]&lt;GroupID&gt; |Enabled if it matches the specified group.<br />**`Permission plugin is required.`** |
-|**permission** |@perm:[World/]&lt;Node&gt; |Enabled if it matches the specified permissions. |
+|**permission** |@perm:[World/]&lt;Node&gt; |Enabled if it matches the specified permissions. |]
+|**discordrole** |@drole:&lt;RoleID&gt; | |
+|**discordchannel** |@dchannel:&lt;ChannelID&gt; | |
 |**calculation** |@calc:&lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [Failure message] |Effective when the conditions are met.<br />`%value1%` Value1<br />`%value2%` Value2<br />`%operator%` Operator<br />See [`Calculation`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#calculation). |
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is `Coords`. |
 |**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `UUID`, `Coords`. |
@@ -24,19 +26,21 @@
 |**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Enabled if you have the specified item in your hand.<br />Does not consume items. |
 |**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Enabled if the specified item is in the inventory.<br />Consume the item. |
 |**moneycost** |$cost:&lt;price&gt; |It is effective when the amount of money in possession exceeds the price.<br />Consume money.<br />**`Economic plugin is required.`** |
-|**group_add** |@groupADD:[World/]&lt;GroupID&gt; |Add a group to the player.<br />**`Permission plugin is required.`** |
-|**group_remove** |@groupREMOVE:[World/]&lt;GroupID&gt; |Delete a group of players.<br />**`Permission plugin is required.`** |
-|**perm_add** |@permADD:[World/]&lt;Node&gt; |Add permissions to the player.<br />**`Permission plugin is required.`** |
-|**perm_remove** |@permREMOVE:[World/]&lt;Node&gt; |Removes player permissions.<br />**`Permission plugin is required.`** |
+|**groupadd** |@groupADD:[World/]&lt;GroupID&gt; |Add a group to the player.<br />**`Permission plugin is required.`** |
+|**groupremove** |@groupREMOVE:[World/]&lt;GroupID&gt; |Delete a group of players.<br />**`Permission plugin is required.`** |
+|**permadd** |@permADD:[World/]&lt;Node&gt; |Add permissions to the player.<br />**`Permission plugin is required.`** |
+|**permremove** |@permREMOVE:[World/]&lt;Node&gt; |Removes player permissions.<br />**`Permission plugin is required.`** |
+|**discordroleadd** |@droleADD:&lt;RoleID&gt; | |
+|**discordroleremove** |@droleREMOVE:&lt;RoleID&gt; | |
 |**say** |@say &lt;Message&gt; |Let the player execute the `Say` command. |
 |**server** |@server &lt;Message&gt; |Send a message to the entire server.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**sound** |@sound:&lt;SoundID&gt;<br />-&lt;Volume&gt;-&lt;Pitch&gt;[-Delay]<br />[/**{Send to all players}**] |Plays a sound from player coords. |
 |**title** |@title:&lt;Main&gt;[/Sub]<br />[/FadeIn-Stay-FadeOut] |Display the title on the player's screen.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;Message&gt;[/Second] |Show the action bar to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**bypass_op** |@bypass [/]&lt;Command&gt; |Temp give OP and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**bypass_perm** |@bypassPERM:[/]&lt;Command&gt;<br />[/World]&lt;/Node&gt; |Temp give Permission and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
-|**bypass_group** |@bypassGROUP:[/]&lt;Command&gt;<br />[/World]&lt;/GroupID&gt; |Temp give Group and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**bypassop** |@bypass [/]&lt;Command&gt; |Temp give OP and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**bypassperm** |@bypassPERM:[/]&lt;Command&gt;<br />[/World]&lt;/Node&gt; |Temp give Permission and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
+|**bypassgroup** |@bypassGROUP:[/]&lt;Command&gt;<br />[/World]&lt;/GroupID&gt; |Temp give Group and execute the command.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;Command&gt; |Run commands from the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;Command&gt; |Run commands from the console.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**execute** |@execute:&lt;[ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
