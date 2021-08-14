@@ -24,19 +24,19 @@
 |**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。|
 |**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を所持している場合有効です。<br />※アイテムを消費します。|
 |**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
-|**group_add** |@groupADD:[ワールド/]<br />&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**group_remove** |@groupREMOVE:[ワールド/]<br />&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**perm_add** |@permADD:[ワールド/]<br />&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**perm_remove** |@permREMOVE:[ワールド/]<br />&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**groupadd** |@groupADD:[ワールド/]<br />&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**groupremove** |@groupREMOVE:[ワールド/]<br />&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**permadd** |@permADD:[ワールド/]<br />&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**permremove** |@permREMOVE:[ワールド/]<br />&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
 |**say** |@say &lt;メッセージ&gt; |プレイヤーに`Say`コマンドを実行させます。 |
 |**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/**{全員に送信}**] |スクリプトの座標からサウンドを再生します。 |
 |**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待機-消滅] |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**actionbar** |@actionbar:&lt;メッセージ&gt;[/秒数] |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypass_op** |@bypass [/]&lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypass_perm** |@bypassPERM:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/権限&gt; |一時的に権限を与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypass_group** |@bypassGROUP:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/グループ&gt; |一時的にグループを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypassop** |@bypass [/]&lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypassperm** |@bypassPERM:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/権限&gt; |一時的に権限を与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**bypassgroup** |@bypassGROUP:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/グループ&gt; |一時的にグループを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**execute** |@execute:&lt;[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
