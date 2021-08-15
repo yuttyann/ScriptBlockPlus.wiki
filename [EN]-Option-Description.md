@@ -15,23 +15,23 @@
 |:---:|:---|:---|
 |**scriptaction** |@scriptaction:&lt;Action&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Effective when the specified conditions are met.<br />`shift` Shift<br />`left` LeftClick<br />`right` RightClick |
 |**blocktype** |@blocktype:&lt;BlockID&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Effective when it matches the specified block.<br />For block ID, refer to `Material`. |
-|**group** |@group:[World/]&lt;GroupID&gt; |Enabled if it matches the specified group.<br />**`Permission plugin is required.`** |
-|**permission** |@perm:[World/]&lt;Node&gt; |Enabled if it matches the specified permissions. |]
-|**discordrole** |@drole:&lt;RoleID&gt; | |
-|**discordchannel** |@dchannel:&lt;ChannelID&gt; | |
+|**group** |@group:[World/]&lt;GroupID&gt; |Valid if it matches the specified group.<br />**`Permission plugin is required.`** |
+|**permission** |@perm:[World/]&lt;Node&gt; |Valid if it matches the specified permissions. |]
+|**discordrole** |@drole:&lt;RoleID&gt; |Valid if the role matches the specified role.<br />Please specify a numeric value for **`ID`**.<br />**`DiscordSRV is required.`** |
+|**discordchannel** |@dchannel:&lt;ChannelID&gt; |Valid if it matches the specified voice channel.<br />Please specify a numeric value for **`ID`**.<br />**`DiscordSRV is required.`** |
 |**calculation** |@calc:&lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [Failure message] |Effective when the conditions are met.<br />`%value1%` Value1<br />`%value2%` Value2<br />`%operator%` Operator<br />See [`Calculation`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description#calculation). |
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is `Coords`. |
 |**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooltime is activated.<br />The save format is [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `UUID`, `Coords`. |
-|**delay** |@delay:&lt;Tick&gt;<br />[/**{Stay}**] |Run the script with a delay.<br />If the `Stay` is true,<br />you cannot run again if the delay is active. |
-|**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Enabled if you have the specified item in your hand.<br />Does not consume items. |
-|**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Enabled if the specified item is in the inventory.<br />Consume the item. |
+|**delay** |@delay:&lt;Tick&gt;[/**{Stay}**] |Run the script with a delay.<br />If the `Stay` is true,<br />you cannot run again if the delay is active. |
+|**itemhand** |@hand:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Valid if you have the specified item in your hand.<br />Does not consume items. |
+|**itemcost** |$item:&lt;ItemID&gt;<br />[:Damage] Amount [Name][:Lore] |Valid if the specified item is in the inventory.<br />Consume the item. |
 |**moneycost** |$cost:&lt;price&gt; |It is effective when the amount of money in possession exceeds the price.<br />Consume money.<br />**`Economic plugin is required.`** |
 |**groupadd** |@groupADD:[World/]&lt;GroupID&gt; |Add a group to the player.<br />**`Permission plugin is required.`** |
-|**groupremove** |@groupREMOVE:[World/]&lt;GroupID&gt; |Delete a group of players.<br />**`Permission plugin is required.`** |
+|**groupremove** |@groupREMOVE:[World/]&lt;GroupID&gt; |Removes a group of player's.<br />**`Permission plugin is required.`** |
 |**permadd** |@permADD:[World/]&lt;Node&gt; |Add permissions to the player.<br />**`Permission plugin is required.`** |
 |**permremove** |@permREMOVE:[World/]&lt;Node&gt; |Removes player permissions.<br />**`Permission plugin is required.`** |
-|**discordroleadd** |@droleADD:&lt;RoleID&gt; | |
-|**discordroleremove** |@droleREMOVE:&lt;RoleID&gt; | |
+|**discordroleadd** |@droleADD:&lt;RoleID&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Add a role to the player.<br />Please specify a numeric value for **`ID`**.<br />**`DiscordSRV is required.`** |
+|**discordroleremove** |@droleREMOVE:&lt;RoleID&gt;<br />Multiple specifications can be specified<br />by separating them with `,`. |Removes a player's role.<br />Please specify a numeric value for **`ID`**.<br />**`DiscordSRV is required.`** |
 |**say** |@say &lt;Message&gt; |Let the player execute the `Say` command. |
 |**server** |@server &lt;Message&gt; |Send a message to the entire server.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;Message&gt; |Send a message to the player.<br />RandomColor`&rc`, [ColorCode](https://wiki.ess3.net/mc/) |
