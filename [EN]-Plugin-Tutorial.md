@@ -61,6 +61,7 @@ Commands
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
+| **[player]** |Player name|
 | **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
 | **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
@@ -68,7 +69,7 @@ Commands
 ### Running the script
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; run &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** |Executes the Script at the specified coordinates.|
+| **/sbp &lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;** |Executes the Script at the specified coordinates.|
 
 ### Edit and View scripts
 After executing the command, `Right Click` on any block.  
