@@ -18,6 +18,10 @@ This will only work if you have enabled the [setting to run script in Redstone](
 **Searches for players in the surrounding area based on the selector and filters that have been set.**  
 `(For example, if "@p" is set, it will search for the nearest player and execute the script on them.)`
 
+### Inverting an Option result
+You can invert the result by adding **`!`** to the first letter of the [Option](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).  
+`(For example, "[!$item:stone 1] [@command heal]" will execute the command only if you do not have the stone.)`
+
 Selector
 -----------
 
@@ -105,14 +109,14 @@ Tools
 | **/sbp tool** |Distribute the tools to the sender.|
 
 ### Block Selector
-**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L27)**  
+**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L24)**  
 
 ### Script Editor
-**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L34)**  
+**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L33)**  
 [If you want to paste a script into the selected area](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#paste-the-script-into-the-selected-area), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L43)**  
+**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L42)**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | Description |
 |:---|:---|
 | **Enabled** |Searches for scripts within a `15m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
@@ -122,7 +126,7 @@ Config
 -----------
 
 ### SortScripts
-If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L27), the Options will be sorted in the order in which they are registered.  
+If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33), the Options will be sorted in the order in which they are registered.  
 **This is a useful feature that sorts the Options in the best possible order.**
 ```
 ------------------------------------
@@ -138,7 +142,7 @@ If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/
 
 ### OptionPermission
 
-If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L38) is enabled, [Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#other-permissions) will be required to execute the option.  
+If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L53) is enabled, [Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#other-permissions) will be required to execute the option.  
 **Permission:** `scriptblockplus.option.<optionid>`
 | Argment | Description |
 |:---:|:---|
