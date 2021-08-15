@@ -106,14 +106,14 @@
 | **/sbp tool** |実行者に補助ツールを配布します。|
 
 ### Block Selector
-**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L27)です。**  
+**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L23)です。**  
 
 ### Script Editor
-**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L36)です。**  
+**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L32)です。**  
 [選択した範囲内にスクリプトをペースト](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
 
 ### Script Viewer
-**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L45)です。**  
+**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L41)です。**  
 | NMS | 説明 |
 |:---|:---|
 | **存在する場合** |プレイヤーを中心とした周囲`15m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
