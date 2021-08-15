@@ -16,22 +16,22 @@
 |**scriptaction** |@scriptaction:&lt;アクション&gt;<br />`,`で区切ると複数可能 |指定した条件と一致する場合有効です。<br />`shift` シフト<br />`left` 左クリック<br />`right` 右クリック |
 |**blocktype** |@blocktype:&lt;ブロックID&gt;<br />`,`で区切ると複数可能 |指定したブロックと一致する場合有効です。<br />ブロックIDは`Material`を参照してください。 |
 |**group** |@group:[ワールド/]<br />&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
-|**permission** |@perm:[ワールド/]<br />&lt;権限&gt; |指定した権限と一致する場合有効です。 |
-|**discordrole** |@drole:&lt;ロールID&gt; | |
-|**discordchannel** |@dchannel:&lt;チャンネルID&gt; | |
+|**permission** |@perm:[ワールド/]<br />&lt;権限&gt; |指定した権限と一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
+|**discordrole** |@drole:&lt;ロールID&gt; |指定したロールと一致する場合有効です。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
+|**discordchannel** |@dchannel:&lt;チャンネルID&gt; |指定したボイスチャンネルと一致する場合有効です。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
 |**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
 |**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`UUID`、**`座標`** です。 |
-|**delay** |@delay:&lt;1/20秒&gt;<br />[/**{実行待ち}**] |スクリプトを遅延させて実行します。<br />実行待ちが`True`の場合は、<br />遅延が終了するまで実行することは出来ません。 |
+|**delay** |@delay:&lt;1/20秒&gt;[/**{実行待ち}**] |スクリプトを遅延させて実行します。<br />実行待ちが`True`の場合は、<br />遅延が終了するまで実行することは出来ません。 |
 |**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。|
 |**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を所持している場合有効です。<br />※アイテムを消費します。|
 |**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
-|**groupadd** |@groupADD:[ワールド/]<br />&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**groupremove** |@groupREMOVE:[ワールド/]<br />&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**permadd** |@permADD:[ワールド/]<br />&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**permremove** |@permREMOVE:[ワールド/]<br />&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**discordroleadd** |@droleADD:&lt;ロールID&gt; | |
-|**discordroleremove** |@droleREMOVE:&lt;ロールID&gt; | |
+|**groupadd** |@groupADD:[ワールド/]&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**groupremove** |@groupREMOVE:[ワールド/]&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**permadd** |@permADD:[ワールド/]&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
+|**permremove** |@permREMOVE:[ワールド/]&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
+|**discordroleadd** |@droleADD:&lt;ロールID&gt;<br />`,`で区切ると複数可能 |プレイヤーにロールを追加します。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
+|**discordroleremove** |@droleREMOVE:&lt;ロールID&gt;<br />`,`で区切ると複数可能 |プレイヤーのロールを削除します。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
 |**say** |@say &lt;メッセージ&gt; |プレイヤーに`Say`コマンドを実行させます。 |
 |**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
 |**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
