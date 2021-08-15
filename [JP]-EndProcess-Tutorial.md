@@ -4,7 +4,7 @@
 
 ## クラスの作成
 ```java
-public class Sample implements EndProcess {
+public class Example implements EndProcess {
 
 	/**
 	 * スクリプト実行成功時の処理
@@ -34,5 +34,5 @@ public class Sample implements EndProcess {
 sbapi.registerEndProcess(<エンドプロセスのインスタンス生成処理>);
 
 // 実装例
-sbapi.registerEndProcess(Sample::new); // "() -> new Simple()"と記述することも可能
+sbapi.registerEndProcess(Example::new); // "() -> new Example()"と記述することも可能
 ```
