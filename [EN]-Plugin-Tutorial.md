@@ -52,8 +52,8 @@ It is also possible to specify more than one filter by writing `filter{argument=
 Commands
 -----------
 
-### Argments
-| Argment | Description |
+### Arguments
+| Argument | Description |
 |:---:|:---|
 | **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
 | **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
