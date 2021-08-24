@@ -4,7 +4,7 @@
 -----------
 
 ### 概要
-[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
+[API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial)や[コマンド](#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C-1)で実行することもできますが、基本的には**スクリプトキー**の条件を元に実行されます。  
 `(例えば"interact"で設定されているスクリプトを実行する場合は、対象のブロックに対してクリックを行う必要があります。)`
 | スクリプトキー | 説明 |
 |:---:|:---|
@@ -14,7 +14,7 @@
 | **hit** |対象のブロックに発射物を当てた時|
 
 ### レッドストーン
-[レッドストーンの動力でスクリプトを実行する設定](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%81%AE%E5%8B%95%E5%8A%9B%E3%81%A7%E5%8B%95%E4%BD%9C%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)を有効にしている場合のみ実行可能です。  
+[レッドストーンの動力でスクリプトを実行する設定](#%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%AC%E3%83%83%E3%83%89%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%81%AE%E5%8B%95%E5%8A%9B%E3%81%A7%E5%8B%95%E4%BD%9C%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)を有効にしている場合のみ実行可能です。  
 **設定されているセレクターとフィルターを元に周囲のプレイヤーの検索を行います。**  
 `(例えば"@p"が設定されている場合は、最も近いプレイヤー一人を検索してスクリプトを実行させます。)`
 
@@ -62,7 +62,7 @@
 | **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
 | **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[player]** |プレイヤーネーム|
-| **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
+| **[filter]** |[フィルター](#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
 | **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)を参照|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
@@ -110,14 +110,14 @@
 | **/sbp tool** |実行者に補助ツールを配布します。|
 
 ### Block Selector
-**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L23)です。**  
+**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L23)です。**  
 
 ### Script Editor
-**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L32)です。**  
-[選択した範囲内にスクリプトをペースト](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
+**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L32)です。**  
+[選択した範囲内にスクリプトをペースト](#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
 
 ### Script Viewer
-**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/ja.yml#L41)です。**  
+**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L41)です。**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | 説明 |
 |:---|:---|
 | **存在する場合** |プレイヤーを中心とした周囲`15m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
@@ -127,7 +127,7 @@
 -----------
 
 ### SortScripts
-[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33)を有効にしている場合は、
+[`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config/ja.yml#L32)を有効にしている場合は、
 登録されているオプションの順にソートしていきます。  
 **最適な順番で、オプションのソートを行ってくれる便利な機能です。**
 ```
@@ -144,7 +144,7 @@
 
 ### OptionPermission
 
-[`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L50)を有効にしている場合は、
+[`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config/ja.yml#L48)を有効にしている場合は、
 オプションの実行に[権限](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%91%E3%83%BC%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3)が要求されます。  
 **要求される権限:** `scriptblockplus.option.<optionid>`
 | 引数 | 説明 |
