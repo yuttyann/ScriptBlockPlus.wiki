@@ -63,7 +63,7 @@
 | **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[player]** |プレイヤーネーム|
 | **[filter]** |[フィルター](#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
-| **[selector]** |[セレクター](https://minecraft-ja.gamepedia.com/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)を参照|
+| **[selector]** |[セレクター](#セレクター)を参照|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ### スクリプトの実行
