@@ -13,4 +13,3 @@
   * [[JP] EndProcess Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-EndProcess-Tutorial)
   * [[JP] ScriptKey Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ScriptKey-Tutorial)
   * [[JP] ObjectMap Tutorial](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-ObjectMap-Tutorial)
-  * [[JP] Add New Language](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Add-new-language)
