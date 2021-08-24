@@ -7,7 +7,7 @@
 | **hit** |When a projectile hits a block.|
 
 ## ScriptBlockPlus Commands
-See the [Language File]() for command descriptions.
+See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/tree/master/src/main/resources/message) for command descriptions.
 <table>
 <tr><th>Command</th><th>Short</th><th>Description</th><th>Permission</th></tr>
 <tr><th>scriptblockplus</th><th>sbp</th><td>ScriptBlockPlus Commands</td><td>Argument dependent</td></tr>
