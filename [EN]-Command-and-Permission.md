@@ -32,7 +32,7 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 ## ScriptBlockPlus Arguments
 | Argument | Description |
 |:---:|:---|
-| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](#scriptkey).|
 | **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
