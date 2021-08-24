@@ -4,7 +4,7 @@ Running the script
 -----------
 
 ### Overview
-It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](), but basically it is executed based on the condition of the **ScriptKey**.    
+It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](#running-the-script), but basically it is executed based on the condition of the **ScriptKey**.    
 `(For example, if you want to execute a script that is set to "interact", you need to click on the target block.)`
 | ScriptKey | Description |
 |:---:|:---|
@@ -14,7 +14,7 @@ It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5B
 | **hit** |When a projectile hits a block.|
 
 ### Redstone
-This will only work if you have enabled the [setting to run script in Redstone](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#make-the-script-work-with-redstone).  
+This will only work if you have enabled the [setting to run script in Redstone](#make-the-script-work-with-redstone).  
 **Searches for players in the surrounding area based on the selector and filters that have been set.**  
 `(For example, if "@p" is set, it will search for the nearest player and execute the script on them.)`
 
@@ -55,15 +55,15 @@ Commands
 ### Arguments
 | Argument | Description |
 |:---:|:---|
-| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#overview).|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey).|
 | **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[player]** |Player name|
-| **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
-| **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
+| **[filter]** |See the list of [Filters](#filter).|
+| **[selector]** |See the list of [Selectors](#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ### Running the script
@@ -110,14 +110,14 @@ Tools
 | **/sbp tool** |Distribute the tools to the sender.|
 
 ### Block Selector
-**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L24)**  
+**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L24)**  
 
 ### Script Editor
-**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L33)**  
+**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L33)**  
 [If you want to paste a script into the selected area](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#paste-the-script-into-the-selected-area), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/lang/en.yml#L42)**  
+**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L42)**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | Description |
 |:---|:---|
 | **Enabled** |Searches for scripts within a `15m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
@@ -127,7 +127,7 @@ Config
 -----------
 
 ### SortScripts
-If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L33), the Options will be sorted in the order in which they are registered.  
+If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config/en.yml#L30), the Options will be sorted in the order in which they are registered.  
 **This is a useful feature that sorts the Options in the best possible order.**
 ```
 ------------------------------------
@@ -143,7 +143,7 @@ If you have enabled [`SortScripts`](https://github.com/yuttyann/ScriptBlockPlus/
 
 ### OptionPermission
 
-If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config.yml#L53) is enabled, [Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#other-permissions) will be required to execute the option.  
+If [`OptionPermission`](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/config/en.yml#L46) is enabled, [Permission](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#other-permissions) will be required to execute the option.  
 **Permission:** `scriptblockplus.option.<optionid>`
 | Argment | Description |
 |:---:|:---|
