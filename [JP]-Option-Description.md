@@ -1,50 +1,77 @@
-## オプション 一覧（ソート順）
+### プレースホルダ
+プレースホルダを指定することで、特定の値と置換することができます。  
+`(例えば"@player <player>(例)"を作成した場合は、"yuttyann44581(例)"という文字列が表示されます。)`  
 | プレースホルダ | 説明 |
 |:---:|:---:|
-| **&lt;player&gt;** | プレイヤー名 |
-| **&lt;world&gt;** | ワールド名 |
-| **PlaceholderAPI** | [プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPIが必要`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
+| **&lt;player&gt;** | `"プレイヤーの名前"`に置換します。 |
+| **&lt;world&gt;** | `"ワールドの名前"`に置換します。 |
+| **PlaceholderAPI** | [プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPI`](https://www.spigotmc.org/resources/placeholderapi.6245/)が必要** |
 
+### カラーコード
+`&`の後に色を指定することで、文字列に色を設定することができます。  
+**一部のオプションで利用可能な機能です。**  
+| カラーコード | 説明 |
+|:---:|:---:|
+| **&(color)** | [Wiki](https://wiki.ess3.net/mc/)を参照してください。 |
+| **&rc** | ランダムなカラーコードに置換します。 |
+
+### エスケープシーケンス
+エスケープ文字を指定することで、設定との衝突を回避することができます。  
+**一部のオプションで利用可能な機能です。**  
+| エスケープ | 説明 |
+|:---:|:---:|
+| **\b** | `" "`に置換します。 |
+| **\c** | `","`に置換します。 |
+| **\h** | `"-"`に置換します。 |
+| **\o** | `":"`に置換します。 |
+| **\p** | `"%"`に置換します。 |
+| **\s** | `"/"`に置換します。 |
+| **\l** | `"<"`に置換します。 |
+| **\g** | `">"`に置換します。 |
+| **\i** | `"["`に置換します。 |
+| **\j** | `"]"`に置換します。 |
+
+## オプション 一覧（ソート順）
 | 記号 | 説明 |
 |:---:|:---:|
-| **&lt; &gt;** |必須な項目|
-| **[ ]** |必須ではない項目|
-| **{ }** |`true` or `false`|
+| **&lt; &gt;** | 必ず記述が必要です。 |
+| **[ ]** | 必要な場合のみ記述してください。 |
+| **{ }** | `true` または `false` |
 
 | ID | 構文 | 説明 |
 |:---:|:---|:---|
-|**scriptaction** |@scriptaction:&lt;アクション&gt;<br />`,`で区切ると複数可能 |指定した条件と一致する場合有効です。<br />`shift` シフト<br />`left` 左クリック<br />`right` 右クリック |
-|**blocktype** |@blocktype:&lt;ブロックID&gt;<br />`,`で区切ると複数可能 |指定したブロックと一致する場合有効です。<br />ブロックIDは`Material`を参照してください。 |
-|**group** |@group:[ワールド/]<br />&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
-|**permission** |@perm:[ワールド/]<br />&lt;権限&gt; |指定した権限と一致する場合有効です。<br />**`パーミッション系のプラグインが必要`** |
-|**discordrole** |@drole:&lt;ロールID&gt; |指定したロールと一致する場合有効です。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
-|**discordchannel** |@dchannel:&lt;チャンネルID&gt; |指定したボイスチャンネルと一致する場合有効です。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
-|**calculation** |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />`%value1%` 値1<br />`%value2%` 値2<br />`%operator%` 演算子<br />[`Calculation解説`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説)を参照 |
-|**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は **`座標`** のみです。 |
-|**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />指定した秒数間は再度実行不可です。<br />保存形式は [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`UUID`、**`座標`** です。 |
-|**delay** |@delay:&lt;1/20秒&gt;[/**{待機}**] |スクリプトを遅延させて実行します。<br />**待機**が`True`の場合は、<br />遅延が終了するまで実行することは出来ません。 |
-|**itemhand** |@hand:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を持っている場合有効です。<br />※アイテムは消費しません。|
-|**itemcost** |$item:&lt;アイテムID&gt;<br />[:ダメージ値] &lt;個数&gt; [名前][:概要欄] |指定した物を所持している場合有効です。<br />※アイテムを消費します。|
-|**moneycost** |$cost:&lt;値段&gt; |所持金が値段を上回っている場合有効です。<br />※お金を消費します。<br />**`経済系のプラグインが必要`** |
-|**groupadd** |@groupADD:[ワールド/]&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**groupremove** |@groupREMOVE:[ワールド/]&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**permadd** |@permADD:[ワールド/]&lt;権限&gt; |プレイヤーに権限を追加します。<br />**`パーミッション系のプラグインが必要`** |
-|**permremove** |@permREMOVE:[ワールド/]&lt;権限&gt; |プレイヤーの権限を削除します。<br />**`パーミッション系のプラグインが必要`** |
-|**discordroleadd** |@droleADD:&lt;ロールID&gt;<br />`,`で区切ると複数可能 |プレイヤーにロールを追加します。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
-|**discordroleremove** |@droleREMOVE:&lt;ロールID&gt;<br />`,`で区切ると複数可能 |プレイヤーのロールを削除します。<br />**`ID`** には数値を指定してください。<br />**`DiscordSRVが必要`** |
-|**say** |@say &lt;メッセージ&gt; |プレイヤーに`Say`コマンドを実行させます。 |
-|**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**sound** |@sound:&lt;サウンドID&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/**{全員に送信}**] |スクリプトの座標からサウンドを再生します。 |
-|**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待機-消滅] |プレイヤー画面にタイトルを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**actionbar** |@actionbar:&lt;メッセージ&gt;[/秒数] |プレイヤーにアクションバーを表示します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypassop** |@bypass [/]&lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypassperm** |@bypassPERM:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/権限&gt; |一時的に権限を与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**bypassgroup** |@bypassGROUP:[/]&lt;コマンド&gt;<br />[/ワールド]&lt;/グループ&gt; |一時的にグループを与えてコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**command** |@command [/]&lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
-|**console** |@console [/]&lt;コマンド&gt; |コンソールからコマンドを実行します。<br />`&rc`ランダムカラー、`&`[カラーコード](https://wiki.ess3.net/mc/) |
+|**scriptaction** |@scriptaction:&lt;アクション&gt; |指定したアクションと一致する場合有効です。<br />`shift`シフト、`left`左クリック、`right`右クリック<br />**`,`で区切る事で複数指定可能** |
+|**blocktype** |@blocktype:&lt;ブロック&gt; |指定したブロックと一致する場合有効です。<br />**`,`で区切る事で複数指定可能** |
+|**group** |@group:[ワールド/]&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**permission** |@perm:[ワールド/]&lt;権限&gt; |指定した権限と一致する場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**discordrole** |@drole:&lt;ロール&gt; |指定したロールと一致する場合有効です。<br />`ロール`には数値を指定してください。<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
+|**discordchannel** |@dchannel:&lt;チャンネル&gt; |指定したボイスチャンネルと一致する場合有効です。<br />`チャンネル`には数値を指定してください。<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
+|[**calculation**](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説) |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />クールダウン中は、スクリプトを実行出来ません。<br />保存内容は[`スクリプトキー`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`座標`です。 |
+|**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />クールダウン中は、スクリプトを実行出来ません。<br />保存内容は[`スクリプトキー`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`座標`、`UUID`です。 |
+|**delay** |@delay:&lt;1/20秒&gt;[/**{待機}**] |スクリプトを遅延させて実行します。<br />`待機`が`false`の場合は、連続実行が可能です。 |
+|**itemhand** |@hand:&lt;アイテム&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] [概要] |指定した物を持っている場合有効です。<br />**※アイテムは消費しません。**<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**itemcost** |$item:&lt;アイテム&gt;<br />[:ダメージ値] &lt;個数&gt; [名前] [概要] |指定した物を所持している場合有効です。<br />**※アイテムを消費します。**<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**moneycost** |$cost:&lt;値段&gt; |所持金が`値段`を上回っている場合有効です。<br />**※お金を消費します。**<br />**`経済系のプラグイン`が必要** |
+|**groupadd** |@groupADD:[ワールド/]&lt;グループ&gt; |プレイヤーにグループを追加します。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**groupremove** |@groupREMOVE:[ワールド/]&lt;グループ&gt; |プレイヤーのグループを削除します。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**permadd** |@permADD:[ワールド/]&lt;権限&gt; |プレイヤーに権限を追加します。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**permremove** |@permREMOVE:[ワールド/]&lt;権限&gt; |プレイヤーの権限を削除します。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**discordroleadd** |@droleADD:&lt;ロール&gt; |プレイヤーにロールを追加します。<br />`ロール`には数値を指定してください。<br />**`,`で区切る事で複数指定可能**<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
+|**discordroleremove** |@droleREMOVE:&lt;ロール&gt; |プレイヤーのロールを削除します。<br />`ロール`には数値を指定してください。<br />**`,`で区切る事で複数指定可能**<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
+|**say** |@say &lt;メッセージ&gt; |プレイヤーから`/say`コマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**server** |@server &lt;メッセージ&gt; |サーバー全体にメッセージを送信します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**toplayer** |@player &lt;メッセージ&gt; |プレイヤーにメッセージを送信します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**sound** |@sound:&lt;サウンド&gt;<br />-&lt;音量&gt;-&lt;高さ&gt;[-遅延]<br />[/**{全員に送信}**] |スクリプトの座標からサウンドを再生します。 |
+|**title** |@title:&lt;メイン&gt;[/サブ]<br />[/表示-待機-消滅] |プレイヤーにタイトルを表示します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**actionbar** |@actionbar:&lt;メッセージ&gt;[/秒数] |プレイヤーにアクションバーを表示します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**bypassop** |@bypass &lt;コマンド&gt; |一時的にOPを与えてコマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**bypassperm** |@bypassPERM:[ワールド/]<br />&lt;権限&gt; &lt;コマンド&gt; |一時的に権限を与えてコマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**bypassgroup** |@bypassGROUP:[ワールド/]<br />&lt;グループ&gt; &lt;コマンド&gt; |一時的にグループを与えてコマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能**<br />**`権限系のプラグイン`が必要** |
+|**command** |@command &lt;コマンド&gt; |プレイヤーからコマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|**console** |@console &lt;コマンド&gt; |コンソールからコマンドを実行します。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
 |**execute** |@execute:&lt;[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
-|**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすと設定を **`削除`** します。 |
+|**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすとスクリプトを`削除`します。 |
 
 ## Calculation 解説
 | 関係演算子 | 例 | 説明 |
@@ -61,7 +88,7 @@
 |**数値** |小数点も使用可能 |
 |**文字列** |演算子"=="、"!="のみ使用可能です。 |
 |**プレースホルダ(Default)** | <a href="#place-d">下記を参照</a> |
-|**プレースホルダ(PlaceholderAPI)** |[プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPIが必要`](https://www.spigotmc.org/resources/placeholderapi.6245/)** |
+|**プレースホルダ(PlaceholderAPI)** |[プレースホルダ一覧](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)<br />**[`PlaceholderAPI`](https://www.spigotmc.org/resources/placeholderapi.6245/)が必要** |
 
 <br />
 <details open>
@@ -106,10 +133,10 @@
 |**%player_remaining_air%** | 現在の酸素量 |
 |**%player_saturation%** | 空腹度 |
 |**%player_sleep_ticks%** | 睡眠時間 |
-|**%player_ticks_lived%** | エンティティの年齢(Tick) |
-|**%player_seconds_lived%** | エンティティの年齢(秒) |
-|**%player_minutes_lived%** | エンティティの年齢(分) |
+|**%player_ticks_lived%** | エンティティの年齢 |
+|**%player_seconds_lived%** | エンティティの年齢 |
+|**%player_minutes_lived%** | エンティティの年齢 |
 |**%player_total_exp%** | 死亡画面に表示されるスコア |
 |**%player_walk_speed%** | 歩行速度 |
-|**%vault_eco_balance%** | 所持金 **`経済系のプラグインが必要`** |
+|**%vault_eco_balance%** | 所持金 **`経済系のプラグイン`が必要** |
 </details>
