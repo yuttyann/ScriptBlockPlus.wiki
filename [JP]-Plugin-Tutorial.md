@@ -102,7 +102,7 @@
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
 | コマンド | 説明 |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |スクリプトが動力で動作するか設定します。|
+| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]** |スクリプトが動力で動作するか設定します。|
 
 ### 選択した範囲内にスクリプトをペースト
 最初に、任意のブロックを対象に`Script Editor`を使用してコピーを行ってください。  
