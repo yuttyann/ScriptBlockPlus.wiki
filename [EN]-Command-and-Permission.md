@@ -32,15 +32,16 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 ## ScriptBlockPlus Arguments
 | Argument | Description |
 |:---:|:---|
-| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](#scriptkey).|
-| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKey](#scriptkey).|
+| **&lt;options&gt;** |See the list of [Option](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[player]** |Player name|
-| **[filter]** |See the list of [Filters](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
-| **[selector]** |See the list of [Selectors](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
+| **[repeat]** |See the list of [Repeat](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#repeat).|
+| **[filter]** |See the list of [Filter](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
+| **[selector]** |See the list of [Selector](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ## Other Permissions
