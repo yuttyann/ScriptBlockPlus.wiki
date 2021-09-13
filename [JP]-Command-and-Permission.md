@@ -10,28 +10,24 @@
 | コマンド名 | 短縮形 | 説明 | パーミッション |
 |:---|:---|:---|:---|
 | scriptblockplus | sbp | ScriptBlockPlusのコマンド | 引数依存 |
+
 コマンドの説明文は[メッセージファイル](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml)をご覧ください。
+
 | 引数名 | パーミッション | デフォルト |
 |:---|:---|:---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-<table>
-<tr><th>引数名</th><th>パーミッション</th><th>デフォルト</th></tr>
-<tr><td>tool</td><td>scriptblockplus.command.tool</td><td>OP</td></tr>
-<tr><td>reload</td><td>scriptblockplus.command.reload</td><td>OP</td></tr>
-<tr><td>backup</td><td>scriptblockplus.command.backup</td><td>OP</td></tr>
-<tr><td>checkver</td><td>scriptblockplus.command.checkver</td><td>OP</td></tr>
-<tr><td>datamigr</td><td>scriptblockplus.command.datamigr</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; create &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; add &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>selector paste [pasteonair] [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
-<tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
-</table>
+| tool | scriptblockplus.command.tool | OP |
+| reload | scriptblockplus.command.reload | OP |
+| backup | scriptblockplus.command.backup | OP |
+| checkver | scriptblockplus.command.checkver | OP |
+| datamigr | scriptblockplus.command.datamigr | OP |
+| &lt;scriptkey&gt; create &lt;options&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; add &lt;options&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; remove | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; view | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector] | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| selector paste [pasteonair] [overwrite] | scriptblockplus.command.selector | OP |
+| selector remove | scriptblockplus.command.selector | OP |
 
 ## ScriptBlockPlus コマンドの引数
 | 引数名 | 説明 |
