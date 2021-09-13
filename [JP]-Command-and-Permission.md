@@ -24,7 +24,7 @@
 <tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>selector paste [pasteonair] [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
