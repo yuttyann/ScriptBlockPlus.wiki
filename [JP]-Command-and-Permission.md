@@ -39,8 +39,9 @@
 | **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
 | **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[player]** |プレイヤーネーム|
-| **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC)の詳細を参照|
-| **[selector]** |[セレクター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC)の一覧を参照|
+| **[repeat]** |[リピート](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#リピート)を参照|
+| **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#フィルター)を参照|
+| **[selector]** |[セレクター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#セレクター)を参照|
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ## その他のパーミッション
