@@ -45,14 +45,13 @@
 | **[overwrite]** |スクリプトを上書きするのかどうか(true / false)|
 
 ## その他のパーミッション
-<table>
-<tr><th>説明</th><th>パーミッション</th><th>デフォルト</th></tr>
-<tr><td>オプションの全ての権限</td><td>scriptblockplus.option.*</td><td>OP</td></tr>
-<tr><td>コマンドの全ての権限</td><td>scriptblockplus.command.*</td><td>OP</td></tr>
-<tr><td>ツールの全ての権限</td><td>scriptblockplus.tool.*</td><td>OP</td></tr>
-<tr><td>スクリプトの実行権限</td><td>scriptblockplus.&lt;scripttype&gt;.use</td><td>All</td></tr>
-<tr><td>範囲選択ツールの使用権限</td><td>scriptblockplus.tool.blockselector</td><td>OP</td></tr>
-<tr><td>編集ツールの使用権限</td><td>scriptblockplus.tool.scripteditor</td><td>OP</td></tr>
-<tr><td>検索ツールの使用権限</td><td>scriptblockplus.tool.scriptviewer</td><td>OP</td></tr>
-<tr><td>オプションの実行権限</td><td>scriptblockplus.option.&lt;optionid&gt;</td><td>OP / false(config.yml)</td></tr>
-</table>
+| 説明 | パーミッション | デフォルト |
+|:---|:---|:---|
+| オプションの全ての権限 | scriptblockplus.option.* | OP |
+| コマンドの全ての権限 | scriptblockplus.command.* | OP |
+| ツールの全ての権限 | scriptblockplus.tool.* | OP |
+| スクリプトの実行権限 | scriptblockplus.&lt;scripttype&gt;.use | All |
+| 範囲選択ツールの使用権限 | scriptblockplus.tool.blockselector | OP |
+| 編集ツールの使用権限 | scriptblockplus.tool.scripteditor | OP |
+| 検索ツールの使用権限 | scriptblockplus.tool.scriptviewer | OP |
+| オプションの実行権限 | scriptblockplus.option.&lt;optionid&gt; | OP / false(config.yml) |
