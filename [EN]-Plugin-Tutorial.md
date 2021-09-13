@@ -13,8 +13,8 @@ It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5B
 | **walk** |When you walked on the block.|
 | **hit** |When a projectile hits a block.|
 
-### Redstone
-This will only work if you have enabled the [setting to run script in Redstone](#make-the-script-work-with-redstone).  
+### Run script in redstone
+This will only work if you have enabled the [setting to run script in redstone](#make-the-script-work-with-redstone).  
 **Searches for players in the surrounding area based on the selector and filters that have been set.**  
 `(For example, if "@p" is set, it will search for the nearest player and execute the script on them.)`
 
@@ -82,7 +82,7 @@ You can specify multiple Options by enclosing them in parentheses `[...]`.
 | **/sbp &lt;scriptkey&gt; remove** |Remove the script from the block.<br>`Delete all settings, including cool time, etc.`|
 | **/sbp &lt;scriptkey&gt; view** |View the script for the block.|
 
-### Make the script work with Redstone
+### Make the script work with redstone
 After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
