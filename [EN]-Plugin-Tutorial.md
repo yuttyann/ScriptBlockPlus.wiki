@@ -34,6 +34,21 @@ Selector
 ### Description
 [See this site for more information.](https://minecraft.gamepedia.com/Commands#Target_selectors)
 
+Repeat
+-----------
+
+| Argment | Description |
+|:---|:---|
+| **tick=`tick`** |Sets the interval for repeats.<br>`tick` should be an **Integer**|
+| **delay=`tick`** |Sets the time to start repeating.<br>`tick` should be an **Integer**|
+| **limit=`number`** |Limit the number of executions.<br>`number` should be an **Integer**|
+
+### Description
+You can use repeat to run the script repeatedly.  
+Basically, it is written in the form of `repeat{argument=value}`.  
+It is also possible to specify more than one repeat by writing `repeat{argument=value,argument=value}`.  
+`(For example, if "repeat{tick=20} @p" is set, the script will be executed every second for the nearest player.)`
+
 Filter
 -----------
 
@@ -55,15 +70,16 @@ Commands
 ### Arguments
 | Argument | Description |
 |:---:|:---|
-| **&lt;scriptkey&gt;** |See the list of [ScriptKeys](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey).|
-| **&lt;options&gt;** |See the list of [Options](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
+| **&lt;scriptkey&gt;** |See the list of [ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey).|
+| **&lt;options&gt;** |See the list of [Option](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
 | **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[player]** |Player name|
-| **[filter]** |See the list of [Filters](#filter).|
-| **[selector]** |See the list of [Selectors](#selector).|
+| **[repeat]** |See the list of [Repeat](#repeat).|
+| **[filter]** |See the list of [Filter](#filter).|
+| **[selector]** |See the list of [Selector](#selector).|
 | **[overwrite]** |Whether to overwrite the existing script(true / false).|
 
 ### Running the script
@@ -86,7 +102,7 @@ You can specify multiple Options by enclosing them in parentheses `[...]`.
 After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]** |Set if the script works with Redstone.|
+| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]** |Set if the script works with Redstone.|
 
 ### Paste the script into the selected area
 First, use the `Script Editor` to copy the Script for any block.  
