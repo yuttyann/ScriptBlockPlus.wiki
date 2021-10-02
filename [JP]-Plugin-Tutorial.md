@@ -74,9 +74,9 @@
 | **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)を参照|
 | **&lt;world&gt;** |ワールドの名前|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X座標、Y座標、Z座標|
-| **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
 | **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[player]** |プレイヤーネーム|
+| **[nametag]** |ネームタグ|
 | **[repeat]** |[リピート](#リピート)を参照|
 | **[filter]** |[フィルター](#フィルター)を参照|
 | **[selector]** |[セレクター](#セレクター)を参照|
@@ -98,11 +98,19 @@
 | **/sbp &lt;scriptkey&gt; remove** | スクリプトを削除します。<br>`クールタイム等を含めた全ての設定を削除します。`|
 | **/sbp &lt;scriptkey&gt; view** | スクリプトの設定を表示します。|
 
-### スクリプトをレッドストーンの動力で動作するようにする
+### スクリプトにネームタグを設定する
 コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
+```/sbp <scriptkey> nametag```を保存した場合は、設定を削除します。  
 | コマンド | 説明 |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]** |スクリプトが動力で動作するか設定します。|
+| **/sbp &lt;scriptkey&gt; nametag [nametag]** |スクリプトにネームタグ(検索用)を設定します。|
+
+### スクリプトをレッドストーンの動力で実行できるようにする
+コマンドを実行した後に任意のブロックを対象に`右クリック`を行ってください。  
+```/sbp <scriptkey> redstone```を保存した場合は、設定を削除します。  
+| コマンド | 説明 |
+|:---|:---|
+| **/sbp &lt;scriptkey&gt; redstone [repeat] [filter] [selector]** |スクリプトが動力で動作するか設定します。|
 
 ### 選択した範囲内にスクリプトをペースト
 最初に、任意のブロックを対象に`Script Editor`を使用してコピーを行ってください。  
@@ -125,19 +133,49 @@
 |:---|:---|
 | **/sbp tool** |実行者に補助ツールを配布します。|
 
-### Block Selector
-**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L23)です。**  
-
 ### Script Editor
-**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L32)です。**  
+**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L60)です。**  
 [選択した範囲内にスクリプトをペースト](#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
 
 ### Script Viewer
-**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L41)です。**  
+**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L69)です。**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | 説明 |
 |:---|:---|
 | **存在する場合** |プレイヤーを中心とした周囲`15m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
 | **存在しない場合** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
+
+### Script Manager
+**[スクリプトを管理するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L76)です。**  
+**== テキスト入力ウィンドウの説明 ==**  
+左のアイテムでテキストのリセットを、右のアイテムで入力を終了することができます。  
+また、編集元のテキストが金床で編集可能な文字数の上限を越えていた場合は、警告が表示されます。  
+
+**== 検索ウィンドウの説明 ==**  
+| アイテム名（デフォルト） | 説明 |
+|:---|:---|
+| **時間** | テキスト入力ウィンドウを開きます。<br>検索ワード`yyyy/MM/dd` `yyyy/MM/dd~yyyy/MM/dd`<br>（例）`2021/10/01`で、指定した日付のスクリプトを検索します。<br>（例）`2021/10/01~2021/10/31`で、指定した日付間のスクリプトを検索します。 |
+| **座標** | テキスト入力ウィンドウを開きます。<br>検索ワード`world` `world:...` `x,y,z` `x,y,z~x,y,z`<br>（例）`world`で、指定したワールド名のスクリプトを検索します。<br>（例）`world:(座標)`で、指定したワールドと座標のスクリプトを検索します。<br>（例）`10,10,10`で、指定した座標のスクリプトを検索します。<br>（例）`10,10,10~20,20,20`で、指定した座標間のスクリプトを検索します。 |
+| **ネームタグ** | テキスト入力ウィンドウを開きます。<br>検索ワード`NameTag`<br>（例）`Example`で、指定したネームタグのスクリプトを検索します。 |
+| **スクリプトキー** | 検索を行う[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission#scriptkey)を切り替えます。 |
+| **次のページ** | 検索したスクリプトのページを切り替えます。 |
+| **前のページ** | 検索したスクリプトのページを切り替えます。 |
+| **スクリプト** | 設定ウィンドウを開きます。 |
+
+**== 設定ウィンドウの説明 ==**  
+| アイテム名（デフォルト） | 説明 |
+|:---|:---|
+| **ターゲットセレクターの編集** | テキスト入力ウィンドウを開きます。 |
+| **スクリプトの編集** | テキスト入力ウィンドウを開きます。<br>左クリックで編集対象の変更、右クリックでスクリプトの編集を行います。 |
+| **ネームタグの編集** | テキスト入力ウィンドウを開きます。 |
+| **移動** | スクリプトの座標にテレポートします。 |
+| **実行** | スクリプトを実行します。 |
+| **表示** | スクリプトの情報を表示します。<br>クリックで情報を更新します。 |
+| **コピー** | スクリプトをコピーします。<br>再度クリックを行うことで、コピーをキャンセルします。 |
+| **ペースト** | スクリプトをペーストします。 |
+
+
+### Block Selector
+**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L82)です。**  
 
 コンフィグ
 -----------
