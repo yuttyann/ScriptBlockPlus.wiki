@@ -134,18 +134,18 @@
 | **/sbp tool** |実行者に補助ツールを配布します。|
 
 ### Script Editor
-**[スクリプトの編集を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L60)です。**  
+**[このツールは、スクリプトの編集をサポートします。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L60)**  
 [選択した範囲内にスクリプトをペースト](#%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E7%AF%84%E5%9B%B2%E5%86%85%E3%81%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)したい場合は、`Script Editor`でコピーを行ってから実行してください。
 
 ### Script Viewer
-**[周囲のスクリプトを検索するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L69)です。**  
+**[このツールは、スクリプトのチェックをサポートします。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L69)**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | 説明 |
 |:---|:---|
 | **存在する場合** |プレイヤーを中心とした周囲`15m`以内のスクリプトを検索します。<br>`空気ブロック`は`青`、`それ以外のブロック`は`緑`に発光して表示されます。<br>**発光していないブロックを検索して表示するため、負荷はそれほど掛かりません。**|
 | **存在しない場合** |プレイヤーを中心とした周囲`10m`以内のスクリプトを検索します。<br>`空気ブロック`は`水色`、`それ以外のブロック`は`黄緑`のパーティクルが発生します。<br>**0.5秒毎に、大量のパーティクルを送信しているためそれなりに負荷が掛かります。**|
 
 ### Script Manager
-**[スクリプトを管理するツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L76)です。**  
+**[このツールは、スクリプトの管理をサポートします。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L76)**  
 **== テキスト入力ウィンドウの説明 ==**  
 左のアイテムでテキストのリセットを、右のアイテムで入力を終了することができます。  
 また、編集元のテキストが金床で編集可能な文字数の上限を越えていた場合は、警告が表示されます。  
@@ -175,7 +175,7 @@
 
 
 ### Block Selector
-**[範囲選択を行うツール](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L82)です。**  
+**[このツールは、範囲選択をサポートします。](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L82)**  
 
 コンフィグ
 -----------
