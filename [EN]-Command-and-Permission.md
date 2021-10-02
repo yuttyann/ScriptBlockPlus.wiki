@@ -23,8 +23,9 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 <tr><td>&lt;scriptkey&gt; add &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; remove</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; view</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; nametag [nametag]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
+<tr><td>&lt;scriptkey&gt; redstone [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
-<tr><td>&lt;scriptkey&gt; redstone &lt;needs&gt; [filter] [selector]</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>selector paste [pasteonair] [overwrite]</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 <tr><td>selector remove</td><td>scriptblockplus.command.selector</td><td>OP</td></tr>
 </table>
@@ -36,9 +37,9 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 | **&lt;options&gt;** |See the list of [Option](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
-| **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[player]** |Player name|
+| **[nametag]** |Name tag|
 | **[repeat]** |See the list of [Repeat](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#repeat).|
 | **[filter]** |See the list of [Filter](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#filter).|
 | **[selector]** |See the list of [Selector](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#selector).|
@@ -51,8 +52,9 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 <tr><td>All permissions for commands.</td><td>scriptblockplus.command.*</td><td>OP</td></tr>
 <tr><td>All permissions for tools.</td><td>scriptblockplus.tool.*</td><td>OP</td></tr>
 <tr><td>Script execution permission.</td><td>scriptblockplus.&lt;scripttype&gt;.use</td><td>All</td></tr>
-<tr><td>Permission to use the range selection tool.</td><td>scriptblockplus.tool.blockselector</td><td>OP</td></tr>
-<tr><td>Permission to use the edit tool.</td><td>scriptblockplus.tool.scripteditor</td><td>OP</td></tr>
-<tr><td>Permission to use the search tool.</td><td>scriptblockplus.tool.scriptviewer</td><td>OP</td></tr>
+<tr><td>Permission to use the ScriptEditor.</td><td>scriptblockplus.tool.scripteditor</td><td>OP</td></tr>
+<tr><td>Permission to use the ScriptViewer.</td><td>scriptblockplus.tool.scriptviewer</td><td>OP</td></tr>
+<tr><td>Permission to use the ScriptManager.</td><td>scriptblockplus.tool.scriptmanager</td><td>OP</td></tr>
+<tr><td>Permission to use the BlockSelector.</td><td>scriptblockplus.tool.blockselector</td><td>OP</td></tr>
 <tr><td>Permission to use the option.</td><td>scriptblockplus.option.&lt;optionid&gt;</td><td>OP / false(config.yml)</td></tr>
 </table>
