@@ -102,7 +102,7 @@ You can specify multiple Options by enclosing them in parentheses `[...]`.
 After executing the command, `Right Click` on any block.
 | Command | Description |
 |:---|:---|
-| **/sbp &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector]** |Set if the script works with Redstone.|
+| **/sbp &lt;scriptkey&gt; redstone [repeat] [filter] [selector]** |Set if the script works with Redstone.|
 
 ### Paste the script into the selected area
 First, use the `Script Editor` to copy the Script for any block.  
