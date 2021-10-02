@@ -4,7 +4,7 @@ Running the script
 -----------
 
 ### Overview
-It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](#running-the-script), but basically it is executed based on the condition of the **ScriptKey**.    
+It can be executed by [API](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-API-Tutorial) or [Command](#running-the-script), but basically it is executed based on the condition of the **ScriptKey**.  
 `(For example, if you want to execute a script that is set to "interact", you need to click on the target block.)`
 | ScriptKey | Description |
 |:---:|:---|
@@ -74,9 +74,9 @@ Commands
 | **&lt;options&gt;** |See the list of [Option](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Option-Description).|
 | **&lt;world&gt;** |World name|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X, Y, Z coordinates.|
-| **&lt;needs&gt;** |Whether or not the script will work in Redstone(true / false).|
 | **[pasteonair]** |Whether to paste the script on the air block(true / false).|
 | **[player]** |Player name|
+| **[nametag]** |Name tag|
 | **[repeat]** |See the list of [Repeat](#repeat).|
 | **[filter]** |See the list of [Filter](#filter).|
 | **[selector]** |See the list of [Selector](#selector).|
@@ -125,19 +125,48 @@ Tools
 |:---|:---|
 | **/sbp tool** |Distribute the tools to the sender.|
 
-### Block Selector
-**[This tool is used to select a range.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L24)**  
-
 ### Script Editor
-**[A tool for editing script.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L33)**  
+**[This tool supports script editing.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L61)**  
 [If you want to paste a script into the selected area](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Plugin-Tutorial#paste-the-script-into-the-selected-area), copy the script in `Script Editor` and then execute the command.
 
 ### Script Viewer
-**[This is a tool to search for scripts in the surrounding area.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L42)**  
+**[This tool supports script checking.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L70)**  
 | [NMS](https://sodocumentation.net/bukkit/topic/9576/nms) | Description |
 |:---|:---|
 | **Enabled** |Searches for scripts within a `15m` radius around the player.<br>Air blocks are shown in blue, other blocks in green.<br>**Since it searches and displays blocks that are not emitting light, the load is not very high.**|
 | **Disabled** |Searches for scripts within a `10m` radius around the player.<br>Air blocks are shown in light blue, and other blocks in yellow-green.<br>**Every 0.5 seconds, a large number of particles are being sent, so the load is considerable.**|
+
+### Script Manager
+**[This tool supports script management.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/ja.yml#L77)**  
+**== Description of the text input window ==**  
+You can use the left item to reset the text, and the right item to end the input.  
+Also, if the text you're editing exceeds the maximum number of editable characters in the anvil, a warning will be displayed.  
+
+**== Description of the search window ==**  
+| Item name (default) | Description |
+|:---|:---|
+| **Time** | Open the text input window.<br>Search words`yyyy/MM/dd` `yyyy/MM/dd~yyyy/MM/dd`<br>(Example)`2021/10/01`, search for scripts with the specified date.<br>(Example)`2021/10/01~2021/10/31`, searches for scripts between the specified dates. |
+| **Coords** | Open the text input window.<br>Search words`world` `world:...` `x,y,z` `x,y,z~x,y,z`<br>(Example)`world`, searches for scripts with the specified world name.<br>(Example)`world:(coords)`, searches for scripts in the specified world and coords.<br>(Example)`10,10,10`, searches the script for the specified coords.<br>(Example)`10,10,10~20,20,20`, searches for scripts between the specified coords. |
+| **NameTag** | Open the text input window.<br>Search word`NameTag`<br>(Example)`Example`, searches for scripts with the specified name tag. |
+| **ScriptKey** | Switches the [ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey) for searching. |
+| **Next page** | Switches the page for the searched script. |
+| **Prev page** | Switches the page for the searched script. |
+| **Script** | Open the Settings window. |
+
+**== Description of the Settings window ==**  
+| Item name (default) | Description |
+|:---|:---|
+| **Edit target selector** | Open the text input window. |
+| **Edit script** | Open the text input window.<br>Left-click to change the editing target, and right-click to edit the script. |
+| **Edit nametag** | Open the text input window. |
+| **Teleport** | Teleports to the script's coords. |
+| **Execute** | Execute the script. |
+| **View** | Displays information about the script.<br>Click to update the information. |
+| **Copy** | Copy the script.<br>Click again to cancel the copy. |
+| **Paste** | Paste the script. |
+
+### Block Selector
+**[This tool supports range selection.](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/resources/message/en.yml#L83)**  
 
 Config
 -----------
