@@ -24,8 +24,9 @@
 | &lt;scriptkey&gt; add &lt;options&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
 | &lt;scriptkey&gt; remove | scriptblockplus.command.&lt;scriptkey&gt; | OP |
 | &lt;scriptkey&gt; view | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; nametag [nametag] | scriptblockplus.command.&lt;scriptkey&gt; | OP |
+| &lt;scriptkey&gt; redstone [repeat] [filter] [selector] | scriptblockplus.command.&lt;scriptkey&gt; | OP |
 | &lt;scriptkey&gt; run [player] &lt;world&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
-| &lt;scriptkey&gt; redstone &lt;needs&gt; [repeat] [filter] [selector] | scriptblockplus.command.&lt;scriptkey&gt; | OP |
 | selector paste [pasteonair] [overwrite] | scriptblockplus.command.selector | OP |
 | selector remove | scriptblockplus.command.selector | OP |
 
@@ -36,9 +37,9 @@
 | **&lt;options&gt;** |[オプション](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)の一覧を参照|
 | **&lt;world&gt;** |ワールドの名前|
 | **&lt;x&gt; &lt;y&gt; &lt;z&gt;** |X座標、Y座標、Z座標|
-| **&lt;needs&gt;** |レッドストーンの動力で動作するのかどうか(true / false)|
 | **[pasteonair]** |空気ブロックにペーストするのかどうか(true / false)|
 | **[player]** |プレイヤーネーム|
+| **[nametag]** |ネームタグ|
 | **[repeat]** |[リピート](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#リピート)を参照|
 | **[filter]** |[フィルター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#フィルター)を参照|
 | **[selector]** |[セレクター](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Plugin-Tutorial#セレクター)を参照|
@@ -51,7 +52,8 @@
 | コマンドの全ての権限 | scriptblockplus.command.* | OP |
 | ツールの全ての権限 | scriptblockplus.tool.* | OP |
 | スクリプトの実行権限 | scriptblockplus.&lt;scripttype&gt;.use | All |
-| 範囲選択ツールの使用権限 | scriptblockplus.tool.blockselector | OP |
 | 編集ツールの使用権限 | scriptblockplus.tool.scripteditor | OP |
 | 検索ツールの使用権限 | scriptblockplus.tool.scriptviewer | OP |
+| 管理ツールの使用権限 | scriptblockplus.tool.scriptmanager | OP |
+| 範囲選択ツールの使用権限 | scriptblockplus.tool.blockselector | OP |
 | オプションの実行権限 | scriptblockplus.option.&lt;optionid&gt; | OP / false(config.yml) |
