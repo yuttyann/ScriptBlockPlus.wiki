@@ -145,9 +145,10 @@ Also, if the text you're editing exceeds the maximum number of editable characte
 **== Description of the search window ==**  
 | Item name (default) | Description |
 |:---|:---|
-| **Time** | Open the text input window.<br>Search words`yyyy/MM/dd` `yyyy/MM/dd~yyyy/MM/dd`<br>(Example)`2021/10/01`, search for scripts with the specified date.<br>(Example)`2021/10/01~2021/10/31`, searches for scripts between the specified dates. |
-| **Coords** | Open the text input window.<br>Search words`world` `world:...` `x,y,z` `x,y,z~x,y,z`<br>(Example)`world`, searches for scripts with the specified world name.<br>(Example)`world:(coords)`, searches for scripts in the specified world and coords.<br>(Example)`10,10,10`, searches the script for the specified coords.<br>(Example)`10,10,10~20,20,20`, searches for scripts between the specified coords. |
-| **NameTag** | Open the text input window.<br>Search word`NameTag`<br>(Example)`Example`, searches for scripts with the specified name tag. |
+| **Specify script** | Open the text input window.<br>Search word`Script`<br>(Example)`@player HelloWorld`, searches for scripts with the specified script. |
+| **Specify time** | Open the text input window.<br>Search words`yyyy/MM/dd` `yyyy/MM/dd~yyyy/MM/dd`<br>(Example)`2021/10/01`, search for scripts with the specified date.<br>(Example)`2021/10/01~2021/10/31`, searches for scripts between the specified dates. |
+| **Specify coords** | Open the text input window.<br>Search words`world` `world:...` `x,y,z` `x,y,z~x,y,z`<br>(Example)`world`, searches for scripts with the specified world name.<br>(Example)`world:(coords)`, searches for scripts in the specified world and coords.<br>(Example)`10,10,10`, searches the script for the specified coords.<br>(Example)`10,10,10~20,20,20`, searches for scripts between the specified coords. |
+| **Specify nametag** | Open the text input window.<br>Search word`NameTag`<br>(Example)`Example`, searches for scripts with the specified name tag. |
 | **ScriptKey** | Switches the [ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey) for searching. |
 | **Next page** | Switches the page for the searched script. |
 | **Prev page** | Switches the page for the searched script. |
@@ -161,7 +162,7 @@ Also, if the text you're editing exceeds the maximum number of editable characte
 | **Edit nametag** | Open the text input window. |
 | **Teleport** | Teleports to the script's coords. |
 | **Execute** | Execute the script. |
-| **View** | Displays information about the script.<br>Click to update the information. |
+| **Information** | Displays information about the script.<br>Click to update the information. |
 | **Copy** | Copy the script.<br>Click again to cancel the copy. |
 | **Paste** | Paste the script. |
 
