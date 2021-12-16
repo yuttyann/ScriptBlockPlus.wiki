@@ -59,7 +59,8 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
                 Optional<TriggerEvent> triggerEvent = trigger.getTriggerEvent(); // イベントの取得
                 break;
             case READ: // スクリプトの実行
-                Optional<ObjectMap> tempMap = trigger.getTempMap(); // 実行クラスの取得
+                Optional<ObjectMap> tempMap = trigger.getTempMap();
+                SBRead sbRead = (SBRead) tempMap.get(); // 実行クラスの取得
                 break;
         }
         // デフォルトの戻り値の"Result.SUCCESS"を返す（Result.FAILURE を返すとプロセスが中断されます。）
