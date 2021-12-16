@@ -41,6 +41,9 @@ public class HogeTrigger extends TriggerListener<HogeBlockEvent> {
     protected Trigger create(@NotNull HogeBlockEvent event) {
         // トリガーを生成 プレイヤーとブロックとイベントを渡す
         // NULLを返すことでトリガーの処理をキャンセルします
+        if (...) {
+        　　return null;
+        }
         return new Trigger(event.getPlayer(), event.getBlock(), event);
     }
 
