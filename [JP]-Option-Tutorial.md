@@ -59,7 +59,7 @@ sbapi.registerOption(OptionIndex.<任意のメソッド>, <オプションのイ
  *【補足１】
  * 例: オプション"Cooldown"より先に"Example"を実行したい場合
  */
-sbapi.registerOption(OptionIndex.before(Cooldown.class), Example::new); // "() -> new Simple()"と記述することも可能
+sbapi.registerOption(OptionIndex.before(Cooldown.class), Example::new); // "() -> new Example()"と記述することも可能
 
 /**
  *【補足２】
