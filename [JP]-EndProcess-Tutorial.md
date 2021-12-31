@@ -10,7 +10,7 @@ public class Example implements EndProcess {
 	 * スクリプト実行成功時の処理
 	 */
 	@Override
-	public void success(SBRead sbRead) {
+	public void success(ScriptRead scriptRead) {
 		// 成功処理
 	}
 
@@ -18,7 +18,7 @@ public class Example implements EndProcess {
 	 * スクリプト実行失敗時の処理
 	 */
 	@Override
-	public void failed(SBRead sbRead) {
+	public void failed(ScriptRead scriptRead) {
                 // 失敗処理 
 	}
 }
