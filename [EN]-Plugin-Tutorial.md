@@ -152,6 +152,7 @@ Also, if the text you're editing exceeds the maximum number of editable characte
 | **ScriptKey** | Switches the [ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission#scriptkey) for searching. |
 | **Next page** | Switches the page for the searched script. |
 | **Prev page** | Switches the page for the searched script. |
+| **Reset** | Reset the displayed information. |
 | **Script** | Open the Settings window. |
 
 **== Description of the Settings window ==**  
