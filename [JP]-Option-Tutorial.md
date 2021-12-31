@@ -61,4 +61,5 @@ sbapi.registerOption(OptionIndex.before(Cooldown.class), Example::new); // "() -
 sbapi.registerOption(OptionIndex.top(), Example::new); // "() -> new Example()"と記述することも可能
 ```
 **（位置を考えずに適当に追加を行うと、ソートを行った際に問題が発生する可能性があります。）**  
+基本的には**条件分岐->コスト消費型の条件分岐->処理**のような流れになる様に追加することが望ましいです。  
 オプションの並び順は、[オプションの一覧](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description)を参照してください。
