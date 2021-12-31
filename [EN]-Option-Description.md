@@ -41,13 +41,13 @@ By specifying escape characters, you can avoid conflicts with settings.
 
 | ID | Syntax | Description |
 |:---:|:---|:---|
-|**scriptaction** |@scriptaction:&lt;Action&gt; |Valid if it matches the specified action.<br />`shift`Shift, `left`LeftClick, `right`RightClick<br />You can specify more than one by separating them with `,`. |
+|**action** |@action:&lt;Action&gt; |Valid if it matches the specified action.<br />`shift`Shift, `left`LeftClick, `right`RightClick<br />You can specify more than one by separating them with `,`. |
 |**blocktype** |@blocktype:&lt;BlockId&gt; |Valid if it matches the specified block.<br />You can specify more than one by separating them with `,`. |
 |**group** |@group:[World/]&lt;Group&gt; |Valid if it matches the specified group.<br />**[`Escape`](#escape-sequence) can be used.**<br />**`Permission plugin` is required.** |
 |**permission** |@perm:[World/]&lt;Node&gt; |Valid if it matches the specified permission.<br />**[`Escape`](#escape-sequence) can be used.**<br />**`Permission plugin` is required.** |
 |**discordrole** |@drole:&lt;Role&gt; |Valid if it matches the specified role.<br />Please specify a numeric value for `Role`.<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/) is required.** |
 |**discordchannel** |@dchannel:&lt;Channel&gt; |Valid if it matches the specified channel.<br />Please specify a numeric value for `Channel`.<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/) is required.** |
-|[**calculation**](#calculation) |@calc:&lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [FailMessage] |It is valid when the conditions of the calculation are met.<br />**[`Escape`](#escape-sequence) and [`ColorCode`](#colorcode) can be used.** |
+|[**if**](#if) |@if &lt;Value1&gt; &lt;Operator&gt;<br />&lt;Value2&gt; [FailMessage] |It is valid when the conditions of the calculation are met.<br />**[`Escape`](#escape-sequence) and [`ColorCode`](#colorcode) can be used.** |
 |**oldcooldown** |@oldcooldown:&lt;Second&gt; |Performs the old cooldown.<br />Cannot run if Cooldown is activated.<br />The saved contents are [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `Location`. |
 |**cooldown** |@cooldown:&lt;Second&gt; |Perform the new cooldown.<br />Cannot run if Cooldown is activated.<br />The saved contents are [`ScriptKey`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission), `Location`, `UUID`. |
 |**delay** |@delay:&lt;Tick&gt;[/**{Stay}**] |Run the script with a delay.<br />If `Stay` is `false`, continuous execution is possible. |
@@ -74,7 +74,7 @@ By specifying escape characters, you can avoid conflicts with settings.
 |**execute** |@execute:&lt;[ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
 |**amount** |@amount:&lt;Amount&gt; |Limit the number of executions.<br />Remove the script when the condition is met. |
 
-## Calculation
+## If
 | Operator | Example | Description |
 |:---:|:---:|:---|
 |**==** |a == b |True if `a` and `b` are equal |
