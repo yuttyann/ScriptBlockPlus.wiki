@@ -3,6 +3,7 @@
 `(例えば"@message:text"というオプションから値"text"を取得し、その文字列をプレイヤーに送信することが可能です。`)
 
 ## 参考
+**[実行結果]** [Result](https://github.com/yuttyann/ScriptBlockPlus/blob/aef913e5b91b5b523d02fdc5ab9fb257019d0690/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java#L34)  
 **[基礎クラス]** [Option.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/Option.java)  
 **[派生クラス]** [BaseOption.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/script/option/BaseOption.java)
 
@@ -13,8 +14,8 @@
 そして、下記の例では構文を`@example:`に設定しています。  
 `(例えばスクリプト作成時に"@example:TEST"と記述した場合は、値として"TEST"が取得できます。)`
 ```java
-// オプションの名前(ID)を example に、構文を @example: に設定。
-@OptionTag(name = "example", syntax = "@example:")
+// オプションの名前(ID)を"example"に、構文を"@example:"に、説明を"<text>"に設定。
+@OptionTag(name = "example", syntax = "@example:", description = "<text>")
 public class Example extends BaseOption {
     ........
 }
@@ -22,27 +23,19 @@ public class Example extends BaseOption {
 
 ## クラスの作成
 ```java
-@OptionTag(name = "example", syntax = "@example:")
+@OptionTag(name = "example", syntax = "@example:", description = "<text>")
 public class Example extends BaseOption {
 
     /**
      * オプションの処理を実行します。
      * @throws Exception オプションの処理内で例外が発生した時にスローされます。
-     * @return boolean - 有効な場合はtrue
+     * @return Result - 成功した場合はResult.SUCCESS
      */
     @Override
-    protected boolean isValid() throws Exception {
-        return true;
-    }
-
-    // 任意継承
-    /**
-     * 失敗時に終了処理を無視するのかどうか。
-     * @return boolean - 終了処理を無視する場合はtrue
-     */
-    @Override
-    public boolean isFailedIgnore() {
-        return false;
+    protected Result isValid() throws Exception {
+        // プレイヤーに文字列を送信する。
+        getSBPlayer().sendMessage(getOptionValue());
+        return Result.SUCCESS;
     }
 }
 ```
