@@ -40,13 +40,13 @@
 
 | ID | 構文 | 説明 |
 |:---:|:---|:---|
-|**scriptaction** |@scriptaction:&lt;アクション&gt; |指定したアクションと一致する場合有効です。<br />`shift`シフト、`left`左クリック、`right`右クリック<br />**`,`で区切る事で複数指定可能** |
+|**action** |@action:&lt;アクション&gt; |指定したアクションと一致する場合有効です。<br />`shift`シフト、`left`左クリック、`right`右クリック<br />**`,`で区切る事で複数指定可能** |
 |**blocktype** |@blocktype:&lt;ブロック&gt; |指定したブロックと一致する場合有効です。<br />**`,`で区切る事で複数指定可能** |
 |**group** |@group:[ワールド/]&lt;グループ&gt; |指定したグループと一致する場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
 |**permission** |@perm:[ワールド/]&lt;権限&gt; |指定した権限と一致する場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)が利用可能**<br />**`権限系のプラグイン`が必要** |
 |**discordrole** |@drole:&lt;ロール&gt; |指定したロールと一致する場合有効です。<br />`ロール`には数値を指定してください。<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
 |**discordchannel** |@dchannel:&lt;チャンネル&gt; |指定したボイスチャンネルと一致する場合有効です。<br />`チャンネル`には数値を指定してください。<br />**[`DiscordSRV`](https://www.spigotmc.org/resources/discordsrv.18494/)が必要** |
-|[**calculation**](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#calculation-解説) |@calc:&lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
+|[**if**](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Option-Description#if-解説) |@if &lt;値1&gt; &lt;演算子&gt;<br />&lt;値2&gt; [失敗メッセージ] |計算の条件を満たした場合有効です。<br />**[`エスケープ`](#エスケープシーケンス)と[`カラーコード`](#カラーコード)が利用可能** |
 |**oldcooldown** |@oldcooldown:&lt;秒数&gt; |旧仕様のクールダウンを実行します。<br />クールダウン中は、スクリプトを実行出来ません。<br />保存内容は[`スクリプトキー`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`座標`です。 |
 |**cooldown** |@cooldown:&lt;秒数&gt; |新仕様のクールダウンを実行します。<br />クールダウン中は、スクリプトを実行出来ません。<br />保存内容は[`スクリプトキー`](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)、`座標`、`UUID`です。 |
 |**delay** |@delay:&lt;1/20秒&gt;[/**{待機}**] |スクリプトを遅延させて実行します。<br />`待機`が`false`の場合は、連続実行が可能です。 |
