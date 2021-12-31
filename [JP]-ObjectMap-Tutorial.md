@@ -6,7 +6,7 @@ ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.htm
 クラスの詳細 &lt;[ObjectMap.java](https://github.com/yuttyann/ScriptBlockPlus/blob/master/src/main/java/com/github/yuttyann/scriptblockplus/player/ObjectMap.java)&gt;
 
 ## SBPlayerによる取得
-プレイヤー個別に要素を格納、取り出すことができます。  
+プレイヤー毎にデータ構造を保持しています。  
 プレイヤーがログアウトした場合に初期化されます。
 ```java
 SBPlayer sbPlayer = ScriptBlock.getSBPlayer(Player player) または ScriptBlock.getSBPlayer(UUID uuid);
