@@ -9,7 +9,7 @@ ObjectMapは[Map](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Map.htm
 プレイヤー個別に要素を格納、取り出すことができます。  
 プレイヤーがログアウトした場合に初期化されます。
 ```java
-SBPlayer sbPlayer = SBPlayer.fromPlayer(Player player) または SBPlayer.fromUUID(UUID uuid);
+SBPlayer sbPlayer = ScriptBlock.getSBPlayer(Player player) または ScriptBlock.getSBPlayer(UUID uuid);
 ObjectMap objectMap = sbPlayer.getObjectMap();
 ```
 
