@@ -73,7 +73,7 @@
 |**execute** |@execute:&lt;[スクリプトキー](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BJP%5D-Command-and-Permission)&gt;<br />/&lt;ワールド,x,y,z&gt; |指定座標のスクリプトを実行します。 |
 |**amount** |@amount:&lt;回数&gt; |実行回数に制限を設けます。<br />条件を満たすとスクリプトを`削除`します。 |
 
-## Calculation 解説
+## If 解説
 | 関係演算子 | 例 | 説明 |
 |:---:|:---:|:---|
 |**==** |a == b |`a`と`b`が等しい|
