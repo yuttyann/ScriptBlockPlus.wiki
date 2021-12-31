@@ -48,26 +48,26 @@ sbapi.scriptRead(Player player, Location location, ScriptKey scriptKey, int inde
 **スクリプトの作者を取得する**
 ```java
 SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
-Set<UUID> author = sbFile.getAuthor();
+Set<UUID> author = sbFile.getAuthors();
 ```
 
 **スクリプトを作成する**
 ```java
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
-sbEdit.create(Player player, Location location, String script);
+sbEdit.create(OfflinePlayer player, Location location, String script);
 ```
 
 **スクリプトを追加する**
 ```java
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
-sbEdit.add(Player player, Location location, String script);
+sbEdit.add(OfflinePlayer player, Location location, String script);
 ```
 
 **スクリプトを削除する**
 ```java
 // SBEdit
 SBEdit sbEdit = sbapi.getSBEdit(ScriptKey scriptKey);
-sbEdit.remove(Player player, Location location);
+sbEdit.remove(Location location);
 
 // SBFile
 SBFile sbFile = sbapi.getSBFile(Location location, ScriptKey scriptKey);
