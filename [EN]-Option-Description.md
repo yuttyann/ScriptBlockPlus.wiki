@@ -73,6 +73,7 @@ By specifying escape characters, you can avoid conflicts with settings.
 |**console** |@console &lt;Command&gt; |Run commands from the console.<br />**[`Escape`](#escape-sequence) and [`ColorCode`](#colorcode) can be used.** |
 |**execute** |@execute:&lt;[ScriptKey](https://github.com/yuttyann/ScriptBlockPlus/wiki/%5BEN%5D-Command-and-Permission)&gt;<br />/&lt;World,X,Y,Z&gt; |Execute the script of the specified coords. |
 |**amount** |@amount:&lt;Amount&gt; |Limit the number of executions.<br />Remove the script when the condition is met. |
+|**invalid** |@invalid |Cancel execution of the event.<br />`For example, if you set "sbp break create @invalid", the block will be unbreakable.` |
 
 ## If
 | Operator | Example | Description |
