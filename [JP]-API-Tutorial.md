@@ -1,4 +1,4 @@
-## プロジェクトへの追加 [![](https://jitpack.io/v/yuttyann/ScriptBlockPlus.svg)](https://jitpack.io/#yuttyann/ScriptBlockPlus)
+## プロジェクトへの追加
 ### Maven
 ```xml
   <repositories>
