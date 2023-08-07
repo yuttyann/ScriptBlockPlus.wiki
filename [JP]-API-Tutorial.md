@@ -11,7 +11,7 @@
   <dependency>
     <groupId>com.github.yuttyann</groupId>
     <artifactId>ScriptBlockPlus</artifactId>
-    <version>v2.2.5</version>
+    <version>2.2.6</version>
   </dependency>
 ```
 ### Gradle
