@@ -18,7 +18,6 @@
 | tool | scriptblockplus.command.tool | OP |
 | reload | scriptblockplus.command.reload | OP |
 | backup | scriptblockplus.command.backup | OP |
-| checkver | scriptblockplus.command.checkver | OP |
 | datamigr | scriptblockplus.command.datamigr | OP |
 | &lt;scriptkey&gt; create &lt;options&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
 | &lt;scriptkey&gt; add &lt;options&gt; | scriptblockplus.command.&lt;scriptkey&gt; | OP |
