@@ -17,7 +17,6 @@ See the [Message File](https://github.com/yuttyann/ScriptBlockPlus/blob/master/s
 <tr><td>tool</td><td>scriptblockplus.command.tool</td><td>OP</td></tr>
 <tr><td>reload</td><td>scriptblockplus.command.reload</td><td>OP</td></tr>
 <tr><td>backup</td><td>scriptblockplus.command.backup</td><td>OP</td></tr>
-<tr><td>checkver</td><td>scriptblockplus.command.checkver</td><td>OP</td></tr>
 <tr><td>datamigr</td><td>scriptblockplus.command.datamigr</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; create &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
 <tr><td>&lt;scriptkey&gt; add &lt;options&gt;</td><td>scriptblockplus.command.&lt;scriptkey&gt;</td><td>OP</td></tr>
